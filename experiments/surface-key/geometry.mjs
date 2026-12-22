@@ -6,7 +6,7 @@ export const add=(a,b)=>a.map((x,k)=>x+b[k])
 export const mul=(p,k)=>p.map(x=>x*k===0?0:x*k)
 export const length=p=>Math.hypot(...p)
 export const unit=p=>mul(p,1/length(p))
-const eps=2e-6
+export const eps=2e-6
 const edge=.48
 export const shape=Object.freeze({habit:'cube',edge,radius:edge/Math.SQRT2,height:edge})
 
@@ -91,7 +91,9 @@ function order(a,b){
   return a.id<b.id?-1:1
 }
 
-export function inspect(patches,{id,aim},seed,dimensions=shape){
+// Contact alone asserts neither visibility nor eligibility. The initiative
+// experiment needs the same contact even when several checks fail together.
+export function locate(patches,{id,aim},seed){
   const direction=unit(sub(aim,seed))
   const contactSurface=patches.filter(f=>f.id===id).sort(order)
   if(!contactSurface.length)throw Error('missing target '+id)
@@ -102,6 +104,12 @@ export function inspect(patches,{id,aim},seed,dimensions=shape){
   const p=add(seed,mul(direction,t))
   const n=dot(direction,f.n)<0?f.n:mul(f.n,-1)
   const site={id,owner:f.owner,kind:f.kind,point:p,normal:n}
+  return {site,f,t,direction,contactSurface}
+}
+
+export function inspect(patches,target,seed,dimensions=shape){
+  const {site,f,t,direction,contactSurface}=locate(patches,target,seed)
+  const {id,point:p,normal:n}=site
   if(f.buried)return {site,exposed:false,reason:'behind_wall'}
   let obstacle=null,distance=t-eps
   for(const g of patches){

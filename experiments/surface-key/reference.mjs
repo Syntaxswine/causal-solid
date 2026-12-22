@@ -4,7 +4,7 @@ import assert from 'node:assert/strict'
 import {sub,dot,cross,measure} from '../hilbert-volume/geometry.mjs'
 import {faceId,seed} from './specimen.mjs'
 
-function intersect(v,origin,d){
+export function intersect(v,origin,d){
   const e=sub(v[1],v[0]),f=sub(v[2],v[0]),r=cross(d,f),det=dot(e,r)
   if(Math.abs(det)<1e-14)return Infinity
   const w=sub(origin,v[0]),x=dot(w,r)/det

@@ -1,0 +1,296 @@
+{
+  "source": "9f9f358dfb69896147f35c77000b6de9c0990580edee3a4bdd70c13c9f6ae2ec",
+  "proof": {
+    "triangles": 314209,
+    "hits": [
+      {
+        "owner": 32,
+        "face": "F245531",
+        "fraction": 0.9996658296139702
+      },
+      {
+        "owner": 21,
+        "face": "F192224",
+        "fraction": 0.9997493768329818
+      },
+      {
+        "owner": 11,
+        "face": "F162136",
+        "fraction": 0.9998329240506253
+      },
+      {
+        "owner": 8,
+        "face": "F110625",
+        "fraction": 0.9999164712669
+      }
+    ],
+    "volume": [
+      {
+        "owner": 8,
+        "face": "F110618"
+      },
+      {
+        "owner": 8,
+        "face": "F110619"
+      },
+      {
+        "owner": 8,
+        "face": "F110622"
+      },
+      {
+        "owner": 8,
+        "face": "F110624"
+      },
+      {
+        "owner": 8,
+        "face": "F110625"
+      },
+      {
+        "owner": 11,
+        "face": "F162129"
+      },
+      {
+        "owner": 11,
+        "face": "F162130"
+      },
+      {
+        "owner": 11,
+        "face": "F162133"
+      },
+      {
+        "owner": 11,
+        "face": "F162135"
+      },
+      {
+        "owner": 11,
+        "face": "F162136"
+      },
+      {
+        "owner": 21,
+        "face": "F192217"
+      },
+      {
+        "owner": 21,
+        "face": "F192218"
+      },
+      {
+        "owner": 21,
+        "face": "F192221"
+      },
+      {
+        "owner": 21,
+        "face": "F192223"
+      },
+      {
+        "owner": 21,
+        "face": "F192224"
+      },
+      {
+        "owner": 32,
+        "face": "F245524"
+      },
+      {
+        "owner": 32,
+        "face": "F245525"
+      },
+      {
+        "owner": 32,
+        "face": "F245528"
+      },
+      {
+        "owner": 32,
+        "face": "F245530"
+      },
+      {
+        "owner": 32,
+        "face": "F245531"
+      }
+    ]
+  },
+  "layouts": {
+    "reference": {
+      "fragments": [
+        1,
+        1
+      ],
+      "weights": [
+        4,
+        5
+      ],
+      "rawShare": 0.5000000000000004,
+      "naiveWinner": "F022050",
+      "canonicalWinner": "F070483"
+    },
+    "fixed": {
+      "fragments": [
+        1,
+        1
+      ],
+      "weights": [
+        4,
+        5
+      ],
+      "rawShare": 0.49999999999999806,
+      "naiveWinner": "F070483",
+      "canonicalWinner": "F070483"
+    },
+    "refined": {
+      "fragments": [
+        4,
+        3
+      ],
+      "weights": [
+        4,
+        5
+      ],
+      "rawShare": 0.5000000049268816,
+      "naiveWinner": "F022050",
+      "canonicalWinner": "F070483"
+    }
+  },
+  "coatings": [
+    "coating:8",
+    "coating:11",
+    "coating:21",
+    "coating:32"
+  ],
+  "draws": [
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "casesPerDraw": 96,
+  "nested": [
+    {
+      "mask": 0,
+      "firstObservedBlocker": null,
+      "recipient": "F022567",
+      "blockers": [],
+      "admission": [
+        []
+      ],
+      "allocation": [
+        []
+      ]
+    },
+    {
+      "mask": 1,
+      "firstObservedBlocker": "F110625",
+      "recipient": "F070483",
+      "blockers": [
+        "coating:8"
+      ],
+      "admission": [
+        [
+          "coating:8"
+        ]
+      ],
+      "allocation": [
+        [
+          "coating:8"
+        ]
+      ]
+    },
+    {
+      "mask": 3,
+      "firstObservedBlocker": "F162136",
+      "recipient": "F070483",
+      "blockers": [
+        "coating:11",
+        "coating:8"
+      ],
+      "admission": [
+        [
+          "coating:11",
+          "coating:8"
+        ]
+      ],
+      "allocation": [
+        [
+          "coating:11",
+          "coating:8"
+        ]
+      ]
+    },
+    {
+      "mask": 7,
+      "firstObservedBlocker": "F192224",
+      "recipient": "F070483",
+      "blockers": [
+        "coating:11",
+        "coating:21",
+        "coating:8"
+      ],
+      "admission": [
+        [
+          "coating:11",
+          "coating:21",
+          "coating:8"
+        ]
+      ],
+      "allocation": [
+        [
+          "coating:11",
+          "coating:21",
+          "coating:8"
+        ]
+      ]
+    },
+    {
+      "mask": 15,
+      "firstObservedBlocker": "F245531",
+      "recipient": "F070483",
+      "blockers": [
+        "coating:11",
+        "coating:21",
+        "coating:32",
+        "coating:8"
+      ],
+      "admission": [
+        [
+          "coating:11",
+          "coating:21",
+          "coating:32",
+          "coating:8"
+        ]
+      ],
+      "allocation": [
+        [
+          "coating:11",
+          "coating:21",
+          "coating:32",
+          "coating:8"
+        ]
+      ]
+    }
+  ],
+  "commitments": [
+    "c9ad2d43273a1faef0317b8bb4714ea896ef52c4761900fcfe39dc93cc7db3ca",
+    "0599b14de26ec366915b9f2543f81704ac4c21bf7a45af819b64479dd1871d69"
+  ],
+  "sixProbeTrace": "e3710fa251979c4c75e96b21b1ab8081eecfff72e537b73eb07ad7c75407b965",
+  "ancestry": {
+    "deposit": "G2",
+    "material": {
+      "packet": "P2",
+      "source": "initial broth",
+      "step": 2
+    },
+    "support": [
+      {
+        "host": "G1",
+        "surface": "G1/1"
+      },
+      {
+        "host": -1,
+        "surface": "F022050"
+      }
+    ],
+    "earlierHostHistory": "unavailable"
+  }
+}
