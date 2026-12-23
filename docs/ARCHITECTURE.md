@@ -174,6 +174,22 @@ The [interior-donor fixture](../experiments/interior-donor/README.md)
 applies this invariant to simultaneous competing demands. Its invented
 allocation policy uses specimen-owned edge identities for integer ties.
 
+### Epistemic ancestry
+
+The [crystal #46 experiment](../experiments/epistemic-46/README.md) adds
+a third question to the ledger. Which working assumptions support this
+answer? A reference to a shared, immutable receipt identifies a value and
+its justification. A provisional receipt supplies a typed value and a
+replacement condition. An unknown input supplies no value. Established
+claims name the scope in which they have evidence.
+
+Changing a justification can preserve every measured field while changing
+the testimony. Changing a value can change which events occur. A recorded
+use is distinct from a demonstrated effect, so the experiment pairs each
+revision with a comparison of decisions and measured histories. The
+experiment covers two inputs to one simulator gate. It leaves the core
+material and transport records unchanged.
+
 ### When a patch can merge
 
 The [layout experiment](../experiments/layouts/README.md) tests two linear
