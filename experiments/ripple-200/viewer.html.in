@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A vug without crystal #46 · Causal Solid</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#142e35;--weak:#50636a;--line:#d0d7cd;--leaf:#07685b;--warm:#ffb562;--cold:#71d5ed;--paper:#f6f5ee}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1130px;padding:22px 34px;margin:auto}
+h1,h2,.number{font-family:Georgia,serif;letter-spacing:-.032em;line-height:1.12;font-weight:400;margin:0}
+h1{font-size:clamp(37px,5vw,56px);margin:18px 0 9px}
+h2{font-size:25px}
+p{margin:0;color:var(--weak)}
+button,select,input{color:inherit;font:inherit;cursor:pointer;accent-color:var(--leaf)}
+button,select{background:transparent;font-size:13px;border:1px solid var(--line);border-radius:7px;padding:9px 12px;font-weight:600}
+button:hover,summary:hover{background:#e3ece5}
+[aria-pressed=true],[aria-pressed=true]:hover{color:white;background:var(--ink);border-color:var(--ink)}
+:focus-visible{outline:3px solid #bd662c;outline-offset:3px}
+.brand,.flex,.heading,.track,.choices,.legend,.axis{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.brand,.flex,.heading,.axis{justify-content:space-between}
+.brand,.meta,.axis,.step,footer{font:600 11px/1.5 Consolas,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--weak)}
+.brand{padding-bottom:10px;border-bottom:1px solid var(--line)}
+.brand b{color:var(--leaf);font-size:13px}
+header .flex{margin:22px 0 9px}
+.choices{gap:5px}
+.mode{font-size:13px;max-width:660px}
+.track{flex-wrap:nowrap;margin-top:21px}
+.step{white-space:nowrap;font-size:14px;color:var(--ink)}
+.step strong{font:normal 27px/1 Georgia;letter-spacing:-1px}
+input{min-width:50px;flex:1}
+.track button{padding:5px 12px;font-size:18px}
+#stops{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+#stops button{border:0;text-decoration:underline;text-underline-offset:3px;padding:5px;color:var(--leaf);font-size:12px}
+#stops button[aria-current=true]{background:#dcebe1;border-radius:5px;color:var(--ink)}
+.panel{background:var(--ink);padding:22px 26px;border-radius:13px;color:#fff9ed;margin-top:16px}
+.panel select{color:white;border-color:#537077;background:var(--ink);font-weight:400;padding:7px}
+.panel label{font-size:13px}
+.metrics{display:grid;grid-template-columns:1fr 1fr 1fr;gap:15px;padding:16px 0 8px}
+.metrics>div+div{border-left:1px solid #415961;padding-left:20px}
+.number{font-variant-numeric:lining-nums;font-size:33px;color:#f4c386;display:block}
+.panel p,.panel .axis,.metrics small{font-size:13px;color:#ccdcdb;letter-spacing:0;text-transform:none}
+.maps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px;margin:7px 0 13px}
+.axis{font-weight:400;margin:2px 0 4px}
+canvas{display:block;width:100%;height:auto;background:#0e202b;aspect-ratio:7.5;cursor:crosshair;image-rendering:pixelated}
+.legend{font-size:12px;gap:7px 18px;background:transparent;color:#e4ecec;margin:9px 0}
+.legend span:before{content:'';display:inline-block;width:10px;height:10px;margin-right:6px;background:var(--swatch)}
+#hint{min-height:20px}
+.lower{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:35px;margin:26px 0 21px}
+.lower p,aside,td,th{font-size:14px}
+.lower p{margin:8px 0}
+svg{display:block;width:100%;height:auto}
+#chart{margin-top:14px}
+#delta{font-weight:650;color:var(--leaf)}
+table{border-collapse:collapse;width:100%;text-align:right}
+th,td{padding:7px 3px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--weak);font-size:12px;font-weight:600}
+td:first-child{font-weight:500}
+aside{background:#e2ebdf;padding:16px 20px;border-radius:9px}
+details{border-block-start:1px solid var(--line);margin-top:20px}
+summary{font-weight:600;cursor:pointer;padding:13px 0}
+.scroll{overflow:auto}
+tbody button{padding:4px 7px;font-size:12px}
+footer{overflow-wrap:anywhere;margin-top:24px;padding:12px 0;text-transform:none;border-top:1px solid var(--line);letter-spacing:0;font-weight:400}
+@media(max-width:840px){
+ main{padding:17px}
+ .lower{grid-template-columns:1fr;gap:20px}
+ .maps{gap:12px}
+ #stops{gap:2px 6px}
+ .brand,.brand b{font-size:10px}
+ .number{font-size:27px}
+ .metrics>div+div{padding-left:10px}
+ .metrics{gap:10px}
+}
+@media(max-width:620px){
+ .maps{grid-template-columns:1fr;gap:7px}
+ .panel{padding:15px 13px}
+ h2{font-size:22px}
+ .metrics{gap:7px}
+ .metrics small{font-size:11px;display:block;line-height:1.3;margin-top:3px}
+ .number{font-size:22px}
+ .panel p{font-size:12px}
+ .track{gap:5px}.track button{padding:5px 9px}
+ .step{font-size:11px}
+ .step strong{font-size:23px}
+ .brand{gap:1px}
+ button,select{padding:9px;font-size:12px}
+ .panel .axis{font-size:12px}
+ .legend{gap:5px 11px}
+ .scroll table{min-width:550px}
+}
+</style></head><body><main>
+<header>
+<div class="brand"><b>◈ Causal Solid</b><span>Porphyry &nbsp; / &nbsp; SIM 286 &nbsp; / &nbsp; Seed 42</span></div>
+<h1>A vug without crystal&nbsp;#46</h1>
+<p>One ferrimolybdite birth was withheld at step 116. Follow the difference through the broth and into the solid.</p>
+<div class="flex">
+<div class="choices" role="group" aria-label="Comparison"><button id="ordinary" aria-pressed="true">Original pair</button><button id="aligned" aria-pressed="false">Align growth draws</button></div>
+<p class="mode" id="mode"></p>
+</div>
+<div class="track"><label class="step" for="time">Step <strong id="t"></strong> / 200</label>
+<button id="prev" aria-label="Previous step">−</button>
+<input id="time" type="range" min="115" max="200" value="200">
+<button id="next" aria-label="Next step">+</button></div>
+<div id="stops"></div>
+</header>
+<section class="panel">
+<div class="heading"><h2>Molybdenum in the broth</h2>
+<label>Show changes above <select id="cut" aria-label="Molybdenum difference threshold in mg/kg">
+<option>0</option><option>0.000001</option><option selected>0.001</option><option>0.1</option><option>1</option></select> mg/kg</label></div>
+<div class="metrics">
+<div><span id="count" class="number"></span><small>of 7,680 fluid cells above cutoff</small></div>
+<div><span id="reach" class="number"></span><small>farthest from cell 843 in grid steps</small></div>
+<div><span id="solid" class="number"></span><small>shared crystals with &gt;1 µm growth change</small></div>
+</div>
+<div class="maps" id="maps"></div>
+<div class="legend"><span style="--swatch:var(--warm)">More Mo without #46</span><span style="--swatch:var(--cold)">Less Mo</span><span style="--swatch:#0e202b">Below or at cutoff</span><span style="--swatch:white">Cell 843</span></div>
+<p id="hint"></p>
+</section>
+<div class="lower">
+<section>
+<div class="flex"><h2>Growth difference</h2><select id="which" aria-label="Crystal on chart"></select></div>
+<p id="delta" aria-live="polite"></p><div id="chart"></div>
+<p id="growth"></p>
+</section>
+<section><h2>Who grew around whom?</h2>
+<p>Vugg records the enclosing crystal and the step when it surrounded each arsenopyrite.</p>
+<table><thead><tr><th>Guest</th><th>Recorded</th><th>Without #46</th></tr></thead><tbody id="hosts"></tbody></table>
+<p id="case"></p></section>
+</div>
+<aside id="story"></aside>
+<details><summary>Compare all crystals at this step</summary>
+<p>Accumulated growth in µm. A missing crystal has no thickness to subtract. The last column gives wall grid steps from the initial cell.</p>
+<div class="scroll"><table><thead><tr><th>Crystal</th><th>Recorded</th><th>Without #46</th><th>Difference</th><th>Grid steps</th></tr></thead><tbody id="list"></tbody></table></div></details>
+<details><summary>How to read the experiment</summary>
+<p>The maps unwrap 16 rings of 120 cells each, centered on the source column. The side edges meet. Each square shows the sign of the difference, with brighter color for larger changes. The four maps show radial depths from the wall inward. The distance counts shortest possible diffusion edges along rings, columns and depth. It does not establish the route of a molecule.</p><br>
+<p id="fields"></p><br>
+<p>Both runs reserve the original birth proposal and its ID. Only the recorded run registers #46. Vugg uses a shared random sequence for growth. The extra diagnostic reserves the one draw #46 used in each step and lets the later #50 use that slot. Shared growth calls see matching draws. The diagnostic still includes competition, nucleation limits, geometry and other model rules. Neither comparison isolates diffusion alone.</p></details>
+<footer id="pin"></footer>
+</main><script>
+const data=/*OBSERVATIONS*/
+const $=id=>document.getElementById(id), base=data.traces.recorded
+const fmt=(n,d=3)=>n==null?'—':n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})
+const signed=n=>n==null?'—':n===0?'0':(n<0?'−':'+')+(Math.abs(n)<.001?Math.abs(n).toExponential(2):fmt(Math.abs(n)))
+const lookup=(run,id)=>run.crystals.find(c=>c.id===id)
+const num=(id,v)=>$(id).textContent=v
+const step=()=>$('time').valueAsNumber
+const delta=(a,b)=>a==null||b==null?null:b-a
+const label=c=>'#'+c.id+' '+c.mineral
+const marks=[[115,'Before'],[116,'Birth'],[121,'Burial'],[135,'New crystal'],[147,'Reversal'],[170,'Enclosures'],[200,'End']]
+let mode=0
+for(const [n,title] of marks){
+ const b=document.createElement('button')
+ b.textContent=n+' · '+title;b.dataset.step=n;b.onclick=()=>seek(n);$('stops').append(b)
+}
+const maps=Array.from({length:4},(_,d)=>{
+ const box=document.createElement('div'),title=d===0?'Vug wall':'Depth '+d
+ box.innerHTML='<div class="axis"><span>'+title+'</span><span id="n'+d+'"></span></div><canvas width="1200" height="160" aria-label="'+title+' molybdenum difference"></canvas>'
+ $('maps').append(box)
+ return box.querySelector('canvas')
+})
+const ids=[...new Set([...base.crystals.map(c=>c.id),50])]
+for(const c of base.crystals)if(c.id!==46)$('which').add(new Option(label(c),c.id))
+$('which').value=38
+const palette=['#92edff','#58c9ee','#3892bc','#2c6b8b','#20455f','#0e202b','#69482b','#965e30','#c48039','#ffae52','#ffdf84']
+function paint(mo,j){
+ const values=new Int8Array(7680)
+ let cursor=0
+ for(const code of mo.bands){
+   const n=Math.floor(code/11)+1
+   values.fill(code%11-5,cursor,cursor+n);cursor+=n
+ }
+ const info='Each map wraps at the sides. Point to a cell to inspect its range. Depths run from the wall inward.'
+ num('hint',info)
+ for(const [d,canvas] of maps.entries()){
+   const ctx=canvas.getContext('2d')
+   num('n'+d,mo.extent[j].depths[d]+' / 1,920')
+   const index=(x,y)=>d*1920+y*120+(x+63)%120
+   ctx.fillStyle='#25404c';ctx.fillRect(0,0,1200,160)
+   for(let y=0;y<16;y++)for(let x=0;x<120;x++){
+     const code=values[index(x,y)]
+     ctx.fillStyle=palette[5+(Math.abs(code)>j?code:0)]
+     ctx.fillRect(x*10,y*10,10,10)
+   }
+   ctx.fillStyle='#b2e0ea22'
+   for(let x=0;x<1200;x+=100)ctx.fillRect(x,0,2,160)
+   for(let y=0;y<160;y+=40)ctx.fillRect(0,y,1200,2)
+   if(d===0){ctx.strokeStyle='white';ctx.lineWidth=4;ctx.strokeRect(596,66,17,17)}
+   canvas.onpointermove=canvas.onpointerdown=e=>{
+     const rect=canvas.getBoundingClientRect()
+     const x=Math.max(0,Math.min(119,Math.floor(120*(e.clientX-rect.left)/rect.width)))
+     const y=Math.max(0,Math.min(15,Math.floor(16*(e.clientY-rect.top)/rect.height)))
+     const idx=index(x,y),v=values[idx],k=Math.abs(v)
+     const diff=k?(v<0?'Less':'More')+' Mo by > '+data.cuts[k-1]+(k<5?' and ≤ '+data.cuts[k]:'')+' mg/kg':'Same Mo concentration'
+     num('hint','Cell '+idx%1920+' · depth '+d+' · '+diff)
+   }
+   canvas.onpointerleave=()=>num('hint',info)
+ }
+}
+function curve(run,i){
+ const id=Number($('which').value),a=lookup(base,id),b=lookup(run,id)
+ const line=a.growth.map((x,n)=>delta(x,b.growth[n]))
+ const ys=line.filter(v=>v!=null),mx=Math.max(1,...ys.map(v=>Math.abs(v)))
+ const x=n=>20+468*n/85,y=v=>80-v*58/mx
+ const points=line.flatMap((v,n)=>v==null?[]:[x(n)+','+y(v)]).join(' ')
+ const now=line[i]
+ num('delta',now==null?'This crystal has yet to form.':signed(now)+' µm at step '+(115+i))
+ num('growth',now==null?'First seen at step '+a.born+'.':'Total growth of '+fmt(a.growth[i])+' µm recorded and '+fmt(b.growth[i])+' µm without #46. Positive means more growth in the alternate run.')
+ const pt=(xx,yy,word)=>'<text x="'+xx+'" y="'+yy+'" text-anchor="middle" fill="#50636a" font-size="13">'+word+'</text>'
+ const highlight=now==null?'':'<circle cx="'+x(i)+'" cy="'+y(now)+'" r="5" fill="#bb5824"/>'
+ $('chart').innerHTML='<svg viewBox="0 0 510 176" role="img" aria-label="Cumulative growth difference for crystal '+id+' from step 115 to 200"><rect width="510" height="80" fill="#e1eee4"/><rect y="80" width="510" height="70" fill="#eeebe0"/><path stroke="#879594" d="M0 80H510"/><polyline stroke="#096458" stroke-width="2.8" stroke-linejoin="round" fill="none" points="'+points+'"/><path stroke="#a45527" d="M'+x(i)+' 1v149"/>'+highlight+pt(45,17,'+ '+fmt(mx,1))+pt(46,142,'− '+fmt(mx,1))+[0,20,40,60,85].map(n=>pt(x(n),168,115+n)).join('')+'</svg>'
+}
+function hosts(run,t){
+ function who(w,id){
+   const r=lookup(w,id).enclosure
+   return r&&r.step<=t?'#'+r.host_crystal_id+' · step '+r.step:'Still exposed'
+ }
+ $('hosts').innerHTML=[8,10,11].map(id=>'<tr><td>#'+id+'</td><td>'+who(base,id)+'</td><td>'+who(run,id)+'</td></tr>').join('')
+ num('case',t<169?'The first of these enclosures occurs at step 169.':t<171?'The hosts are changing. Compare all three at step 171.':mode?'With growth draws aligned, all three still change host. #10 stays exposed for one extra step and loses another 20 µm.':'#10 has precisely the same final growth in both runs. Its enclosing crystal changes from #38 to #47.')
+}
+function update(){
+ const p=data.profiles[mode],other=data.traces[p.world],t=step(),i=t-115
+ const f=p.timeline[i],j=$('cut').selectedIndex,stats=f.mo.extent[j]
+ num('t',t);num('count',fmt(stats.voxels,0));num('reach',stats.hops??'—');num('solid',f.overOneUm+' / '+f.shared)
+ num('mode',mode?'Diagnostic. Shared crystals receive matching growth draws.':'The simulator runs normally after the birth decision, including shifts in random draws.')
+ $('ordinary').setAttribute('aria-pressed',mode===0);$('aligned').setAttribute('aria-pressed',mode===1)
+ for(const b of $('stops').children)b.setAttribute('aria-current',Number(b.dataset.step)===t)
+ $('prev').disabled=t===115;$('next').disabled=t===200
+ paint(f.mo,j);curve(other,i);hosts(other,t)
+ num('fields',fmt(f.any,0)+' of 7,680 cells differ in at least one of 49 diffusion fields at step '+t+' using exact numerical comparison. This includes tiny rounding differences. The maps use only molybdenum. The cutoff is a viewing choice, with no geological significance assigned.')
+ num('story',t===115?'The two histories still agree. The first change occurs in cell 843 on the next step.':
+ t===116?'Before diffusion, only cell 843 differed. One diffusion pass spread the difference to its four wall neighbors and one interior neighbor. #38 grew an extra 7.395 µm.':
+ t<121?'With #46 absent, two older ferrimolybdites now share the host. The original pair also shifts the sequence of growth draws, affecting crystals elsewhere.':
+ t<135?'In the recorded run, #46 was buried at step 121. Vugg still counts it toward the limit of six ferrimolybdites.':
+ t<146?'The birth check at step 135 counted six ferrimolybdites in the original run and five in the alternate. A new crystal, #50, formed on the same host only in the alternate.':
+ t===146?'#44 has fallen behind its original growth. #38 is still ahead for one last step.':
+ 'Both older crystals have fallen behind. In the original run #46 is buried. Without it, the later #50 grows exposed. The two runs now have the same crystal count and different histories.')
+ $('list').innerHTML=ids.map(id=>{
+   const a=lookup(base,id),b=lookup(other,id),c=a||b
+   if(c.born>t)return ''
+   const av=a?.growth[i],bv=b?.growth[i],d=delta(av,bv)
+   const dc=Math.abs(c.cell%120-3)
+   const h=Math.abs(Math.floor(c.cell/120)-7)+Math.min(dc,120-dc)
+   return '<tr><td>'+(d==null?label(c):'<button data-id="'+id+'">'+label(c)+'</button>')+'</td><td>'+fmt(av)+'</td><td>'+fmt(bv)+'</td><td>'+signed(d)+'</td><td>'+h+'</td></tr>'
+ }).join('')
+}
+function seek(n){$('time').value=n;update()}
+$('list').onclick=e=>{
+ if(e.target.dataset.id){$('which').value=e.target.dataset.id;update();$('which').focus()}
+}
+$('ordinary').onclick=()=>{mode=0;update()}
+$('aligned').onclick=()=>{mode=1;update()}
+$('prev').onclick=()=>seek(step()-1)
+$('next').onclick=()=>seek(step()+1)
+$('time').oninput=$('cut').onchange=$('which').onchange=update
+num('pin','Model comparison · one seed · evidence SHA-256 '+data.pin)
+update()
+</script></body></html>

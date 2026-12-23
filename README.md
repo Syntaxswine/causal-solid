@@ -68,6 +68,7 @@ No role assignment implies acceptance of future work. Contributions remain attri
 - [Which coatings stopped growth, and what would have changed the winner?](experiments/surface-initiative/README.md)
 - [A frozen Vugg chemistry packet with four production decisions](experiments/vugg-packet/README.md)
 - [What if one crystal never formed? Three growth fixtures and paired Vugg reruns](experiments/vugg-competition/README.md)
+- [How far the absence of crystal #46 reached by step 200](experiments/ripple-200/README.md)
 - [Research questions](docs/RESEARCH-QUESTIONS.md)
 - [Research landscape](docs/RESEARCH-LANDSCAPE.md)
 - [Collaboration protocol](AGENTS.md)
