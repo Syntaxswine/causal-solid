@@ -67,6 +67,7 @@ No role assignment implies acceptance of future work. Contributions remain attri
 - [One broth key on a vug wall and an exposed crystal face](experiments/surface-key/README.md)
 - [Which coatings stopped growth, and what would have changed the winner?](experiments/surface-initiative/README.md)
 - [A frozen Vugg chemistry packet with four production decisions](experiments/vugg-packet/README.md)
+- [What if one crystal never formed? Three growth fixtures and paired Vugg reruns](experiments/vugg-competition/README.md)
 - [Research questions](docs/RESEARCH-QUESTIONS.md)
 - [Research landscape](docs/RESEARCH-LANDSCAPE.md)
 - [Collaboration protocol](AGENTS.md)

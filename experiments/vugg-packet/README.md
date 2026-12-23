@@ -60,4 +60,6 @@ The [optional producer](producer/README.md) is separate from the reader. Two pai
 
 ## Boundary
 
+The [three growth fixtures](../vugg-competition/README.md) reuse this record as a burial control and add separate porphyry evidence for partial grants, explicit skips and reruns with one birth withheld.
+
 This is a parity test for four appended zones in a single selected cell, including one post-allocation reduction. All four grants were full. It does not exercise a binding shared-reagent limit, a rejected candidate or a counterfactual rerun. It does not map a chemistry cell to a Hilbert node, infer a microscopic growth surface or validate geological rates. Neither the simulator nor the existing synthetic growth scheduler depends on the adapter.

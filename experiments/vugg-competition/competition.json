@@ -1,0 +1,5535 @@
+{
+  "schema": "vugg-competition/1",
+  "entries": [
+    {
+      "control": {
+        "name": "molybdenum",
+        "origin": {
+          "commit": "1b8a9dfadc57ec969d69b5081738cd9c2f081cde",
+          "simVersion": 286,
+          "sourceHash": "8dc0fc120bdbe293a4a9a29741b15d843b1cbe8269e1f208b5f6860a01b589b8",
+          "bundleHash": "1477e141ef0c6fc74baf742a894cfadf1fb89137e28b74245dae6e4b201ba10b",
+          "modelDigestSha256": "6f03ef2a233521ab2d18d1c536974e18a0b0d470df45fd278c007e24e1b9036f",
+          "scenario": "porphyry",
+          "seed": 42,
+          "shapeSeed": 4,
+          "steps": 116
+        },
+        "executed": "1477e141ef0c6fc74baf742a894cfadf1fb89137e28b74245dae6e4b201ba10b",
+        "terminal": "2e6977c0a1c3b0d2589cce0aa61eb2f910d7c97516c0b657be42815267127c43",
+        "returns": [
+          {
+            "id": 22,
+            "mineral": "molybdenite",
+            "thicknessUm": -20,
+            "inventory": {
+              "Mo": 0.15351999999999996,
+              "S": 0.10262400000000002
+            }
+          }
+        ],
+        "production": [
+          {
+            "id": 38,
+            "mineral": "ferrimolybdite",
+            "born": 88,
+            "position": "on molybdenite #22",
+            "address": {
+              "vertexIndex": 843,
+              "ringIdx": 7,
+              "cellIdx": 3
+            },
+            "zoneCount": 29,
+            "zonesDigest": "a095c352f3b35fa826d948561919d0110cefc52308bfe50835d834b2960850b9",
+            "zone": {
+              "id": 38,
+              "mineral": "ferrimolybdite",
+              "zoneIndex": 28,
+              "step": 116,
+              "verdict": "zone_appended",
+              "acceptedUm": 280.26381588140765,
+              "inventoryPerUm": {
+                "Fe": 0.008935999999999982,
+                "Mo": 0.023028
+              },
+              "allocation": {
+                "schema": "graduated-competition-residual-v1",
+                "crystal_id": 38,
+                "scaling": 0.9742931064964033,
+                "limiting_species": "Mo",
+                "requested_per_species": {
+                  "Fe": 2.5705174777663324,
+                  "Mo": 6.6242028287828
+                },
+                "allocated_per_species": {
+                  "Fe": 2.5044374587162594,
+                  "Mo": 6.453915152117057
+                },
+                "allocation_rounds": 2
+              },
+              "budgetCap": null
+            }
+          },
+          {
+            "id": 44,
+            "mineral": "ferrimolybdite",
+            "born": 102,
+            "position": "on molybdenite #22",
+            "address": {
+              "vertexIndex": 843,
+              "ringIdx": 7,
+              "cellIdx": 3
+            },
+            "zoneCount": 15,
+            "zonesDigest": "aa25ee81af4a7b4588f227647c20a0965c5d0dbd3bbe832a379623ecf8d886ab",
+            "zone": {
+              "id": 44,
+              "mineral": "ferrimolybdite",
+              "zoneIndex": 14,
+              "step": 116,
+              "verdict": "zone_appended",
+              "acceptedUm": 225.10856367726257,
+              "inventoryPerUm": {
+                "Fe": 0.008935999999999984,
+                "Mo": 0.023028000000000003
+              },
+              "allocation": {
+                "schema": "graduated-competition-residual-v1",
+                "crystal_id": 44,
+                "scaling": 1,
+                "limiting_species": null,
+                "requested_per_species": {
+                  "Fe": 2.0115701250200186,
+                  "Mo": 5.183800004360003
+                },
+                "allocated_per_species": {
+                  "Fe": 2.0115701250200186,
+                  "Mo": 5.183800004360003
+                },
+                "allocation_rounds": 1
+              },
+              "budgetCap": null
+            }
+          },
+          {
+            "id": 46,
+            "mineral": "ferrimolybdite",
+            "born": 116,
+            "position": "on molybdenite #22",
+            "address": {
+              "vertexIndex": 843,
+              "ringIdx": 7,
+              "cellIdx": 3
+            },
+            "zoneCount": 1,
+            "zonesDigest": "998cab71f47a628ed37dcf01ff0aee6a34856343b461f78b23337bcea4362de2",
+            "zone": {
+              "id": 46,
+              "mineral": "ferrimolybdite",
+              "zoneIndex": 0,
+              "step": 116,
+              "verdict": "zone_appended",
+              "acceptedUm": 280.26381588140765,
+              "inventoryPerUm": {
+                "Fe": 0.008935999999999982,
+                "Mo": 0.023028000000000003
+              },
+              "allocation": {
+                "schema": "graduated-competition-residual-v1",
+                "crystal_id": 46,
+                "scaling": 0.8640991045038097,
+                "limiting_species": "Mo",
+                "requested_per_species": {
+                  "Fe": 2.8983220161469543,
+                  "Mo": 7.468952482971359
+                },
+                "allocated_per_species": {
+                  "Fe": 2.5044374587162594,
+                  "Mo": 6.453915152117057
+                },
+                "allocation_rounds": 2
+              },
+              "budgetCap": null
+            }
+          }
+        ]
+      },
+      "observed": {
+        "name": "molybdenum",
+        "origin": {
+          "commit": "1b8a9dfadc57ec969d69b5081738cd9c2f081cde",
+          "simVersion": 286,
+          "sourceHash": "8dc0fc120bdbe293a4a9a29741b15d843b1cbe8269e1f208b5f6860a01b589b8",
+          "bundleHash": "1477e141ef0c6fc74baf742a894cfadf1fb89137e28b74245dae6e4b201ba10b",
+          "modelDigestSha256": "6f03ef2a233521ab2d18d1c536974e18a0b0d470df45fd278c007e24e1b9036f",
+          "scenario": "porphyry",
+          "seed": 42,
+          "shapeSeed": 4,
+          "steps": 116
+        },
+        "executed": "d129ff97550226681af86fcafd05c230c6968b2f2cc17303aa7454ba94e55f66",
+        "terminal": "2e6977c0a1c3b0d2589cce0aa61eb2f910d7c97516c0b657be42815267127c43",
+        "returns": [
+          {
+            "id": 22,
+            "mineral": "molybdenite",
+            "thicknessUm": -20,
+            "inventory": {
+              "Mo": 0.15351999999999996,
+              "S": 0.10262400000000002
+            }
+          }
+        ],
+        "production": [
+          {
+            "id": 38,
+            "mineral": "ferrimolybdite",
+            "born": 88,
+            "position": "on molybdenite #22",
+            "address": {
+              "vertexIndex": 843,
+              "ringIdx": 7,
+              "cellIdx": 3
+            },
+            "zoneCount": 29,
+            "zonesDigest": "a095c352f3b35fa826d948561919d0110cefc52308bfe50835d834b2960850b9",
+            "zone": {
+              "id": 38,
+              "mineral": "ferrimolybdite",
+              "zoneIndex": 28,
+              "step": 116,
+              "verdict": "zone_appended",
+              "acceptedUm": 280.26381588140765,
+              "inventoryPerUm": {
+                "Fe": 0.008935999999999982,
+                "Mo": 0.023028
+              },
+              "allocation": {
+                "schema": "graduated-competition-residual-v1",
+                "crystal_id": 38,
+                "scaling": 0.9742931064964033,
+                "limiting_species": "Mo",
+                "requested_per_species": {
+                  "Fe": 2.5705174777663324,
+                  "Mo": 6.6242028287828
+                },
+                "allocated_per_species": {
+                  "Fe": 2.5044374587162594,
+                  "Mo": 6.453915152117057
+                },
+                "allocation_rounds": 2
+              },
+              "budgetCap": null
+            }
+          },
+          {
+            "id": 44,
+            "mineral": "ferrimolybdite",
+            "born": 102,
+            "position": "on molybdenite #22",
+            "address": {
+              "vertexIndex": 843,
+              "ringIdx": 7,
+              "cellIdx": 3
+            },
+            "zoneCount": 15,
+            "zonesDigest": "aa25ee81af4a7b4588f227647c20a0965c5d0dbd3bbe832a379623ecf8d886ab",
+            "zone": {
+              "id": 44,
+              "mineral": "ferrimolybdite",
+              "zoneIndex": 14,
+              "step": 116,
+              "verdict": "zone_appended",
+              "acceptedUm": 225.10856367726257,
+              "inventoryPerUm": {
+                "Fe": 0.008935999999999984,
+                "Mo": 0.023028000000000003
+              },
+              "allocation": {
+                "schema": "graduated-competition-residual-v1",
+                "crystal_id": 44,
+                "scaling": 1,
+                "limiting_species": null,
+                "requested_per_species": {
+                  "Fe": 2.0115701250200186,
+                  "Mo": 5.183800004360003
+                },
+                "allocated_per_species": {
+                  "Fe": 2.0115701250200186,
+                  "Mo": 5.183800004360003
+                },
+                "allocation_rounds": 1
+              },
+              "budgetCap": null
+            }
+          },
+          {
+            "id": 46,
+            "mineral": "ferrimolybdite",
+            "born": 116,
+            "position": "on molybdenite #22",
+            "address": {
+              "vertexIndex": 843,
+              "ringIdx": 7,
+              "cellIdx": 3
+            },
+            "zoneCount": 1,
+            "zonesDigest": "998cab71f47a628ed37dcf01ff0aee6a34856343b461f78b23337bcea4362de2",
+            "zone": {
+              "id": 46,
+              "mineral": "ferrimolybdite",
+              "zoneIndex": 0,
+              "step": 116,
+              "verdict": "zone_appended",
+              "acceptedUm": 280.26381588140765,
+              "inventoryPerUm": {
+                "Fe": 0.008935999999999982,
+                "Mo": 0.023028000000000003
+              },
+              "allocation": {
+                "schema": "graduated-competition-residual-v1",
+                "crystal_id": 46,
+                "scaling": 0.8640991045038097,
+                "limiting_species": "Mo",
+                "requested_per_species": {
+                  "Fe": 2.8983220161469543,
+                  "Mo": 7.468952482971359
+                },
+                "allocated_per_species": {
+                  "Fe": 2.5044374587162594,
+                  "Mo": 6.453915152117057
+                },
+                "allocation_rounds": 2
+              },
+              "budgetCap": null
+            }
+          }
+        ],
+        "observation": {
+          "cell": "cell:843",
+          "address": {
+            "vertexIndex": 843,
+            "ringIdx": 7,
+            "cellIdx": 3
+          },
+          "transport": {
+            "beforeDiffusion": {
+              "Ag": 7.6751914734144036,
+              "Al": 15,
+              "As": 14.08411138562477,
+              "Au": 1.8829303334158518,
+              "B": 0,
+              "Ba": 0,
+              "Be": 0,
+              "Bi": 29.9989069990787,
+              "CO3": 49.999685413614834,
+              "Ca": 80,
+              "Cd": 0,
+              "Cl": 600,
+              "Co": 0,
+              "Cr": 0,
+              "Cu": 119.99933072877475,
+              "Eh": 322.1090020402072,
+              "F": 5,
+              "Fe": 81.50378408694314,
+              "Ge": 0,
+              "Hg": 0,
+              "K": 40,
+              "Li": 0,
+              "Mg": 40,
+              "Mn": 2,
+              "Mo": 5.132644660859288,
+              "Na": 25,
+              "Ni": 0,
+              "O2": 1.7999999999884444,
+              "P": 0,
+              "Pb": 54.992701654729856,
+              "S": 234.02431380814357,
+              "S_elemental": 0,
+              "S_sulfate": 0,
+              "S_sulfide": 0,
+              "Sb": 24.999999999999773,
+              "Se": 0,
+              "SiO2": 1100,
+              "Sn": 0,
+              "Sr": 0,
+              "Te": 2,
+              "Ti": 25,
+              "U": 0,
+              "V": 0,
+              "W": 0,
+              "Y": 0,
+              "Zn": 0,
+              "concentration": 1,
+              "nativeSulfurPathway": null,
+              "pH": 4.201536339940423,
+              "reactiveSilicaFraction": 1,
+              "salinity": 10,
+              "sulfateInherited": false,
+              "sulfurPoolsExplicit": false
+            },
+            "rate": 0.05,
+            "step": 115,
+            "afterDiffusion": {
+              "Ag": 7.680338913826841,
+              "Al": 15,
+              "As": 14.09875913188569,
+              "Au": 1.8844841663618197,
+              "B": 0,
+              "Ba": 0,
+              "Be": 0,
+              "Bi": 29.998865751947044,
+              "CO3": 49.999637682276806,
+              "Ca": 80,
+              "Cd": 0,
+              "Cl": 600,
+              "Co": 0,
+              "Cr": 0,
+              "Cu": 119.99922865662671,
+              "Eh": 322.10900203988837,
+              "F": 5,
+              "Fe": 86.55780751037898,
+              "Ge": 0,
+              "Hg": 0,
+              "K": 40,
+              "Li": 0,
+              "Mg": 40,
+              "Mn": 2,
+              "Mo": 18.091630308594116,
+              "Na": 25,
+              "Ni": 0,
+              "O2": 1.7999999999851408,
+              "P": 0,
+              "Pb": 54.992139680005074,
+              "S": 234.00648353848547,
+              "S_elemental": 0,
+              "S_sulfate": 0,
+              "S_sulfide": 0,
+              "Sb": 24.999999999999627,
+              "Se": 0,
+              "SiO2": 1100,
+              "Sn": 0,
+              "Sr": 0,
+              "Te": 2,
+              "Ti": 25,
+              "U": 0,
+              "V": 0,
+              "W": 0,
+              "Y": 0,
+              "Zn": 0,
+              "concentration": 1,
+              "nativeSulfurPathway": null,
+              "pH": 4.192810826788898,
+              "reactiveSilicaFraction": 1,
+              "salinity": 10,
+              "sulfateInherited": false,
+              "sulfurPoolsExplicit": false
+            }
+          },
+          "scores": [
+            {
+              "mineral": "ferrimolybdite",
+              "baseInitiative": 30.871152616699803,
+              "modifiers": [
+                {
+                  "source": "temperature",
+                  "value": 2,
+                  "reason": "T=25.000000000000032 in sweet spot near 30"
+                },
+                {
+                  "source": "edge-of-gate",
+                  "value": 1,
+                  "reason": "σ/σ_crit=12.21 robust"
+                },
+                {
+                  "source": "surface-energy",
+                  "value": 1,
+                  "reason": "γ low (gypsum-class)"
+                },
+                {
+                  "source": "competition",
+                  "value": 0,
+                  "reason": "no shared-cation competitors"
+                },
+                {
+                  "source": "cascade-ripple",
+                  "value": -1,
+                  "reason": "2 cations: -1 ripple"
+                }
+              ],
+              "finalInitiative": 33.8711526166998,
+              "sigma": 12.211239685878873
+            }
+          ],
+          "dry": [
+            {
+              "id": 38,
+              "mineral": "ferrimolybdite",
+              "sigma": 12.211239685878873,
+              "localTemperature": 25.000000000000032,
+              "engineThicknessUm": 57.53172510667708
+            },
+            {
+              "id": 44,
+              "mineral": "ferrimolybdite",
+              "sigma": 12.211239685878873,
+              "localTemperature": 25.000000000000032,
+              "engineThicknessUm": 45.02171273545251
+            },
+            {
+              "id": 46,
+              "mineral": "ferrimolybdite",
+              "sigma": 12.211239685878873,
+              "localTemperature": 25.000000000000032,
+              "engineThicknessUm": 64.86844261743406
+            }
+          ],
+          "applications": [
+            {
+              "id": 38,
+              "mineral": "ferrimolybdite",
+              "beforeBurialUm": 56.05276317628153,
+              "buried": false,
+              "burialMultiplier": null,
+              "capacity": [
+                {
+                  "species": "Fe",
+                  "reservoir": "Fe",
+                  "coefficient": 2,
+                  "available": 86.55780751037898,
+                  "demandPerUm": 0.008936000000000001,
+                  "supportedUm": 9686.415343596573
+                },
+                {
+                  "species": "Mo",
+                  "reservoir": "Mo",
+                  "coefficient": 3,
+                  "available": 18.245150308594116,
+                  "demandPerUm": 0.023028000000000003,
+                  "supportedUm": 792.3028621067446
+                }
+              ],
+              "debits": [
+                {
+                  "reservoir": "Fe",
+                  "before": 86.55780751037898,
+                  "after": 84.05337005166272,
+                  "amount": 2.5044374587162537
+                },
+                {
+                  "reservoir": "Mo",
+                  "before": 18.245150308594116,
+                  "after": 11.791235156477061,
+                  "amount": 6.453915152117055
+                }
+              ],
+              "afterBurialUm": 56.05276317628153,
+              "fill": {
+                "scope": "cavity",
+                "fraction": 0.11621625877138833,
+                "multiplier": 1
+              },
+              "preBudget": {
+                "fingerprint": "3db9826da4e75a008bc7b230b8057c20f485b5995acf651c48cc0cf4640ea5b9",
+                "fluid": {
+                  "Ag": 7.680338913826841,
+                  "Al": 15,
+                  "As": 14.09875913188569,
+                  "Au": 1.8844841663618197,
+                  "B": 0,
+                  "Ba": 0,
+                  "Be": 0,
+                  "Bi": 29.998865751947044,
+                  "CO3": 49.999637682276806,
+                  "Ca": 80,
+                  "Cd": 0,
+                  "Cl": 600,
+                  "Co": 0,
+                  "Cr": 0,
+                  "Cu": 119.99922865662671,
+                  "Eh": 322.10900203988837,
+                  "F": 5,
+                  "Fe": 86.55780751037898,
+                  "Ge": 0,
+                  "Hg": 0,
+                  "K": 40,
+                  "Li": 0,
+                  "Mg": 40,
+                  "Mn": 2,
+                  "Mo": 18.245150308594116,
+                  "Na": 25,
+                  "Ni": 0,
+                  "O2": 1.7999999999851408,
+                  "P": 0,
+                  "Pb": 54.992139680005074,
+                  "S": 234.10910753848546,
+                  "S_elemental": 0,
+                  "S_sulfate": 0,
+                  "S_sulfide": 0,
+                  "Sb": 24.999999999999627,
+                  "Se": 0,
+                  "SiO2": 1100,
+                  "Sn": 0,
+                  "Sr": 0,
+                  "Te": 2,
+                  "Ti": 25,
+                  "U": 0,
+                  "V": 0,
+                  "W": 0,
+                  "Y": 0,
+                  "Zn": 0,
+                  "concentration": 1,
+                  "nativeSulfurPathway": null,
+                  "pH": 4.192810826788898,
+                  "reactiveSilicaFraction": 1,
+                  "salinity": 10,
+                  "sulfateInherited": false,
+                  "sulfurPoolsExplicit": false
+                },
+                "requestedThicknessUm": 280.26381588140765
+              },
+              "produced": {
+                "id": 38,
+                "mineral": "ferrimolybdite",
+                "zoneIndex": 28,
+                "step": 116,
+                "verdict": "zone_appended",
+                "acceptedUm": 280.26381588140765,
+                "inventoryPerUm": {
+                  "Fe": 0.008935999999999982,
+                  "Mo": 0.023028
+                },
+                "allocation": {
+                  "schema": "graduated-competition-residual-v1",
+                  "crystal_id": 38,
+                  "scaling": 0.9742931064964033,
+                  "limiting_species": "Mo",
+                  "requested_per_species": {
+                    "Fe": 2.5705174777663324,
+                    "Mo": 6.6242028287828
+                  },
+                  "allocated_per_species": {
+                    "Fe": 2.5044374587162594,
+                    "Mo": 6.453915152117057
+                  },
+                  "allocation_rounds": 2
+                },
+                "budgetCap": null
+              }
+            },
+            {
+              "id": 44,
+              "mineral": "ferrimolybdite",
+              "beforeBurialUm": 45.02171273545251,
+              "buried": false,
+              "burialMultiplier": null,
+              "capacity": [
+                {
+                  "species": "Fe",
+                  "reservoir": "Fe",
+                  "coefficient": 2,
+                  "available": 84.05337005166272,
+                  "demandPerUm": 0.008936000000000001,
+                  "supportedUm": 9406.151527715165
+                },
+                {
+                  "species": "Mo",
+                  "reservoir": "Mo",
+                  "coefficient": 3,
+                  "available": 11.791235156477061,
+                  "demandPerUm": 0.023028000000000003,
+                  "supportedUm": 512.039046225337
+                }
+              ],
+              "debits": [
+                {
+                  "reservoir": "Fe",
+                  "before": 84.05337005166272,
+                  "after": 82.04179992664271,
+                  "amount": 2.0115701250200146
+                },
+                {
+                  "reservoir": "Mo",
+                  "before": 11.791235156477061,
+                  "after": 6.607435152117058,
+                  "amount": 5.183800004360003
+                }
+              ],
+              "afterBurialUm": 45.02171273545251,
+              "fill": {
+                "scope": "cavity",
+                "fraction": 0.11644984220123342,
+                "multiplier": 1
+              },
+              "preBudget": {
+                "fingerprint": "9c8d345f2b8414ecc1e27d754751041618a076ce86bbdf826aad207d842ab5f9",
+                "fluid": {
+                  "Ag": 7.680338913826841,
+                  "Al": 15,
+                  "As": 14.09875913188569,
+                  "Au": 1.8844841663618197,
+                  "B": 0,
+                  "Ba": 0,
+                  "Be": 0,
+                  "Bi": 29.998865751947044,
+                  "CO3": 49.999637682276806,
+                  "Ca": 80,
+                  "Cd": 0,
+                  "Cl": 600,
+                  "Co": 0,
+                  "Cr": 0,
+                  "Cu": 119.99922865662671,
+                  "Eh": 322.10900203988837,
+                  "F": 5,
+                  "Fe": 84.05337005166272,
+                  "Ge": 0,
+                  "Hg": 0,
+                  "K": 40,
+                  "Li": 0,
+                  "Mg": 40,
+                  "Mn": 2,
+                  "Mo": 11.791235156477061,
+                  "Na": 25,
+                  "Ni": 0,
+                  "O2": 1.7999999999851408,
+                  "P": 0,
+                  "Pb": 54.992139680005074,
+                  "S": 234.10910753848546,
+                  "S_elemental": 0,
+                  "S_sulfate": 0,
+                  "S_sulfide": 0,
+                  "Sb": 24.999999999999627,
+                  "Se": 0,
+                  "SiO2": 1100,
+                  "Sn": 0,
+                  "Sr": 0,
+                  "Te": 2,
+                  "Ti": 25,
+                  "U": 0,
+                  "V": 0,
+                  "W": 0,
+                  "Y": 0,
+                  "Zn": 0,
+                  "concentration": 1,
+                  "nativeSulfurPathway": null,
+                  "pH": 4.192810826788898,
+                  "reactiveSilicaFraction": 1,
+                  "salinity": 10,
+                  "sulfateInherited": false,
+                  "sulfurPoolsExplicit": false
+                },
+                "requestedThicknessUm": 225.10856367726257
+              },
+              "produced": {
+                "id": 44,
+                "mineral": "ferrimolybdite",
+                "zoneIndex": 14,
+                "step": 116,
+                "verdict": "zone_appended",
+                "acceptedUm": 225.10856367726257,
+                "inventoryPerUm": {
+                  "Fe": 0.008935999999999984,
+                  "Mo": 0.023028000000000003
+                },
+                "allocation": {
+                  "schema": "graduated-competition-residual-v1",
+                  "crystal_id": 44,
+                  "scaling": 1,
+                  "limiting_species": null,
+                  "requested_per_species": {
+                    "Fe": 2.0115701250200186,
+                    "Mo": 5.183800004360003
+                  },
+                  "allocated_per_species": {
+                    "Fe": 2.0115701250200186,
+                    "Mo": 5.183800004360003
+                  },
+                  "allocation_rounds": 1
+                },
+                "budgetCap": null
+              }
+            },
+            {
+              "id": 46,
+              "mineral": "ferrimolybdite",
+              "beforeBurialUm": 56.05276317628153,
+              "buried": false,
+              "burialMultiplier": null,
+              "capacity": [
+                {
+                  "species": "Fe",
+                  "reservoir": "Fe",
+                  "coefficient": 2,
+                  "available": 82.04179992664271,
+                  "demandPerUm": 0.008936000000000001,
+                  "supportedUm": 9181.042964037902
+                },
+                {
+                  "species": "Mo",
+                  "reservoir": "Mo",
+                  "coefficient": 3,
+                  "available": 6.607435152117058,
+                  "demandPerUm": 0.023028000000000003,
+                  "supportedUm": 286.9304825480744
+                }
+              ],
+              "debits": [
+                {
+                  "reservoir": "Fe",
+                  "before": 82.04179992664271,
+                  "after": 79.53736246792646,
+                  "amount": 2.5044374587162537
+                },
+                {
+                  "reservoir": "Mo",
+                  "before": 6.607435152117058,
+                  "after": 0.1535200000000021,
+                  "amount": 6.453915152117056
+                }
+              ],
+              "afterBurialUm": 56.05276317628153,
+              "fill": {
+                "scope": "cavity",
+                "fraction": 0.1164757318814032,
+                "multiplier": 1
+              },
+              "preBudget": {
+                "fingerprint": "81a2fdb8fd06100983e8cd2ac903b8bc0ffad3d4d7e55315f04a48c16594a460",
+                "fluid": {
+                  "Ag": 7.680338913826841,
+                  "Al": 15,
+                  "As": 14.09875913188569,
+                  "Au": 1.8844841663618197,
+                  "B": 0,
+                  "Ba": 0,
+                  "Be": 0,
+                  "Bi": 29.998865751947044,
+                  "CO3": 49.999637682276806,
+                  "Ca": 80,
+                  "Cd": 0,
+                  "Cl": 600,
+                  "Co": 0,
+                  "Cr": 0,
+                  "Cu": 119.99922865662671,
+                  "Eh": 322.10900203988837,
+                  "F": 5,
+                  "Fe": 82.04179992664271,
+                  "Ge": 0,
+                  "Hg": 0,
+                  "K": 40,
+                  "Li": 0,
+                  "Mg": 40,
+                  "Mn": 2,
+                  "Mo": 6.607435152117058,
+                  "Na": 25,
+                  "Ni": 0,
+                  "O2": 1.7999999999851408,
+                  "P": 0,
+                  "Pb": 54.992139680005074,
+                  "S": 234.10910753848546,
+                  "S_elemental": 0,
+                  "S_sulfate": 0,
+                  "S_sulfide": 0,
+                  "Sb": 24.999999999999627,
+                  "Se": 0,
+                  "SiO2": 1100,
+                  "Sn": 0,
+                  "Sr": 0,
+                  "Te": 2,
+                  "Ti": 25,
+                  "U": 0,
+                  "V": 0,
+                  "W": 0,
+                  "Y": 0,
+                  "Zn": 0,
+                  "concentration": 1,
+                  "nativeSulfurPathway": null,
+                  "pH": 4.192810826788898,
+                  "reactiveSilicaFraction": 1,
+                  "salinity": 10,
+                  "sulfateInherited": false,
+                  "sulfurPoolsExplicit": false
+                },
+                "requestedThicknessUm": 280.26381588140765
+              },
+              "produced": {
+                "id": 46,
+                "mineral": "ferrimolybdite",
+                "zoneIndex": 0,
+                "step": 116,
+                "verdict": "zone_appended",
+                "acceptedUm": 280.26381588140765,
+                "inventoryPerUm": {
+                  "Fe": 0.008935999999999982,
+                  "Mo": 0.023028000000000003
+                },
+                "allocation": {
+                  "schema": "graduated-competition-residual-v1",
+                  "crystal_id": 46,
+                  "scaling": 0.8640991045038097,
+                  "limiting_species": "Mo",
+                  "requested_per_species": {
+                    "Fe": 2.8983220161469543,
+                    "Mo": 7.468952482971359
+                  },
+                  "allocated_per_species": {
+                    "Fe": 2.5044374587162594,
+                    "Mo": 6.453915152117057
+                  },
+                  "allocation_rounds": 2
+                },
+                "budgetCap": null
+              }
+            }
+          ],
+          "returns": [
+            {
+              "id": 22,
+              "mineral": "molybdenite",
+              "before": {
+                "Ag": 7.680338913826841,
+                "Al": 15,
+                "As": 14.09875913188569,
+                "Au": 1.8844841663618197,
+                "B": 0,
+                "Ba": 0,
+                "Be": 0,
+                "Bi": 29.998865751947044,
+                "CO3": 49.999637682276806,
+                "Ca": 80,
+                "Cd": 0,
+                "Cl": 600,
+                "Co": 0,
+                "Cr": 0,
+                "Cu": 119.99922865662671,
+                "Eh": 322.10900203988837,
+                "F": 5,
+                "Fe": 86.55780751037898,
+                "Ge": 0,
+                "Hg": 0,
+                "K": 40,
+                "Li": 0,
+                "Mg": 40,
+                "Mn": 2,
+                "Mo": 18.091630308594116,
+                "Na": 25,
+                "Ni": 0,
+                "O2": 1.7999999999851408,
+                "P": 0,
+                "Pb": 54.992139680005074,
+                "S": 234.00648353848547,
+                "S_elemental": 0,
+                "S_sulfate": 0,
+                "S_sulfide": 0,
+                "Sb": 24.999999999999627,
+                "Se": 0,
+                "SiO2": 1100,
+                "Sn": 0,
+                "Sr": 0,
+                "Te": 2,
+                "Ti": 25,
+                "U": 0,
+                "V": 0,
+                "W": 0,
+                "Y": 0,
+                "Zn": 0,
+                "concentration": 1,
+                "nativeSulfurPathway": null,
+                "pH": 4.192810826788898,
+                "reactiveSilicaFraction": 1,
+                "salinity": 10,
+                "sulfateInherited": false,
+                "sulfurPoolsExplicit": false
+              },
+              "after": {
+                "Ag": 7.680338913826841,
+                "Al": 15,
+                "As": 14.09875913188569,
+                "Au": 1.8844841663618197,
+                "B": 0,
+                "Ba": 0,
+                "Be": 0,
+                "Bi": 29.998865751947044,
+                "CO3": 49.999637682276806,
+                "Ca": 80,
+                "Cd": 0,
+                "Cl": 600,
+                "Co": 0,
+                "Cr": 0,
+                "Cu": 119.99922865662671,
+                "Eh": 322.10900203988837,
+                "F": 5,
+                "Fe": 86.55780751037898,
+                "Ge": 0,
+                "Hg": 0,
+                "K": 40,
+                "Li": 0,
+                "Mg": 40,
+                "Mn": 2,
+                "Mo": 18.245150308594116,
+                "Na": 25,
+                "Ni": 0,
+                "O2": 1.7999999999851408,
+                "P": 0,
+                "Pb": 54.992139680005074,
+                "S": 234.10910753848546,
+                "S_elemental": 0,
+                "S_sulfate": 0,
+                "S_sulfide": 0,
+                "Sb": 24.999999999999627,
+                "Se": 0,
+                "SiO2": 1100,
+                "Sn": 0,
+                "Sr": 0,
+                "Te": 2,
+                "Ti": 25,
+                "U": 0,
+                "V": 0,
+                "W": 0,
+                "Y": 0,
+                "Zn": 0,
+                "concentration": 1,
+                "nativeSulfurPathway": null,
+                "pH": 4.192810826788898,
+                "reactiveSilicaFraction": 1,
+                "salinity": 10,
+                "sulfateInherited": false,
+                "sulfurPoolsExplicit": false
+              },
+              "thicknessUm": -20,
+              "inventory": {
+                "Mo": 0.15351999999999996,
+                "S": 0.10262400000000002
+              }
+            }
+          ],
+          "preStep": "b61bdad2808f39f6bc30f516315b1d77ce7b5f1febb945369ba4633332d12dfe",
+          "prior": [
+            {
+              "id": 38,
+              "mineral": "ferrimolybdite",
+              "born": 88,
+              "position": "on molybdenite #22",
+              "address": {
+                "vertexIndex": 843,
+                "ringIdx": 7,
+                "cellIdx": 3
+              },
+              "zoneCount": 28,
+              "zonesDigest": "843b4b336981b29d71a68d20f409c671b2bbdc6c416ecdabf797d8d74373347a"
+            },
+            {
+              "id": 44,
+              "mineral": "ferrimolybdite",
+              "born": 102,
+              "position": "on molybdenite #22",
+              "address": {
+                "vertexIndex": 843,
+                "ringIdx": 7,
+                "cellIdx": 3
+              },
+              "zoneCount": 14,
+              "zonesDigest": "c1bd493aafc31e5085167e5258f754c503e6807da1fb0571346a9155f2a77350"
+            }
+          ],
+          "preAllocation": {
+            "fingerprint": "dbe9ca2ed2594b5b3438ad8f1c6a09982982f22c8ae9bd690cd628f560885902",
+            "localFluid": {
+              "Ag": 7.680338913826841,
+              "Al": 15,
+              "As": 14.09875913188569,
+              "Au": 1.8844841663618197,
+              "B": 0,
+              "Ba": 0,
+              "Be": 0,
+              "Bi": 29.998865751947044,
+              "CO3": 49.999637682276806,
+              "Ca": 80,
+              "Cd": 0,
+              "Cl": 600,
+              "Co": 0,
+              "Cr": 0,
+              "Cu": 119.99922865662671,
+              "Eh": 322.10900203988837,
+              "F": 5,
+              "Fe": 86.55780751037898,
+              "Ge": 0,
+              "Hg": 0,
+              "K": 40,
+              "Li": 0,
+              "Mg": 40,
+              "Mn": 2,
+              "Mo": 18.091630308594116,
+              "Na": 25,
+              "Ni": 0,
+              "O2": 1.7999999999851408,
+              "P": 0,
+              "Pb": 54.992139680005074,
+              "S": 234.00648353848547,
+              "S_elemental": 0,
+              "S_sulfate": 0,
+              "S_sulfide": 0,
+              "Sb": 24.999999999999627,
+              "Se": 0,
+              "SiO2": 1100,
+              "Sn": 0,
+              "Sr": 0,
+              "Te": 2,
+              "Ti": 25,
+              "U": 0,
+              "V": 0,
+              "W": 0,
+              "Y": 0,
+              "Zn": 0,
+              "concentration": 1,
+              "nativeSulfurPathway": null,
+              "pH": 4.192810826788898,
+              "reactiveSilicaFraction": 1,
+              "salinity": 10,
+              "sulfateInherited": false,
+              "sulfurPoolsExplicit": false
+            },
+            "activeMinerals": [
+              "ferrimolybdite",
+              "ferrimolybdite",
+              "ferrimolybdite"
+            ],
+            "sameVoxelAsDiffusion": true
+          },
+          "runs": [
+            {
+              "crystal_id": 38,
+              "mineral": "ferrimolybdite",
+              "sigma": 12.211239685878873,
+              "initiative": 33.8711526166998,
+              "desired_thickness_um": 287.6586255333854,
+              "debit_per_species": {
+                "Fe": 2.5705174777663324,
+                "Mo": 6.6242028287828
+              }
+            },
+            {
+              "crystal_id": 44,
+              "mineral": "ferrimolybdite",
+              "sigma": 12.211239685878873,
+              "initiative": 33.8711526166998,
+              "desired_thickness_um": 225.10856367726257,
+              "debit_per_species": {
+                "Fe": 2.0115701250200186,
+                "Mo": 5.183800004360003
+              }
+            },
+            {
+              "crystal_id": 46,
+              "mineral": "ferrimolybdite",
+              "sigma": 12.211239685878873,
+              "initiative": 33.8711526166998,
+              "desired_thickness_um": 324.3422130871703,
+              "debit_per_species": {
+                "Fe": 2.8983220161469543,
+                "Mo": 7.468952482971359
+              }
+            }
+          ],
+          "timeScale": 5,
+          "allocations": [
+            {
+              "crystal_id": 38,
+              "scaling": 0.9742931064964033,
+              "limiting_species": "Mo",
+              "requested_per_species": {
+                "Fe": 2.5705174777663324,
+                "Mo": 6.6242028287828
+              },
+              "allocated_per_species": {
+                "Fe": 2.5044374587162594,
+                "Mo": 6.453915152117057
+              },
+              "allocation_rounds": 2,
+              "why": "Mo-limited after residual redistribution (scaling 97%)"
+            },
+            {
+              "crystal_id": 44,
+              "scaling": 1,
+              "limiting_species": null,
+              "requested_per_species": {
+                "Fe": 2.0115701250200186,
+                "Mo": 5.183800004360003
+              },
+              "allocated_per_species": {
+                "Fe": 2.0115701250200186,
+                "Mo": 5.183800004360003
+              },
+              "allocation_rounds": 1,
+              "why": "no rationing — full growth"
+            },
+            {
+              "crystal_id": 46,
+              "scaling": 0.8640991045038097,
+              "limiting_species": "Mo",
+              "requested_per_species": {
+                "Fe": 2.8983220161469543,
+                "Mo": 7.468952482971359
+              },
+              "allocated_per_species": {
+                "Fe": 2.5044374587162594,
+                "Mo": 6.453915152117057
+              },
+              "allocation_rounds": 2,
+              "why": "Mo-limited after residual redistribution (scaling 86%)"
+            }
+          ],
+          "beforeNextDiffusion": {
+            "Ag": 7.680338913826841,
+            "Al": 15,
+            "As": 14.09875913188569,
+            "Au": 1.8844841663618197,
+            "B": 0,
+            "Ba": 0,
+            "Be": 0,
+            "Bi": 29.998865751947044,
+            "CO3": 49.999637682276806,
+            "Ca": 80,
+            "Cd": 0,
+            "Cl": 600,
+            "Co": 0,
+            "Cr": 0,
+            "Cu": 119.99922865662671,
+            "Eh": 322.10900203988837,
+            "F": 5,
+            "Fe": 79.53736246792646,
+            "Ge": 0,
+            "Hg": 0,
+            "K": 40,
+            "Li": 0,
+            "Mg": 40,
+            "Mn": 2,
+            "Mo": 0.1535200000000021,
+            "Na": 25,
+            "Ni": 0,
+            "O2": 1.7999999999851408,
+            "P": 0,
+            "Pb": 54.992139680005074,
+            "S": 234.10910753848546,
+            "S_elemental": 0,
+            "S_sulfate": 0,
+            "S_sulfide": 0,
+            "Sb": 24.999999999999627,
+            "Se": 0,
+            "SiO2": 1100,
+            "Sn": 0,
+            "Sr": 0,
+            "Te": 2,
+            "Ti": 25,
+            "U": 0,
+            "V": 0,
+            "W": 0,
+            "Y": 0,
+            "Zn": 0,
+            "concentration": 1,
+            "nativeSulfurPathway": null,
+            "pH": 4.192810826788898,
+            "reactiveSilicaFraction": 1,
+            "salinity": 10,
+            "sulfateInherited": false,
+            "sulfurPoolsExplicit": false
+          },
+          "births": [
+            {
+              "id": 46,
+              "mineral": "ferrimolybdite",
+              "born": 116,
+              "position": "on molybdenite #22",
+              "address": {
+                "vertexIndex": 843,
+                "ringIdx": 7,
+                "cellIdx": 3
+              },
+              "before": "c991dcb3ece39d89f410d1ff41fe264b5f1ddc33de6642da1aba7ba014e31cdf",
+              "rngState": 11299053005,
+              "registered": true
+            }
+          ],
+          "engineEntries": [
+            {
+              "id": 38,
+              "rngState": 4382936990551
+            },
+            {
+              "id": 44,
+              "rngState": 4393926385429
+            },
+            {
+              "id": 46,
+              "rngState": 4397589517055
+            }
+          ]
+        }
+      },
+      "manifest": [
+        {
+          "id": "diffusion",
+          "scope": "voxel-grid",
+          "owner": "Vugg",
+          "stage": "previous-step/diffuse",
+          "value": 0.05,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "transport/cell:843",
+          "scope": "chemistry-cell",
+          "owner": "cell:843",
+          "stage": "previous-step/voxel-observation",
+          "value": "4977d3adaccf8d1cd8bb5a2d60cab346c6f20a6f852cc55a1dee223404d28d00",
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "ferrimolybdite/base",
+          "scope": "mineral-in-cell",
+          "owner": "cell:843/ferrimolybdite",
+          "stage": "computeInitiative",
+          "value": 30.871152616699803,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "ferrimolybdite/temperature",
+          "scope": "mineral-in-cell",
+          "owner": "cell:843/ferrimolybdite",
+          "stage": "computeInitiative",
+          "value": 2,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "ferrimolybdite/edge-of-gate",
+          "scope": "mineral-in-cell",
+          "owner": "cell:843/ferrimolybdite",
+          "stage": "computeInitiative",
+          "value": 1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "ferrimolybdite/surface-energy",
+          "scope": "mineral",
+          "owner": "ferrimolybdite",
+          "stage": "computeInitiative",
+          "value": 1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "ferrimolybdite/competition",
+          "scope": "mineral-in-cell",
+          "owner": "cell:843/ferrimolybdite",
+          "stage": "computeInitiative",
+          "value": 0,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "ferrimolybdite/cascade-ripple",
+          "scope": "mineral",
+          "owner": "ferrimolybdite",
+          "stage": "computeInitiative",
+          "value": -1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "allocation",
+          "scope": "chemistry-cell",
+          "owner": "cell:843",
+          "stage": "computeGraduatedAllocations",
+          "value": "3e93b88da1e5c846d4f977840222dc6372f7a5252c41b2cd7eda110741db5e4f",
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "crystal:22/return",
+          "scope": "crystal-in-cell",
+          "owner": "cell:843/crystal:22",
+          "stage": "dissolution",
+          "value": "67d316521a693e3aff412e665913fefcfc589be2cdefeac65fbdf902de39fca7",
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "crystal:38/fill",
+          "scope": "cavity",
+          "owner": "vug",
+          "stage": "fill-check",
+          "value": 1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "crystal:38/budget",
+          "scope": "crystal-in-cell",
+          "owner": "cell:843/crystal:38",
+          "stage": "formula-budget",
+          "value": "28518794c4fb6c3814a0807a925f1e28784b8bc461a9208a9dabf62294c0b7ac",
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "crystal:44/fill",
+          "scope": "cavity",
+          "owner": "vug",
+          "stage": "fill-check",
+          "value": 1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "crystal:44/budget",
+          "scope": "crystal-in-cell",
+          "owner": "cell:843/crystal:44",
+          "stage": "formula-budget",
+          "value": "5cabe95c7c051afd052a1fafc237e9d7adf2858a3cbd6bde09b4d604ff0edef7",
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "crystal:46/fill",
+          "scope": "cavity",
+          "owner": "vug",
+          "stage": "fill-check",
+          "value": 1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "crystal:46/budget",
+          "scope": "crystal-in-cell",
+          "owner": "cell:843/crystal:46",
+          "stage": "formula-budget",
+          "value": "a15c29f1c7e3fd1ddf7a196215ff8714138a1a539957bfa51393bfe62d3f4d79",
+          "count": 1,
+          "adapterApplications": 0
+        }
+      ]
+    },
+    {
+      "control": {
+        "name": "molybdenum-without-46",
+        "origin": {
+          "commit": "1b8a9dfadc57ec969d69b5081738cd9c2f081cde",
+          "simVersion": 286,
+          "sourceHash": "8dc0fc120bdbe293a4a9a29741b15d843b1cbe8269e1f208b5f6860a01b589b8",
+          "bundleHash": "1477e141ef0c6fc74baf742a894cfadf1fb89137e28b74245dae6e4b201ba10b",
+          "modelDigestSha256": "6f03ef2a233521ab2d18d1c536974e18a0b0d470df45fd278c007e24e1b9036f",
+          "scenario": "porphyry",
+          "seed": 42,
+          "shapeSeed": 4,
+          "steps": 116
+        },
+        "executed": "b1a808ab37d933db4328a0152fac3a35ad42aad9c85604a086bb3c74582a8f24",
+        "terminal": "fe2742eaf47e7c1f43d546fc15c9fd3c6d36c43ea1c469312de5b764c84e60c5",
+        "returns": [
+          {
+            "id": 22,
+            "mineral": "molybdenite",
+            "thicknessUm": -20,
+            "inventory": {
+              "Mo": 0.15351999999999996,
+              "S": 0.10262400000000002
+            }
+          }
+        ],
+        "production": [
+          {
+            "id": 38,
+            "mineral": "ferrimolybdite",
+            "born": 88,
+            "position": "on molybdenite #22",
+            "address": {
+              "vertexIndex": 843,
+              "ringIdx": 7,
+              "cellIdx": 3
+            },
+            "zoneCount": 29,
+            "zonesDigest": "a22a8e8ffc5be8db86c93f342410fd5421835368f77f8779a9b6d7f4f1de309c",
+            "zone": {
+              "id": 38,
+              "mineral": "ferrimolybdite",
+              "zoneIndex": 28,
+              "step": 116,
+              "verdict": "zone_appended",
+              "acceptedUm": 287.6586255333854,
+              "inventoryPerUm": {
+                "Fe": 0.008935999999999994,
+                "Mo": 0.023028
+              },
+              "allocation": {
+                "schema": "graduated-competition-residual-v1",
+                "crystal_id": 38,
+                "scaling": 1,
+                "limiting_species": null,
+                "requested_per_species": {
+                  "Fe": 2.5705174777663324,
+                  "Mo": 6.6242028287828
+                },
+                "allocated_per_species": {
+                  "Fe": 2.5705174777663324,
+                  "Mo": 6.6242028287828
+                },
+                "allocation_rounds": 1
+              },
+              "budgetCap": null
+            }
+          },
+          {
+            "id": 44,
+            "mineral": "ferrimolybdite",
+            "born": 102,
+            "position": "on molybdenite #22",
+            "address": {
+              "vertexIndex": 843,
+              "ringIdx": 7,
+              "cellIdx": 3
+            },
+            "zoneCount": 15,
+            "zonesDigest": "aa25ee81af4a7b4588f227647c20a0965c5d0dbd3bbe832a379623ecf8d886ab",
+            "zone": {
+              "id": 44,
+              "mineral": "ferrimolybdite",
+              "zoneIndex": 14,
+              "step": 116,
+              "verdict": "zone_appended",
+              "acceptedUm": 225.10856367726257,
+              "inventoryPerUm": {
+                "Fe": 0.008935999999999984,
+                "Mo": 0.023028000000000003
+              },
+              "allocation": {
+                "schema": "graduated-competition-residual-v1",
+                "crystal_id": 44,
+                "scaling": 1,
+                "limiting_species": null,
+                "requested_per_species": {
+                  "Fe": 2.0115701250200186,
+                  "Mo": 5.183800004360003
+                },
+                "allocated_per_species": {
+                  "Fe": 2.0115701250200186,
+                  "Mo": 5.183800004360003
+                },
+                "allocation_rounds": 1
+              },
+              "budgetCap": null
+            }
+          }
+        ]
+      },
+      "observed": {
+        "name": "molybdenum-without-46",
+        "origin": {
+          "commit": "1b8a9dfadc57ec969d69b5081738cd9c2f081cde",
+          "simVersion": 286,
+          "sourceHash": "8dc0fc120bdbe293a4a9a29741b15d843b1cbe8269e1f208b5f6860a01b589b8",
+          "bundleHash": "1477e141ef0c6fc74baf742a894cfadf1fb89137e28b74245dae6e4b201ba10b",
+          "modelDigestSha256": "6f03ef2a233521ab2d18d1c536974e18a0b0d470df45fd278c007e24e1b9036f",
+          "scenario": "porphyry",
+          "seed": 42,
+          "shapeSeed": 4,
+          "steps": 116
+        },
+        "executed": "ee3f3275f1f919aa83cf4c932969771a51a678bf92e6c839bd2267b2b9b2883d",
+        "terminal": "fe2742eaf47e7c1f43d546fc15c9fd3c6d36c43ea1c469312de5b764c84e60c5",
+        "returns": [
+          {
+            "id": 22,
+            "mineral": "molybdenite",
+            "thicknessUm": -20,
+            "inventory": {
+              "Mo": 0.15351999999999996,
+              "S": 0.10262400000000002
+            }
+          }
+        ],
+        "production": [
+          {
+            "id": 38,
+            "mineral": "ferrimolybdite",
+            "born": 88,
+            "position": "on molybdenite #22",
+            "address": {
+              "vertexIndex": 843,
+              "ringIdx": 7,
+              "cellIdx": 3
+            },
+            "zoneCount": 29,
+            "zonesDigest": "a22a8e8ffc5be8db86c93f342410fd5421835368f77f8779a9b6d7f4f1de309c",
+            "zone": {
+              "id": 38,
+              "mineral": "ferrimolybdite",
+              "zoneIndex": 28,
+              "step": 116,
+              "verdict": "zone_appended",
+              "acceptedUm": 287.6586255333854,
+              "inventoryPerUm": {
+                "Fe": 0.008935999999999994,
+                "Mo": 0.023028
+              },
+              "allocation": {
+                "schema": "graduated-competition-residual-v1",
+                "crystal_id": 38,
+                "scaling": 1,
+                "limiting_species": null,
+                "requested_per_species": {
+                  "Fe": 2.5705174777663324,
+                  "Mo": 6.6242028287828
+                },
+                "allocated_per_species": {
+                  "Fe": 2.5705174777663324,
+                  "Mo": 6.6242028287828
+                },
+                "allocation_rounds": 1
+              },
+              "budgetCap": null
+            }
+          },
+          {
+            "id": 44,
+            "mineral": "ferrimolybdite",
+            "born": 102,
+            "position": "on molybdenite #22",
+            "address": {
+              "vertexIndex": 843,
+              "ringIdx": 7,
+              "cellIdx": 3
+            },
+            "zoneCount": 15,
+            "zonesDigest": "aa25ee81af4a7b4588f227647c20a0965c5d0dbd3bbe832a379623ecf8d886ab",
+            "zone": {
+              "id": 44,
+              "mineral": "ferrimolybdite",
+              "zoneIndex": 14,
+              "step": 116,
+              "verdict": "zone_appended",
+              "acceptedUm": 225.10856367726257,
+              "inventoryPerUm": {
+                "Fe": 0.008935999999999984,
+                "Mo": 0.023028000000000003
+              },
+              "allocation": {
+                "schema": "graduated-competition-residual-v1",
+                "crystal_id": 44,
+                "scaling": 1,
+                "limiting_species": null,
+                "requested_per_species": {
+                  "Fe": 2.0115701250200186,
+                  "Mo": 5.183800004360003
+                },
+                "allocated_per_species": {
+                  "Fe": 2.0115701250200186,
+                  "Mo": 5.183800004360003
+                },
+                "allocation_rounds": 1
+              },
+              "budgetCap": null
+            }
+          }
+        ],
+        "observation": {
+          "cell": "cell:843",
+          "address": {
+            "vertexIndex": 843,
+            "ringIdx": 7,
+            "cellIdx": 3
+          },
+          "transport": {
+            "beforeDiffusion": {
+              "Ag": 7.6751914734144036,
+              "Al": 15,
+              "As": 14.08411138562477,
+              "Au": 1.8829303334158518,
+              "B": 0,
+              "Ba": 0,
+              "Be": 0,
+              "Bi": 29.9989069990787,
+              "CO3": 49.999685413614834,
+              "Ca": 80,
+              "Cd": 0,
+              "Cl": 600,
+              "Co": 0,
+              "Cr": 0,
+              "Cu": 119.99933072877475,
+              "Eh": 322.1090020402072,
+              "F": 5,
+              "Fe": 81.50378408694314,
+              "Ge": 0,
+              "Hg": 0,
+              "K": 40,
+              "Li": 0,
+              "Mg": 40,
+              "Mn": 2,
+              "Mo": 5.132644660859288,
+              "Na": 25,
+              "Ni": 0,
+              "O2": 1.7999999999884444,
+              "P": 0,
+              "Pb": 54.992701654729856,
+              "S": 234.02431380814357,
+              "S_elemental": 0,
+              "S_sulfate": 0,
+              "S_sulfide": 0,
+              "Sb": 24.999999999999773,
+              "Se": 0,
+              "SiO2": 1100,
+              "Sn": 0,
+              "Sr": 0,
+              "Te": 2,
+              "Ti": 25,
+              "U": 0,
+              "V": 0,
+              "W": 0,
+              "Y": 0,
+              "Zn": 0,
+              "concentration": 1,
+              "nativeSulfurPathway": null,
+              "pH": 4.201536339940423,
+              "reactiveSilicaFraction": 1,
+              "salinity": 10,
+              "sulfateInherited": false,
+              "sulfurPoolsExplicit": false
+            },
+            "rate": 0.05,
+            "step": 115,
+            "afterDiffusion": {
+              "Ag": 7.680338913826841,
+              "Al": 15,
+              "As": 14.09875913188569,
+              "Au": 1.8844841663618197,
+              "B": 0,
+              "Ba": 0,
+              "Be": 0,
+              "Bi": 29.998865751947044,
+              "CO3": 49.999637682276806,
+              "Ca": 80,
+              "Cd": 0,
+              "Cl": 600,
+              "Co": 0,
+              "Cr": 0,
+              "Cu": 119.99922865662671,
+              "Eh": 322.10900203988837,
+              "F": 5,
+              "Fe": 86.55780751037898,
+              "Ge": 0,
+              "Hg": 0,
+              "K": 40,
+              "Li": 0,
+              "Mg": 40,
+              "Mn": 2,
+              "Mo": 18.091630308594116,
+              "Na": 25,
+              "Ni": 0,
+              "O2": 1.7999999999851408,
+              "P": 0,
+              "Pb": 54.992139680005074,
+              "S": 234.00648353848547,
+              "S_elemental": 0,
+              "S_sulfate": 0,
+              "S_sulfide": 0,
+              "Sb": 24.999999999999627,
+              "Se": 0,
+              "SiO2": 1100,
+              "Sn": 0,
+              "Sr": 0,
+              "Te": 2,
+              "Ti": 25,
+              "U": 0,
+              "V": 0,
+              "W": 0,
+              "Y": 0,
+              "Zn": 0,
+              "concentration": 1,
+              "nativeSulfurPathway": null,
+              "pH": 4.192810826788898,
+              "reactiveSilicaFraction": 1,
+              "salinity": 10,
+              "sulfateInherited": false,
+              "sulfurPoolsExplicit": false
+            }
+          },
+          "scores": [
+            {
+              "mineral": "ferrimolybdite",
+              "baseInitiative": 30.871152616699803,
+              "modifiers": [
+                {
+                  "source": "temperature",
+                  "value": 2,
+                  "reason": "T=25.000000000000032 in sweet spot near 30"
+                },
+                {
+                  "source": "edge-of-gate",
+                  "value": 1,
+                  "reason": "σ/σ_crit=12.21 robust"
+                },
+                {
+                  "source": "surface-energy",
+                  "value": 1,
+                  "reason": "γ low (gypsum-class)"
+                },
+                {
+                  "source": "competition",
+                  "value": 0,
+                  "reason": "no shared-cation competitors"
+                },
+                {
+                  "source": "cascade-ripple",
+                  "value": -1,
+                  "reason": "2 cations: -1 ripple"
+                }
+              ],
+              "finalInitiative": 33.8711526166998,
+              "sigma": 12.211239685878873
+            }
+          ],
+          "dry": [
+            {
+              "id": 38,
+              "mineral": "ferrimolybdite",
+              "sigma": 12.211239685878873,
+              "localTemperature": 25.000000000000032,
+              "engineThicknessUm": 57.53172510667708
+            },
+            {
+              "id": 44,
+              "mineral": "ferrimolybdite",
+              "sigma": 12.211239685878873,
+              "localTemperature": 25.000000000000032,
+              "engineThicknessUm": 45.02171273545251
+            }
+          ],
+          "applications": [
+            {
+              "id": 38,
+              "mineral": "ferrimolybdite",
+              "beforeBurialUm": 57.53172510667708,
+              "buried": false,
+              "burialMultiplier": null,
+              "capacity": [
+                {
+                  "species": "Fe",
+                  "reservoir": "Fe",
+                  "coefficient": 2,
+                  "available": 86.55780751037898,
+                  "demandPerUm": 0.008936000000000001,
+                  "supportedUm": 9686.415343596573
+                },
+                {
+                  "species": "Mo",
+                  "reservoir": "Mo",
+                  "coefficient": 3,
+                  "available": 18.245150308594116,
+                  "demandPerUm": 0.023028000000000003,
+                  "supportedUm": 792.3028621067446
+                }
+              ],
+              "debits": [
+                {
+                  "reservoir": "Fe",
+                  "before": 86.55780751037898,
+                  "after": 83.98729003261265,
+                  "amount": 2.57051747776633
+                },
+                {
+                  "reservoir": "Mo",
+                  "before": 18.245150308594116,
+                  "after": 11.620947479811317,
+                  "amount": 6.624202828782799
+                }
+              ],
+              "afterBurialUm": 57.53172510667708,
+              "fill": {
+                "scope": "cavity",
+                "fraction": 0.11621625877138833,
+                "multiplier": 1
+              },
+              "preBudget": {
+                "fingerprint": "682ac590fff33f10701657a287da529b21a6aff4b70ebe0d13195acfcf2d97d0",
+                "fluid": {
+                  "Ag": 7.680338913826841,
+                  "Al": 15,
+                  "As": 14.09875913188569,
+                  "Au": 1.8844841663618197,
+                  "B": 0,
+                  "Ba": 0,
+                  "Be": 0,
+                  "Bi": 29.998865751947044,
+                  "CO3": 49.999637682276806,
+                  "Ca": 80,
+                  "Cd": 0,
+                  "Cl": 600,
+                  "Co": 0,
+                  "Cr": 0,
+                  "Cu": 119.99922865662671,
+                  "Eh": 322.10900203988837,
+                  "F": 5,
+                  "Fe": 86.55780751037898,
+                  "Ge": 0,
+                  "Hg": 0,
+                  "K": 40,
+                  "Li": 0,
+                  "Mg": 40,
+                  "Mn": 2,
+                  "Mo": 18.245150308594116,
+                  "Na": 25,
+                  "Ni": 0,
+                  "O2": 1.7999999999851408,
+                  "P": 0,
+                  "Pb": 54.992139680005074,
+                  "S": 234.10910753848546,
+                  "S_elemental": 0,
+                  "S_sulfate": 0,
+                  "S_sulfide": 0,
+                  "Sb": 24.999999999999627,
+                  "Se": 0,
+                  "SiO2": 1100,
+                  "Sn": 0,
+                  "Sr": 0,
+                  "Te": 2,
+                  "Ti": 25,
+                  "U": 0,
+                  "V": 0,
+                  "W": 0,
+                  "Y": 0,
+                  "Zn": 0,
+                  "concentration": 1,
+                  "nativeSulfurPathway": null,
+                  "pH": 4.192810826788898,
+                  "reactiveSilicaFraction": 1,
+                  "salinity": 10,
+                  "sulfateInherited": false,
+                  "sulfurPoolsExplicit": false
+                },
+                "requestedThicknessUm": 287.6586255333854
+              },
+              "produced": {
+                "id": 38,
+                "mineral": "ferrimolybdite",
+                "zoneIndex": 28,
+                "step": 116,
+                "verdict": "zone_appended",
+                "acceptedUm": 287.6586255333854,
+                "inventoryPerUm": {
+                  "Fe": 0.008935999999999994,
+                  "Mo": 0.023028
+                },
+                "allocation": {
+                  "schema": "graduated-competition-residual-v1",
+                  "crystal_id": 38,
+                  "scaling": 1,
+                  "limiting_species": null,
+                  "requested_per_species": {
+                    "Fe": 2.5705174777663324,
+                    "Mo": 6.6242028287828
+                  },
+                  "allocated_per_species": {
+                    "Fe": 2.5705174777663324,
+                    "Mo": 6.6242028287828
+                  },
+                  "allocation_rounds": 1
+                },
+                "budgetCap": null
+              }
+            },
+            {
+              "id": 44,
+              "mineral": "ferrimolybdite",
+              "beforeBurialUm": 45.02171273545251,
+              "buried": false,
+              "burialMultiplier": null,
+              "capacity": [
+                {
+                  "species": "Fe",
+                  "reservoir": "Fe",
+                  "coefficient": 2,
+                  "available": 83.98729003261265,
+                  "demandPerUm": 0.008936000000000001,
+                  "supportedUm": 9398.756718063187
+                },
+                {
+                  "species": "Mo",
+                  "reservoir": "Mo",
+                  "coefficient": 3,
+                  "available": 11.620947479811317,
+                  "demandPerUm": 0.023028000000000003,
+                  "supportedUm": 504.6442365733592
+                }
+              ],
+              "debits": [
+                {
+                  "reservoir": "Fe",
+                  "before": 83.98729003261265,
+                  "after": 81.97571990759263,
+                  "amount": 2.0115701250200146
+                },
+                {
+                  "reservoir": "Mo",
+                  "before": 11.620947479811317,
+                  "after": 6.437147475451314,
+                  "amount": 5.183800004360003
+                }
+              ],
+              "afterBurialUm": 45.02171273545251,
+              "fill": {
+                "scope": "cavity",
+                "fraction": 0.1164557804718055,
+                "multiplier": 1
+              },
+              "preBudget": {
+                "fingerprint": "d2df7bd2d0d0515054220cda2639815c7c4f04f3951be37ec2046055597112e1",
+                "fluid": {
+                  "Ag": 7.680338913826841,
+                  "Al": 15,
+                  "As": 14.09875913188569,
+                  "Au": 1.8844841663618197,
+                  "B": 0,
+                  "Ba": 0,
+                  "Be": 0,
+                  "Bi": 29.998865751947044,
+                  "CO3": 49.999637682276806,
+                  "Ca": 80,
+                  "Cd": 0,
+                  "Cl": 600,
+                  "Co": 0,
+                  "Cr": 0,
+                  "Cu": 119.99922865662671,
+                  "Eh": 322.10900203988837,
+                  "F": 5,
+                  "Fe": 83.98729003261265,
+                  "Ge": 0,
+                  "Hg": 0,
+                  "K": 40,
+                  "Li": 0,
+                  "Mg": 40,
+                  "Mn": 2,
+                  "Mo": 11.620947479811317,
+                  "Na": 25,
+                  "Ni": 0,
+                  "O2": 1.7999999999851408,
+                  "P": 0,
+                  "Pb": 54.992139680005074,
+                  "S": 234.10910753848546,
+                  "S_elemental": 0,
+                  "S_sulfate": 0,
+                  "S_sulfide": 0,
+                  "Sb": 24.999999999999627,
+                  "Se": 0,
+                  "SiO2": 1100,
+                  "Sn": 0,
+                  "Sr": 0,
+                  "Te": 2,
+                  "Ti": 25,
+                  "U": 0,
+                  "V": 0,
+                  "W": 0,
+                  "Y": 0,
+                  "Zn": 0,
+                  "concentration": 1,
+                  "nativeSulfurPathway": null,
+                  "pH": 4.192810826788898,
+                  "reactiveSilicaFraction": 1,
+                  "salinity": 10,
+                  "sulfateInherited": false,
+                  "sulfurPoolsExplicit": false
+                },
+                "requestedThicknessUm": 225.10856367726257
+              },
+              "produced": {
+                "id": 44,
+                "mineral": "ferrimolybdite",
+                "zoneIndex": 14,
+                "step": 116,
+                "verdict": "zone_appended",
+                "acceptedUm": 225.10856367726257,
+                "inventoryPerUm": {
+                  "Fe": 0.008935999999999984,
+                  "Mo": 0.023028000000000003
+                },
+                "allocation": {
+                  "schema": "graduated-competition-residual-v1",
+                  "crystal_id": 44,
+                  "scaling": 1,
+                  "limiting_species": null,
+                  "requested_per_species": {
+                    "Fe": 2.0115701250200186,
+                    "Mo": 5.183800004360003
+                  },
+                  "allocated_per_species": {
+                    "Fe": 2.0115701250200186,
+                    "Mo": 5.183800004360003
+                  },
+                  "allocation_rounds": 1
+                },
+                "budgetCap": null
+              }
+            }
+          ],
+          "returns": [
+            {
+              "id": 22,
+              "mineral": "molybdenite",
+              "before": {
+                "Ag": 7.680338913826841,
+                "Al": 15,
+                "As": 14.09875913188569,
+                "Au": 1.8844841663618197,
+                "B": 0,
+                "Ba": 0,
+                "Be": 0,
+                "Bi": 29.998865751947044,
+                "CO3": 49.999637682276806,
+                "Ca": 80,
+                "Cd": 0,
+                "Cl": 600,
+                "Co": 0,
+                "Cr": 0,
+                "Cu": 119.99922865662671,
+                "Eh": 322.10900203988837,
+                "F": 5,
+                "Fe": 86.55780751037898,
+                "Ge": 0,
+                "Hg": 0,
+                "K": 40,
+                "Li": 0,
+                "Mg": 40,
+                "Mn": 2,
+                "Mo": 18.091630308594116,
+                "Na": 25,
+                "Ni": 0,
+                "O2": 1.7999999999851408,
+                "P": 0,
+                "Pb": 54.992139680005074,
+                "S": 234.00648353848547,
+                "S_elemental": 0,
+                "S_sulfate": 0,
+                "S_sulfide": 0,
+                "Sb": 24.999999999999627,
+                "Se": 0,
+                "SiO2": 1100,
+                "Sn": 0,
+                "Sr": 0,
+                "Te": 2,
+                "Ti": 25,
+                "U": 0,
+                "V": 0,
+                "W": 0,
+                "Y": 0,
+                "Zn": 0,
+                "concentration": 1,
+                "nativeSulfurPathway": null,
+                "pH": 4.192810826788898,
+                "reactiveSilicaFraction": 1,
+                "salinity": 10,
+                "sulfateInherited": false,
+                "sulfurPoolsExplicit": false
+              },
+              "after": {
+                "Ag": 7.680338913826841,
+                "Al": 15,
+                "As": 14.09875913188569,
+                "Au": 1.8844841663618197,
+                "B": 0,
+                "Ba": 0,
+                "Be": 0,
+                "Bi": 29.998865751947044,
+                "CO3": 49.999637682276806,
+                "Ca": 80,
+                "Cd": 0,
+                "Cl": 600,
+                "Co": 0,
+                "Cr": 0,
+                "Cu": 119.99922865662671,
+                "Eh": 322.10900203988837,
+                "F": 5,
+                "Fe": 86.55780751037898,
+                "Ge": 0,
+                "Hg": 0,
+                "K": 40,
+                "Li": 0,
+                "Mg": 40,
+                "Mn": 2,
+                "Mo": 18.245150308594116,
+                "Na": 25,
+                "Ni": 0,
+                "O2": 1.7999999999851408,
+                "P": 0,
+                "Pb": 54.992139680005074,
+                "S": 234.10910753848546,
+                "S_elemental": 0,
+                "S_sulfate": 0,
+                "S_sulfide": 0,
+                "Sb": 24.999999999999627,
+                "Se": 0,
+                "SiO2": 1100,
+                "Sn": 0,
+                "Sr": 0,
+                "Te": 2,
+                "Ti": 25,
+                "U": 0,
+                "V": 0,
+                "W": 0,
+                "Y": 0,
+                "Zn": 0,
+                "concentration": 1,
+                "nativeSulfurPathway": null,
+                "pH": 4.192810826788898,
+                "reactiveSilicaFraction": 1,
+                "salinity": 10,
+                "sulfateInherited": false,
+                "sulfurPoolsExplicit": false
+              },
+              "thicknessUm": -20,
+              "inventory": {
+                "Mo": 0.15351999999999996,
+                "S": 0.10262400000000002
+              }
+            }
+          ],
+          "preStep": "b61bdad2808f39f6bc30f516315b1d77ce7b5f1febb945369ba4633332d12dfe",
+          "prior": [
+            {
+              "id": 38,
+              "mineral": "ferrimolybdite",
+              "born": 88,
+              "position": "on molybdenite #22",
+              "address": {
+                "vertexIndex": 843,
+                "ringIdx": 7,
+                "cellIdx": 3
+              },
+              "zoneCount": 28,
+              "zonesDigest": "843b4b336981b29d71a68d20f409c671b2bbdc6c416ecdabf797d8d74373347a"
+            },
+            {
+              "id": 44,
+              "mineral": "ferrimolybdite",
+              "born": 102,
+              "position": "on molybdenite #22",
+              "address": {
+                "vertexIndex": 843,
+                "ringIdx": 7,
+                "cellIdx": 3
+              },
+              "zoneCount": 14,
+              "zonesDigest": "c1bd493aafc31e5085167e5258f754c503e6807da1fb0571346a9155f2a77350"
+            }
+          ],
+          "preAllocation": {
+            "fingerprint": "3953f0900fff215dfac258001c7d4e105eee4420a1e6f657934a5636c84a067c",
+            "localFluid": {
+              "Ag": 7.680338913826841,
+              "Al": 15,
+              "As": 14.09875913188569,
+              "Au": 1.8844841663618197,
+              "B": 0,
+              "Ba": 0,
+              "Be": 0,
+              "Bi": 29.998865751947044,
+              "CO3": 49.999637682276806,
+              "Ca": 80,
+              "Cd": 0,
+              "Cl": 600,
+              "Co": 0,
+              "Cr": 0,
+              "Cu": 119.99922865662671,
+              "Eh": 322.10900203988837,
+              "F": 5,
+              "Fe": 86.55780751037898,
+              "Ge": 0,
+              "Hg": 0,
+              "K": 40,
+              "Li": 0,
+              "Mg": 40,
+              "Mn": 2,
+              "Mo": 18.091630308594116,
+              "Na": 25,
+              "Ni": 0,
+              "O2": 1.7999999999851408,
+              "P": 0,
+              "Pb": 54.992139680005074,
+              "S": 234.00648353848547,
+              "S_elemental": 0,
+              "S_sulfate": 0,
+              "S_sulfide": 0,
+              "Sb": 24.999999999999627,
+              "Se": 0,
+              "SiO2": 1100,
+              "Sn": 0,
+              "Sr": 0,
+              "Te": 2,
+              "Ti": 25,
+              "U": 0,
+              "V": 0,
+              "W": 0,
+              "Y": 0,
+              "Zn": 0,
+              "concentration": 1,
+              "nativeSulfurPathway": null,
+              "pH": 4.192810826788898,
+              "reactiveSilicaFraction": 1,
+              "salinity": 10,
+              "sulfateInherited": false,
+              "sulfurPoolsExplicit": false
+            },
+            "activeMinerals": [
+              "ferrimolybdite",
+              "ferrimolybdite"
+            ],
+            "sameVoxelAsDiffusion": true
+          },
+          "runs": [
+            {
+              "crystal_id": 38,
+              "mineral": "ferrimolybdite",
+              "sigma": 12.211239685878873,
+              "initiative": 33.8711526166998,
+              "desired_thickness_um": 287.6586255333854,
+              "debit_per_species": {
+                "Fe": 2.5705174777663324,
+                "Mo": 6.6242028287828
+              }
+            },
+            {
+              "crystal_id": 44,
+              "mineral": "ferrimolybdite",
+              "sigma": 12.211239685878873,
+              "initiative": 33.8711526166998,
+              "desired_thickness_um": 225.10856367726257,
+              "debit_per_species": {
+                "Fe": 2.0115701250200186,
+                "Mo": 5.183800004360003
+              }
+            }
+          ],
+          "timeScale": 5,
+          "allocations": [
+            {
+              "crystal_id": 38,
+              "scaling": 1,
+              "limiting_species": null,
+              "requested_per_species": {
+                "Fe": 2.5705174777663324,
+                "Mo": 6.6242028287828
+              },
+              "allocated_per_species": {
+                "Fe": 2.5705174777663324,
+                "Mo": 6.6242028287828
+              },
+              "allocation_rounds": 1,
+              "why": "no rationing — full growth"
+            },
+            {
+              "crystal_id": 44,
+              "scaling": 1,
+              "limiting_species": null,
+              "requested_per_species": {
+                "Fe": 2.0115701250200186,
+                "Mo": 5.183800004360003
+              },
+              "allocated_per_species": {
+                "Fe": 2.0115701250200186,
+                "Mo": 5.183800004360003
+              },
+              "allocation_rounds": 1,
+              "why": "no rationing — full growth"
+            }
+          ],
+          "beforeNextDiffusion": {
+            "Ag": 7.680338913826841,
+            "Al": 15,
+            "As": 14.09875913188569,
+            "Au": 1.8844841663618197,
+            "B": 0,
+            "Ba": 0,
+            "Be": 0,
+            "Bi": 29.998865751947044,
+            "CO3": 49.999637682276806,
+            "Ca": 80,
+            "Cd": 0,
+            "Cl": 600,
+            "Co": 0,
+            "Cr": 0,
+            "Cu": 119.99922865662671,
+            "Eh": 322.10900203988837,
+            "F": 5,
+            "Fe": 81.97571990759263,
+            "Ge": 0,
+            "Hg": 0,
+            "K": 40,
+            "Li": 0,
+            "Mg": 40,
+            "Mn": 2,
+            "Mo": 6.437147475451314,
+            "Na": 25,
+            "Ni": 0,
+            "O2": 1.7999999999851408,
+            "P": 0,
+            "Pb": 54.992139680005074,
+            "S": 234.10910753848546,
+            "S_elemental": 0,
+            "S_sulfate": 0,
+            "S_sulfide": 0,
+            "Sb": 24.999999999999627,
+            "Se": 0,
+            "SiO2": 1100,
+            "Sn": 0,
+            "Sr": 0,
+            "Te": 2,
+            "Ti": 25,
+            "U": 0,
+            "V": 0,
+            "W": 0,
+            "Y": 0,
+            "Zn": 0,
+            "concentration": 1,
+            "nativeSulfurPathway": null,
+            "pH": 4.192810826788898,
+            "reactiveSilicaFraction": 1,
+            "salinity": 10,
+            "sulfateInherited": false,
+            "sulfurPoolsExplicit": false
+          },
+          "births": [
+            {
+              "id": 46,
+              "mineral": "ferrimolybdite",
+              "born": 116,
+              "position": "on molybdenite #22",
+              "address": {
+                "vertexIndex": 843,
+                "ringIdx": 7,
+                "cellIdx": 3
+              },
+              "before": "c991dcb3ece39d89f410d1ff41fe264b5f1ddc33de6642da1aba7ba014e31cdf",
+              "rngState": 11299053005,
+              "registered": false
+            }
+          ],
+          "engineEntries": [
+            {
+              "id": 38,
+              "rngState": 4382936990551
+            },
+            {
+              "id": 44,
+              "rngState": 4393926385429
+            }
+          ]
+        }
+      },
+      "manifest": [
+        {
+          "id": "diffusion",
+          "scope": "voxel-grid",
+          "owner": "Vugg",
+          "stage": "previous-step/diffuse",
+          "value": 0.05,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "transport/cell:843",
+          "scope": "chemistry-cell",
+          "owner": "cell:843",
+          "stage": "previous-step/voxel-observation",
+          "value": "4977d3adaccf8d1cd8bb5a2d60cab346c6f20a6f852cc55a1dee223404d28d00",
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "ferrimolybdite/base",
+          "scope": "mineral-in-cell",
+          "owner": "cell:843/ferrimolybdite",
+          "stage": "computeInitiative",
+          "value": 30.871152616699803,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "ferrimolybdite/temperature",
+          "scope": "mineral-in-cell",
+          "owner": "cell:843/ferrimolybdite",
+          "stage": "computeInitiative",
+          "value": 2,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "ferrimolybdite/edge-of-gate",
+          "scope": "mineral-in-cell",
+          "owner": "cell:843/ferrimolybdite",
+          "stage": "computeInitiative",
+          "value": 1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "ferrimolybdite/surface-energy",
+          "scope": "mineral",
+          "owner": "ferrimolybdite",
+          "stage": "computeInitiative",
+          "value": 1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "ferrimolybdite/competition",
+          "scope": "mineral-in-cell",
+          "owner": "cell:843/ferrimolybdite",
+          "stage": "computeInitiative",
+          "value": 0,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "ferrimolybdite/cascade-ripple",
+          "scope": "mineral",
+          "owner": "ferrimolybdite",
+          "stage": "computeInitiative",
+          "value": -1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "allocation",
+          "scope": "chemistry-cell",
+          "owner": "cell:843",
+          "stage": "computeGraduatedAllocations",
+          "value": "62482854594f696fcd81f3109c1f22741d61a015050b4c05a0ca7b2cefadf4a3",
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "crystal:22/return",
+          "scope": "crystal-in-cell",
+          "owner": "cell:843/crystal:22",
+          "stage": "dissolution",
+          "value": "67d316521a693e3aff412e665913fefcfc589be2cdefeac65fbdf902de39fca7",
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "crystal:38/fill",
+          "scope": "cavity",
+          "owner": "vug",
+          "stage": "fill-check",
+          "value": 1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "crystal:38/budget",
+          "scope": "crystal-in-cell",
+          "owner": "cell:843/crystal:38",
+          "stage": "formula-budget",
+          "value": "b258da7aee72384ab67b2ba3f033cd081e2cd37fa7bd27d466a66f677a5470a6",
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "crystal:44/fill",
+          "scope": "cavity",
+          "owner": "vug",
+          "stage": "fill-check",
+          "value": 1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "crystal:44/budget",
+          "scope": "crystal-in-cell",
+          "owner": "cell:843/crystal:44",
+          "stage": "formula-budget",
+          "value": "f7e6050d5dd5064003168813d00b149112b1f1609b2294ceb84c58ee7f4da8e8",
+          "count": 1,
+          "adapterApplications": 0
+        }
+      ]
+    },
+    {
+      "control": {
+        "name": "zinc",
+        "origin": {
+          "commit": "1b8a9dfadc57ec969d69b5081738cd9c2f081cde",
+          "simVersion": 286,
+          "sourceHash": "8dc0fc120bdbe293a4a9a29741b15d843b1cbe8269e1f208b5f6860a01b589b8",
+          "bundleHash": "1477e141ef0c6fc74baf742a894cfadf1fb89137e28b74245dae6e4b201ba10b",
+          "modelDigestSha256": "6f03ef2a233521ab2d18d1c536974e18a0b0d470df45fd278c007e24e1b9036f",
+          "scenario": "porphyry",
+          "seed": 42,
+          "shapeSeed": 4,
+          "steps": 25
+        },
+        "executed": "1477e141ef0c6fc74baf742a894cfadf1fb89137e28b74245dae6e4b201ba10b",
+        "terminal": "6fbe6d7492f9da3253bf93448c524e25147256e75422331fed5680bb3ae95905",
+        "returns": [],
+        "production": [
+          {
+            "id": 16,
+            "mineral": "chalcopyrite",
+            "born": 25,
+            "position": "vug wall",
+            "address": {
+              "vertexIndex": 500,
+              "ringIdx": 4,
+              "cellIdx": 20
+            },
+            "zoneCount": 1,
+            "zonesDigest": "9bdefaa0a9c9a9c3f2f8e628df707e155299edd5217cae441819bdc4b68a9842",
+            "zone": {
+              "id": 16,
+              "mineral": "chalcopyrite",
+              "zoneIndex": 0,
+              "step": 25,
+              "verdict": "zone_appended",
+              "acceptedUm": 116.8158018178329,
+              "inventoryPerUm": {
+                "Cu": 0.005083999999999971,
+                "Fe": 0.004467999999999985,
+                "S": 0.005131200000000079
+              },
+              "allocation": {
+                "schema": "graduated-competition-residual-v1",
+                "crystal_id": 16,
+                "scaling": 1,
+                "limiting_species": null,
+                "requested_per_species": {
+                  "Cu": 0.5938915364418625,
+                  "Fe": 0.5219330025220775,
+                  "S": 0.5994052422876643
+                },
+                "allocated_per_species": {
+                  "Cu": 0.5938915364418625,
+                  "Fe": 0.5219330025220775,
+                  "S": 0.5994052422876643
+                },
+                "allocation_rounds": 1
+              },
+              "budgetCap": null
+            }
+          },
+          {
+            "id": 17,
+            "mineral": "tetrahedrite",
+            "born": 25,
+            "position": "on chalcopyrite #16",
+            "address": {
+              "vertexIndex": 500,
+              "ringIdx": 4,
+              "cellIdx": 20
+            },
+            "zoneCount": 0,
+            "zonesDigest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "zone": null,
+            "skipReason": "Zn-limited after residual redistribution (scaling 0%)"
+          },
+          {
+            "id": 18,
+            "mineral": "tennantite",
+            "born": 25,
+            "position": "on chalcopyrite #16",
+            "address": {
+              "vertexIndex": 500,
+              "ringIdx": 4,
+              "cellIdx": 20
+            },
+            "zoneCount": 0,
+            "zonesDigest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "zone": null,
+            "skipReason": "Zn-limited after residual redistribution (scaling 0%)"
+          }
+        ]
+      },
+      "observed": {
+        "name": "zinc",
+        "origin": {
+          "commit": "1b8a9dfadc57ec969d69b5081738cd9c2f081cde",
+          "simVersion": 286,
+          "sourceHash": "8dc0fc120bdbe293a4a9a29741b15d843b1cbe8269e1f208b5f6860a01b589b8",
+          "bundleHash": "1477e141ef0c6fc74baf742a894cfadf1fb89137e28b74245dae6e4b201ba10b",
+          "modelDigestSha256": "6f03ef2a233521ab2d18d1c536974e18a0b0d470df45fd278c007e24e1b9036f",
+          "scenario": "porphyry",
+          "seed": 42,
+          "shapeSeed": 4,
+          "steps": 25
+        },
+        "executed": "3381647cee0a3388fd975d5215701a57dc922ff7d5928d129479ad63d79cc40e",
+        "terminal": "6fbe6d7492f9da3253bf93448c524e25147256e75422331fed5680bb3ae95905",
+        "returns": [],
+        "production": [
+          {
+            "id": 16,
+            "mineral": "chalcopyrite",
+            "born": 25,
+            "position": "vug wall",
+            "address": {
+              "vertexIndex": 500,
+              "ringIdx": 4,
+              "cellIdx": 20
+            },
+            "zoneCount": 1,
+            "zonesDigest": "9bdefaa0a9c9a9c3f2f8e628df707e155299edd5217cae441819bdc4b68a9842",
+            "zone": {
+              "id": 16,
+              "mineral": "chalcopyrite",
+              "zoneIndex": 0,
+              "step": 25,
+              "verdict": "zone_appended",
+              "acceptedUm": 116.8158018178329,
+              "inventoryPerUm": {
+                "Cu": 0.005083999999999971,
+                "Fe": 0.004467999999999985,
+                "S": 0.005131200000000079
+              },
+              "allocation": {
+                "schema": "graduated-competition-residual-v1",
+                "crystal_id": 16,
+                "scaling": 1,
+                "limiting_species": null,
+                "requested_per_species": {
+                  "Cu": 0.5938915364418625,
+                  "Fe": 0.5219330025220775,
+                  "S": 0.5994052422876643
+                },
+                "allocated_per_species": {
+                  "Cu": 0.5938915364418625,
+                  "Fe": 0.5219330025220775,
+                  "S": 0.5994052422876643
+                },
+                "allocation_rounds": 1
+              },
+              "budgetCap": null
+            }
+          },
+          {
+            "id": 17,
+            "mineral": "tetrahedrite",
+            "born": 25,
+            "position": "on chalcopyrite #16",
+            "address": {
+              "vertexIndex": 500,
+              "ringIdx": 4,
+              "cellIdx": 20
+            },
+            "zoneCount": 0,
+            "zonesDigest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "zone": null,
+            "skipReason": "Zn-limited after residual redistribution (scaling 0%)"
+          },
+          {
+            "id": 18,
+            "mineral": "tennantite",
+            "born": 25,
+            "position": "on chalcopyrite #16",
+            "address": {
+              "vertexIndex": 500,
+              "ringIdx": 4,
+              "cellIdx": 20
+            },
+            "zoneCount": 0,
+            "zonesDigest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "zone": null,
+            "skipReason": "Zn-limited after residual redistribution (scaling 0%)"
+          }
+        ],
+        "observation": {
+          "cell": "cell:500",
+          "address": {
+            "vertexIndex": 500,
+            "ringIdx": 4,
+            "cellIdx": 20
+          },
+          "transport": {
+            "beforeDiffusion": {
+              "Ag": 8,
+              "Al": 15,
+              "As": 15,
+              "Au": 2,
+              "B": 0,
+              "Ba": 0,
+              "Be": 0,
+              "Bi": 30,
+              "CO3": 50,
+              "Ca": 80,
+              "Cd": 0,
+              "Cl": 600,
+              "Co": 0,
+              "Cr": 0,
+              "Cu": 0,
+              "Eh": 0.2574989159953134,
+              "F": 5,
+              "Fe": 30,
+              "Ge": 0,
+              "Hg": 0,
+              "K": 40,
+              "Li": 0,
+              "Mg": 40,
+              "Mn": 2,
+              "Mo": 0,
+              "Na": 25,
+              "Ni": 0,
+              "O2": 0.2,
+              "P": 0,
+              "Pb": 15,
+              "S": 60,
+              "S_elemental": 0,
+              "S_sulfate": 0,
+              "S_sulfide": 0,
+              "Sb": 25,
+              "Se": 0,
+              "SiO2": 700,
+              "Sn": 0,
+              "Sr": 0,
+              "Te": 2,
+              "Ti": 25,
+              "U": 0,
+              "V": 0,
+              "W": 0,
+              "Y": 0,
+              "Zn": 0,
+              "concentration": 1,
+              "nativeSulfurPathway": null,
+              "pH": 4.5,
+              "reactiveSilicaFraction": 1,
+              "salinity": 10,
+              "sulfateInherited": false,
+              "sulfurPoolsExplicit": false
+            },
+            "rate": 0.05,
+            "step": 24,
+            "afterDiffusion": {
+              "Ag": 7.999999999999496,
+              "Al": 15,
+              "As": 15,
+              "Au": 2,
+              "B": 0,
+              "Ba": 0,
+              "Be": 0,
+              "Bi": 30,
+              "CO3": 50,
+              "Ca": 80,
+              "Cd": 0,
+              "Cl": 600,
+              "Co": 0,
+              "Cr": 0,
+              "Cu": 0,
+              "Eh": 0.2574989159953134,
+              "F": 5,
+              "Fe": 30,
+              "Ge": 0,
+              "Hg": 0,
+              "K": 40,
+              "Li": 0,
+              "Mg": 40,
+              "Mn": 2,
+              "Mo": 0,
+              "Na": 25,
+              "Ni": 0,
+              "O2": 0.2,
+              "P": 0,
+              "Pb": 15,
+              "S": 59.99999999999993,
+              "S_elemental": 0,
+              "S_sulfate": 0,
+              "S_sulfide": 0,
+              "Sb": 25,
+              "Se": 0,
+              "SiO2": 700,
+              "Sn": 0,
+              "Sr": 0,
+              "Te": 2,
+              "Ti": 25,
+              "U": 0,
+              "V": 0,
+              "W": 0,
+              "Y": 0,
+              "Zn": 0,
+              "concentration": 1,
+              "nativeSulfurPathway": null,
+              "pH": 4.5,
+              "reactiveSilicaFraction": 1,
+              "salinity": 10,
+              "sulfateInherited": false,
+              "sulfurPoolsExplicit": false
+            }
+          },
+          "scores": [
+            {
+              "mineral": "chalcopyrite",
+              "baseInitiative": 27.28166593136118,
+              "modifiers": [
+                {
+                  "source": "temperature",
+                  "value": 2,
+                  "reason": "T=394.01538989660344 in sweet spot near 400"
+                },
+                {
+                  "source": "edge-of-gate",
+                  "value": 1,
+                  "reason": "σ/σ_crit=5.34 robust"
+                },
+                {
+                  "source": "surface-energy",
+                  "value": 0,
+                  "reason": "γ medium (default)"
+                },
+                {
+                  "source": "competition",
+                  "value": -2,
+                  "reason": "2 competitors (dense suite)"
+                },
+                {
+                  "source": "cascade-ripple",
+                  "value": -2,
+                  "reason": "3 cations: -2 ripple"
+                }
+              ],
+              "finalInitiative": 26.28166593136118,
+              "sigma": 5.337694548781666
+            },
+            {
+              "mineral": "tetrahedrite",
+              "baseInitiative": 30.697123679259445,
+              "modifiers": [
+                {
+                  "source": "temperature",
+                  "value": 1,
+                  "reason": "T=394.01538989660344 comfortable near 250"
+                },
+                {
+                  "source": "edge-of-gate",
+                  "value": 1,
+                  "reason": "σ/σ_crit=11.73 robust"
+                },
+                {
+                  "source": "surface-energy",
+                  "value": 0,
+                  "reason": "γ medium (default)"
+                },
+                {
+                  "source": "competition",
+                  "value": -2,
+                  "reason": "2 competitors (dense suite)"
+                },
+                {
+                  "source": "cascade-ripple",
+                  "value": -2,
+                  "reason": "5 cations: -2 ripple"
+                }
+              ],
+              "finalInitiative": 28.697123679259445,
+              "sigma": 11.731196810509159
+            },
+            {
+              "mineral": "tennantite",
+              "baseInitiative": 28.48110141294186,
+              "modifiers": [
+                {
+                  "source": "temperature",
+                  "value": 0,
+                  "reason": "T=394.01538989660344 viable near 225"
+                },
+                {
+                  "source": "edge-of-gate",
+                  "value": 1,
+                  "reason": "σ/σ_crit=7.04 robust"
+                },
+                {
+                  "source": "surface-energy",
+                  "value": 0,
+                  "reason": "γ medium (default)"
+                },
+                {
+                  "source": "competition",
+                  "value": -2,
+                  "reason": "2 competitors (dense suite)"
+                },
+                {
+                  "source": "cascade-ripple",
+                  "value": -2,
+                  "reason": "5 cations: -2 ripple"
+                }
+              ],
+              "finalInitiative": 25.48110141294186,
+              "sigma": 7.038718086305495
+            }
+          ],
+          "dry": [
+            {
+              "id": 16,
+              "mineral": "chalcopyrite",
+              "sigma": 5.337694548781666,
+              "localTemperature": 394.01538989660344,
+              "engineThicknessUm": 23.363160363566582
+            },
+            {
+              "id": 17,
+              "mineral": "tetrahedrite",
+              "sigma": 11.731196810509159,
+              "localTemperature": 394.01538989660344,
+              "engineThicknessUm": 58.0794943672134
+            },
+            {
+              "id": 18,
+              "mineral": "tennantite",
+              "sigma": 7.038718086305495,
+              "localTemperature": 394.01538989660344,
+              "engineThicknessUm": 30.16366692552892
+            }
+          ],
+          "applications": [
+            {
+              "id": 16,
+              "mineral": "chalcopyrite",
+              "beforeBurialUm": 23.363160363566582,
+              "buried": false,
+              "burialMultiplier": null,
+              "capacity": [
+                {
+                  "species": "Cu",
+                  "reservoir": "Cu",
+                  "coefficient": 1,
+                  "available": 120,
+                  "demandPerUm": 0.005084,
+                  "supportedUm": 23603.461841070024
+                },
+                {
+                  "species": "Fe",
+                  "reservoir": "Fe",
+                  "coefficient": 1,
+                  "available": 70,
+                  "demandPerUm": 0.004468000000000001,
+                  "supportedUm": 15666.965085049236
+                },
+                {
+                  "species": "S",
+                  "reservoir": "S",
+                  "coefficient": 2,
+                  "available": 139.99999999999994,
+                  "demandPerUm": 0.005131200000000001,
+                  "supportedUm": 27284.066105394435
+                }
+              ],
+              "debits": [
+                {
+                  "reservoir": "Cu",
+                  "before": 120,
+                  "after": 119.40610846355814,
+                  "amount": 0.5938915364418591
+                },
+                {
+                  "reservoir": "Fe",
+                  "before": 70,
+                  "after": 69.47806699747792,
+                  "amount": 0.5219330025220756
+                },
+                {
+                  "reservoir": "S",
+                  "before": 139.99999999999994,
+                  "after": 139.40059475771227,
+                  "amount": 0.5994052422876734
+                }
+              ],
+              "afterBurialUm": 23.363160363566582,
+              "fill": {
+                "scope": "cavity",
+                "fraction": 0.000016174118018476395,
+                "multiplier": 1
+              },
+              "preBudget": {
+                "fingerprint": "752dbb23598bc19b88dfaff0662c4016344bbcb19179cec24ac8e8cc49ec8dc1",
+                "fluid": {
+                  "Ag": 7.999999999999496,
+                  "Al": 15,
+                  "As": 15,
+                  "Au": 2,
+                  "B": 0,
+                  "Ba": 0,
+                  "Be": 0,
+                  "Bi": 30,
+                  "CO3": 50,
+                  "Ca": 80,
+                  "Cd": 0,
+                  "Cl": 600,
+                  "Co": 0,
+                  "Cr": 0,
+                  "Cu": 120,
+                  "Eh": 44.280313679915594,
+                  "F": 5,
+                  "Fe": 70,
+                  "Ge": 0,
+                  "Hg": 0,
+                  "K": 40,
+                  "Li": 0,
+                  "Mg": 40,
+                  "Mn": 2,
+                  "Mo": 0,
+                  "Na": 25,
+                  "Ni": 0,
+                  "O2": 0.3,
+                  "P": 0,
+                  "Pb": 35,
+                  "S": 139.99999999999994,
+                  "S_elemental": 0,
+                  "S_sulfate": 0,
+                  "S_sulfide": 0,
+                  "Sb": 25,
+                  "Se": 0,
+                  "SiO2": 900,
+                  "Sn": 0,
+                  "Sr": 0,
+                  "Te": 2,
+                  "Ti": 25,
+                  "U": 0,
+                  "V": 0,
+                  "W": 0,
+                  "Y": 0,
+                  "Zn": 0,
+                  "concentration": 1,
+                  "nativeSulfurPathway": null,
+                  "pH": 4.5,
+                  "reactiveSilicaFraction": 1,
+                  "salinity": 10,
+                  "sulfateInherited": false,
+                  "sulfurPoolsExplicit": false
+                },
+                "requestedThicknessUm": 116.8158018178329
+              },
+              "produced": {
+                "id": 16,
+                "mineral": "chalcopyrite",
+                "zoneIndex": 0,
+                "step": 25,
+                "verdict": "zone_appended",
+                "acceptedUm": 116.8158018178329,
+                "inventoryPerUm": {
+                  "Cu": 0.005083999999999971,
+                  "Fe": 0.004467999999999985,
+                  "S": 0.005131200000000079
+                },
+                "allocation": {
+                  "schema": "graduated-competition-residual-v1",
+                  "crystal_id": 16,
+                  "scaling": 1,
+                  "limiting_species": null,
+                  "requested_per_species": {
+                    "Cu": 0.5938915364418625,
+                    "Fe": 0.5219330025220775,
+                    "S": 0.5994052422876643
+                  },
+                  "allocated_per_species": {
+                    "Cu": 0.5938915364418625,
+                    "Fe": 0.5219330025220775,
+                    "S": 0.5994052422876643
+                  },
+                  "allocation_rounds": 1
+                },
+                "budgetCap": null
+              }
+            }
+          ],
+          "returns": [],
+          "preStep": "57641becce1f2ec4ed5a9cbae8c6b6c35f17a880b4ba4e115d1a4176f1f72177",
+          "prior": [],
+          "preAllocation": {
+            "fingerprint": "8a0755cde41d9e22dde3a9bc6595e82bc86c894c7f8a35f422dd18192d32f88c",
+            "localFluid": {
+              "Ag": 7.999999999999496,
+              "Al": 15,
+              "As": 15,
+              "Au": 2,
+              "B": 0,
+              "Ba": 0,
+              "Be": 0,
+              "Bi": 30,
+              "CO3": 50,
+              "Ca": 80,
+              "Cd": 0,
+              "Cl": 600,
+              "Co": 0,
+              "Cr": 0,
+              "Cu": 120,
+              "Eh": 44.280313679915594,
+              "F": 5,
+              "Fe": 70,
+              "Ge": 0,
+              "Hg": 0,
+              "K": 40,
+              "Li": 0,
+              "Mg": 40,
+              "Mn": 2,
+              "Mo": 0,
+              "Na": 25,
+              "Ni": 0,
+              "O2": 0.3,
+              "P": 0,
+              "Pb": 35,
+              "S": 139.99999999999994,
+              "S_elemental": 0,
+              "S_sulfate": 0,
+              "S_sulfide": 0,
+              "Sb": 25,
+              "Se": 0,
+              "SiO2": 900,
+              "Sn": 0,
+              "Sr": 0,
+              "Te": 2,
+              "Ti": 25,
+              "U": 0,
+              "V": 0,
+              "W": 0,
+              "Y": 0,
+              "Zn": 0,
+              "concentration": 1,
+              "nativeSulfurPathway": null,
+              "pH": 4.5,
+              "reactiveSilicaFraction": 1,
+              "salinity": 10,
+              "sulfateInherited": false,
+              "sulfurPoolsExplicit": false
+            },
+            "activeMinerals": [
+              "chalcopyrite",
+              "tetrahedrite",
+              "tennantite"
+            ],
+            "sameVoxelAsDiffusion": true
+          },
+          "runs": [
+            {
+              "crystal_id": 16,
+              "mineral": "chalcopyrite",
+              "sigma": 5.337694548781666,
+              "initiative": 26.28166593136118,
+              "desired_thickness_um": 116.8158018178329,
+              "debit_per_species": {
+                "Cu": 0.5938915364418625,
+                "Fe": 0.5219330025220775,
+                "S": 0.5994052422876643
+              }
+            },
+            {
+              "crystal_id": 17,
+              "mineral": "tetrahedrite",
+              "sigma": 11.731196810509159,
+              "initiative": 28.697123679259445,
+              "desired_thickness_um": 290.397471836067,
+              "debit_per_species": {
+                "Cu": 13.28742672133108,
+                "Fe": 1.9462438562453213,
+                "Zn": 2.2783424050370473,
+                "Sb": 11.314814774643047,
+                "S": 9.685568798653975
+              }
+            },
+            {
+              "crystal_id": 18,
+              "mineral": "tennantite",
+              "sigma": 7.038718086305495,
+              "initiative": 25.48110141294186,
+              "desired_thickness_um": 150.8183346276446,
+              "debit_per_species": {
+                "Cu": 6.900843719222506,
+                "Fe": 1.0107844786744742,
+                "Zn": 1.1832603261546486,
+                "As": 3.615779081697003,
+                "S": 5.030213751168905
+              }
+            }
+          ],
+          "timeScale": 5,
+          "allocations": [
+            {
+              "crystal_id": 16,
+              "scaling": 1,
+              "limiting_species": null,
+              "requested_per_species": {
+                "Cu": 0.5938915364418625,
+                "Fe": 0.5219330025220775,
+                "S": 0.5994052422876643
+              },
+              "allocated_per_species": {
+                "Cu": 0.5938915364418625,
+                "Fe": 0.5219330025220775,
+                "S": 0.5994052422876643
+              },
+              "allocation_rounds": 1,
+              "why": "no rationing — full growth"
+            },
+            {
+              "crystal_id": 17,
+              "scaling": 0,
+              "limiting_species": "Zn",
+              "requested_per_species": {
+                "Cu": 13.28742672133108,
+                "Fe": 1.9462438562453213,
+                "Zn": 2.2783424050370473,
+                "Sb": 11.314814774643047,
+                "S": 9.685568798653975
+              },
+              "allocated_per_species": {
+                "Cu": 0,
+                "Fe": 0,
+                "Zn": 0,
+                "Sb": 0,
+                "S": 0
+              },
+              "allocation_rounds": 0,
+              "why": "Zn-limited after residual redistribution (scaling 0%)"
+            },
+            {
+              "crystal_id": 18,
+              "scaling": 0,
+              "limiting_species": "Zn",
+              "requested_per_species": {
+                "Cu": 6.900843719222506,
+                "Fe": 1.0107844786744742,
+                "Zn": 1.1832603261546486,
+                "As": 3.615779081697003,
+                "S": 5.030213751168905
+              },
+              "allocated_per_species": {
+                "Cu": 0,
+                "Fe": 0,
+                "Zn": 0,
+                "As": 0,
+                "S": 0
+              },
+              "allocation_rounds": 0,
+              "why": "Zn-limited after residual redistribution (scaling 0%)"
+            }
+          ],
+          "skips": [
+            {
+              "id": 17,
+              "mineral": "tetrahedrite",
+              "step": 25,
+              "storedZone": null,
+              "priorZones": 0
+            },
+            {
+              "id": 18,
+              "mineral": "tennantite",
+              "step": 25,
+              "storedZone": null,
+              "priorZones": 0
+            }
+          ],
+          "beforeNextDiffusion": {
+            "Ag": 7.999999999999496,
+            "Al": 15,
+            "As": 15,
+            "Au": 2,
+            "B": 0,
+            "Ba": 0,
+            "Be": 0,
+            "Bi": 30,
+            "CO3": 50,
+            "Ca": 80,
+            "Cd": 0,
+            "Cl": 600,
+            "Co": 0,
+            "Cr": 0,
+            "Cu": 119.40610846355814,
+            "Eh": 44.280313679915594,
+            "F": 5,
+            "Fe": 69.47806699747792,
+            "Ge": 0,
+            "Hg": 0,
+            "K": 40,
+            "Li": 0,
+            "Mg": 40,
+            "Mn": 2,
+            "Mo": 0,
+            "Na": 25,
+            "Ni": 0,
+            "O2": 0.3,
+            "P": 0,
+            "Pb": 35,
+            "S": 139.40059475771227,
+            "S_elemental": 0,
+            "S_sulfate": 0,
+            "S_sulfide": 0,
+            "Sb": 25,
+            "Se": 0,
+            "SiO2": 900,
+            "Sn": 0,
+            "Sr": 0,
+            "Te": 2,
+            "Ti": 25,
+            "U": 0,
+            "V": 0,
+            "W": 0,
+            "Y": 0,
+            "Zn": 0,
+            "concentration": 1,
+            "nativeSulfurPathway": null,
+            "pH": 4.5,
+            "reactiveSilicaFraction": 1,
+            "salinity": 10,
+            "sulfateInherited": false,
+            "sulfurPoolsExplicit": false
+          },
+          "births": [
+            {
+              "id": 16,
+              "mineral": "chalcopyrite",
+              "born": 25,
+              "position": "vug wall",
+              "address": {
+                "vertexIndex": 500,
+                "ringIdx": 4,
+                "cellIdx": 20
+              },
+              "before": "b922b3403812e432f85108c8e5feed870450b4e93eeae7c060dcb2440b4487a9",
+              "rngState": 9434338905,
+              "registered": true
+            },
+            {
+              "id": 17,
+              "mineral": "tetrahedrite",
+              "born": 25,
+              "position": "on chalcopyrite #16",
+              "address": {
+                "vertexIndex": 500,
+                "ringIdx": 4,
+                "cellIdx": 20
+              },
+              "before": "3602f0a909ef3201a0d33048dd99ea0d13adcc1a17cf09c26cc5fbc8f6a3f763",
+              "rngState": 8343578591,
+              "registered": true
+            },
+            {
+              "id": 18,
+              "mineral": "tennantite",
+              "born": 25,
+              "position": "on chalcopyrite #16",
+              "address": {
+                "vertexIndex": 500,
+                "ringIdx": 4,
+                "cellIdx": 20
+              },
+              "before": "1e5c2eefc362c8b7cd39ad17e4d9a78a4fbbe945e4bb8c8d5c1f6ac4e1c71d4b",
+              "rngState": 8258070148,
+              "registered": true
+            }
+          ],
+          "engineEntries": [
+            {
+              "id": 16,
+              "rngState": 642879600405
+            },
+            {
+              "id": 17,
+              "rngState": 644711166218
+            },
+            {
+              "id": 18,
+              "rngState": 646542732031
+            }
+          ]
+        }
+      },
+      "manifest": [
+        {
+          "id": "diffusion",
+          "scope": "voxel-grid",
+          "owner": "Vugg",
+          "stage": "previous-step/diffuse",
+          "value": 0.05,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "transport/cell:500",
+          "scope": "chemistry-cell",
+          "owner": "cell:500",
+          "stage": "previous-step/voxel-observation",
+          "value": "8794f7e6370c32168b97ea789a665771174c1c83c2192f9f66fc7ca78b2a4d79",
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "chalcopyrite/base",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/chalcopyrite",
+          "stage": "computeInitiative",
+          "value": 27.28166593136118,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "chalcopyrite/temperature",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/chalcopyrite",
+          "stage": "computeInitiative",
+          "value": 2,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "chalcopyrite/edge-of-gate",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/chalcopyrite",
+          "stage": "computeInitiative",
+          "value": 1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "chalcopyrite/surface-energy",
+          "scope": "mineral",
+          "owner": "chalcopyrite",
+          "stage": "computeInitiative",
+          "value": 0,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "chalcopyrite/competition",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/chalcopyrite",
+          "stage": "computeInitiative",
+          "value": -2,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "chalcopyrite/cascade-ripple",
+          "scope": "mineral",
+          "owner": "chalcopyrite",
+          "stage": "computeInitiative",
+          "value": -2,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "tetrahedrite/base",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/tetrahedrite",
+          "stage": "computeInitiative",
+          "value": 30.697123679259445,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "tetrahedrite/temperature",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/tetrahedrite",
+          "stage": "computeInitiative",
+          "value": 1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "tetrahedrite/edge-of-gate",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/tetrahedrite",
+          "stage": "computeInitiative",
+          "value": 1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "tetrahedrite/surface-energy",
+          "scope": "mineral",
+          "owner": "tetrahedrite",
+          "stage": "computeInitiative",
+          "value": 0,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "tetrahedrite/competition",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/tetrahedrite",
+          "stage": "computeInitiative",
+          "value": -2,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "tetrahedrite/cascade-ripple",
+          "scope": "mineral",
+          "owner": "tetrahedrite",
+          "stage": "computeInitiative",
+          "value": -2,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "tennantite/base",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/tennantite",
+          "stage": "computeInitiative",
+          "value": 28.48110141294186,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "tennantite/temperature",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/tennantite",
+          "stage": "computeInitiative",
+          "value": 0,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "tennantite/edge-of-gate",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/tennantite",
+          "stage": "computeInitiative",
+          "value": 1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "tennantite/surface-energy",
+          "scope": "mineral",
+          "owner": "tennantite",
+          "stage": "computeInitiative",
+          "value": 0,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "tennantite/competition",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/tennantite",
+          "stage": "computeInitiative",
+          "value": -2,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "tennantite/cascade-ripple",
+          "scope": "mineral",
+          "owner": "tennantite",
+          "stage": "computeInitiative",
+          "value": -2,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "allocation",
+          "scope": "chemistry-cell",
+          "owner": "cell:500",
+          "stage": "computeGraduatedAllocations",
+          "value": "2444f0f2c4f0ec87624e389a777899c52760c7b2447fd135c92c1f54355b3cb5",
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "crystal:17/skip",
+          "scope": "crystal",
+          "owner": "crystal:17",
+          "stage": "pass-2",
+          "value": "171b4d06b6490553d4959cf634a236c13d878723cc30c9fb85d797c19f9da23b",
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "crystal:18/skip",
+          "scope": "crystal",
+          "owner": "crystal:18",
+          "stage": "pass-2",
+          "value": "73b898dafbcbde8e09745934795e4336ed3221378177186560edf577960982cc",
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "crystal:16/fill",
+          "scope": "cavity",
+          "owner": "vug",
+          "stage": "fill-check",
+          "value": 1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "crystal:16/budget",
+          "scope": "crystal-in-cell",
+          "owner": "cell:500/crystal:16",
+          "stage": "formula-budget",
+          "value": "22c531413e8248a3c1dd7ea9d989ee2106eab1a87ae1540225ce948489ce74bd",
+          "count": 1,
+          "adapterApplications": 0
+        }
+      ]
+    },
+    {
+      "control": {
+        "name": "zinc-without-17",
+        "origin": {
+          "commit": "1b8a9dfadc57ec969d69b5081738cd9c2f081cde",
+          "simVersion": 286,
+          "sourceHash": "8dc0fc120bdbe293a4a9a29741b15d843b1cbe8269e1f208b5f6860a01b589b8",
+          "bundleHash": "1477e141ef0c6fc74baf742a894cfadf1fb89137e28b74245dae6e4b201ba10b",
+          "modelDigestSha256": "6f03ef2a233521ab2d18d1c536974e18a0b0d470df45fd278c007e24e1b9036f",
+          "scenario": "porphyry",
+          "seed": 42,
+          "shapeSeed": 4,
+          "steps": 25
+        },
+        "executed": "66cebe3500fb5ab2401acd85b65d3b021278cdc270132d0c0d2fc754d3837737",
+        "terminal": "c7866be02f569e88bc215174f613eb90cfdaa6cfce87017ed0db299106fac72b",
+        "returns": [],
+        "production": [
+          {
+            "id": 16,
+            "mineral": "chalcopyrite",
+            "born": 25,
+            "position": "vug wall",
+            "address": {
+              "vertexIndex": 500,
+              "ringIdx": 4,
+              "cellIdx": 20
+            },
+            "zoneCount": 1,
+            "zonesDigest": "9bdefaa0a9c9a9c3f2f8e628df707e155299edd5217cae441819bdc4b68a9842",
+            "zone": {
+              "id": 16,
+              "mineral": "chalcopyrite",
+              "zoneIndex": 0,
+              "step": 25,
+              "verdict": "zone_appended",
+              "acceptedUm": 116.8158018178329,
+              "inventoryPerUm": {
+                "Cu": 0.005083999999999971,
+                "Fe": 0.004467999999999985,
+                "S": 0.005131200000000079
+              },
+              "allocation": {
+                "schema": "graduated-competition-residual-v1",
+                "crystal_id": 16,
+                "scaling": 1,
+                "limiting_species": null,
+                "requested_per_species": {
+                  "Cu": 0.5938915364418625,
+                  "Fe": 0.5219330025220775,
+                  "S": 0.5994052422876643
+                },
+                "allocated_per_species": {
+                  "Cu": 0.5938915364418625,
+                  "Fe": 0.5219330025220775,
+                  "S": 0.5994052422876643
+                },
+                "allocation_rounds": 1
+              },
+              "budgetCap": null
+            }
+          },
+          {
+            "id": 18,
+            "mineral": "tennantite",
+            "born": 25,
+            "position": "on chalcopyrite #16",
+            "address": {
+              "vertexIndex": 500,
+              "ringIdx": 4,
+              "cellIdx": 20
+            },
+            "zoneCount": 0,
+            "zonesDigest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "zone": null,
+            "skipReason": "Zn-limited after residual redistribution (scaling 0%)"
+          }
+        ]
+      },
+      "observed": {
+        "name": "zinc-without-17",
+        "origin": {
+          "commit": "1b8a9dfadc57ec969d69b5081738cd9c2f081cde",
+          "simVersion": 286,
+          "sourceHash": "8dc0fc120bdbe293a4a9a29741b15d843b1cbe8269e1f208b5f6860a01b589b8",
+          "bundleHash": "1477e141ef0c6fc74baf742a894cfadf1fb89137e28b74245dae6e4b201ba10b",
+          "modelDigestSha256": "6f03ef2a233521ab2d18d1c536974e18a0b0d470df45fd278c007e24e1b9036f",
+          "scenario": "porphyry",
+          "seed": 42,
+          "shapeSeed": 4,
+          "steps": 25
+        },
+        "executed": "116a45f8973a95bf63ce68f99bf3952a68c7d8ccea03c6775c7db191b09e7e68",
+        "terminal": "c7866be02f569e88bc215174f613eb90cfdaa6cfce87017ed0db299106fac72b",
+        "returns": [],
+        "production": [
+          {
+            "id": 16,
+            "mineral": "chalcopyrite",
+            "born": 25,
+            "position": "vug wall",
+            "address": {
+              "vertexIndex": 500,
+              "ringIdx": 4,
+              "cellIdx": 20
+            },
+            "zoneCount": 1,
+            "zonesDigest": "9bdefaa0a9c9a9c3f2f8e628df707e155299edd5217cae441819bdc4b68a9842",
+            "zone": {
+              "id": 16,
+              "mineral": "chalcopyrite",
+              "zoneIndex": 0,
+              "step": 25,
+              "verdict": "zone_appended",
+              "acceptedUm": 116.8158018178329,
+              "inventoryPerUm": {
+                "Cu": 0.005083999999999971,
+                "Fe": 0.004467999999999985,
+                "S": 0.005131200000000079
+              },
+              "allocation": {
+                "schema": "graduated-competition-residual-v1",
+                "crystal_id": 16,
+                "scaling": 1,
+                "limiting_species": null,
+                "requested_per_species": {
+                  "Cu": 0.5938915364418625,
+                  "Fe": 0.5219330025220775,
+                  "S": 0.5994052422876643
+                },
+                "allocated_per_species": {
+                  "Cu": 0.5938915364418625,
+                  "Fe": 0.5219330025220775,
+                  "S": 0.5994052422876643
+                },
+                "allocation_rounds": 1
+              },
+              "budgetCap": null
+            }
+          },
+          {
+            "id": 18,
+            "mineral": "tennantite",
+            "born": 25,
+            "position": "on chalcopyrite #16",
+            "address": {
+              "vertexIndex": 500,
+              "ringIdx": 4,
+              "cellIdx": 20
+            },
+            "zoneCount": 0,
+            "zonesDigest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "zone": null,
+            "skipReason": "Zn-limited after residual redistribution (scaling 0%)"
+          }
+        ],
+        "observation": {
+          "cell": "cell:500",
+          "address": {
+            "vertexIndex": 500,
+            "ringIdx": 4,
+            "cellIdx": 20
+          },
+          "transport": {
+            "beforeDiffusion": {
+              "Ag": 8,
+              "Al": 15,
+              "As": 15,
+              "Au": 2,
+              "B": 0,
+              "Ba": 0,
+              "Be": 0,
+              "Bi": 30,
+              "CO3": 50,
+              "Ca": 80,
+              "Cd": 0,
+              "Cl": 600,
+              "Co": 0,
+              "Cr": 0,
+              "Cu": 0,
+              "Eh": 0.2574989159953134,
+              "F": 5,
+              "Fe": 30,
+              "Ge": 0,
+              "Hg": 0,
+              "K": 40,
+              "Li": 0,
+              "Mg": 40,
+              "Mn": 2,
+              "Mo": 0,
+              "Na": 25,
+              "Ni": 0,
+              "O2": 0.2,
+              "P": 0,
+              "Pb": 15,
+              "S": 60,
+              "S_elemental": 0,
+              "S_sulfate": 0,
+              "S_sulfide": 0,
+              "Sb": 25,
+              "Se": 0,
+              "SiO2": 700,
+              "Sn": 0,
+              "Sr": 0,
+              "Te": 2,
+              "Ti": 25,
+              "U": 0,
+              "V": 0,
+              "W": 0,
+              "Y": 0,
+              "Zn": 0,
+              "concentration": 1,
+              "nativeSulfurPathway": null,
+              "pH": 4.5,
+              "reactiveSilicaFraction": 1,
+              "salinity": 10,
+              "sulfateInherited": false,
+              "sulfurPoolsExplicit": false
+            },
+            "rate": 0.05,
+            "step": 24,
+            "afterDiffusion": {
+              "Ag": 7.999999999999496,
+              "Al": 15,
+              "As": 15,
+              "Au": 2,
+              "B": 0,
+              "Ba": 0,
+              "Be": 0,
+              "Bi": 30,
+              "CO3": 50,
+              "Ca": 80,
+              "Cd": 0,
+              "Cl": 600,
+              "Co": 0,
+              "Cr": 0,
+              "Cu": 0,
+              "Eh": 0.2574989159953134,
+              "F": 5,
+              "Fe": 30,
+              "Ge": 0,
+              "Hg": 0,
+              "K": 40,
+              "Li": 0,
+              "Mg": 40,
+              "Mn": 2,
+              "Mo": 0,
+              "Na": 25,
+              "Ni": 0,
+              "O2": 0.2,
+              "P": 0,
+              "Pb": 15,
+              "S": 59.99999999999993,
+              "S_elemental": 0,
+              "S_sulfate": 0,
+              "S_sulfide": 0,
+              "Sb": 25,
+              "Se": 0,
+              "SiO2": 700,
+              "Sn": 0,
+              "Sr": 0,
+              "Te": 2,
+              "Ti": 25,
+              "U": 0,
+              "V": 0,
+              "W": 0,
+              "Y": 0,
+              "Zn": 0,
+              "concentration": 1,
+              "nativeSulfurPathway": null,
+              "pH": 4.5,
+              "reactiveSilicaFraction": 1,
+              "salinity": 10,
+              "sulfateInherited": false,
+              "sulfurPoolsExplicit": false
+            }
+          },
+          "scores": [
+            {
+              "mineral": "chalcopyrite",
+              "baseInitiative": 27.28166593136118,
+              "modifiers": [
+                {
+                  "source": "temperature",
+                  "value": 2,
+                  "reason": "T=394.01538989660344 in sweet spot near 400"
+                },
+                {
+                  "source": "edge-of-gate",
+                  "value": 1,
+                  "reason": "σ/σ_crit=5.34 robust"
+                },
+                {
+                  "source": "surface-energy",
+                  "value": 0,
+                  "reason": "γ medium (default)"
+                },
+                {
+                  "source": "competition",
+                  "value": -1,
+                  "reason": "1 competitor (tennantite)"
+                },
+                {
+                  "source": "cascade-ripple",
+                  "value": -2,
+                  "reason": "3 cations: -2 ripple"
+                }
+              ],
+              "finalInitiative": 27.28166593136118,
+              "sigma": 5.337694548781666
+            },
+            {
+              "mineral": "tennantite",
+              "baseInitiative": 28.48110141294186,
+              "modifiers": [
+                {
+                  "source": "temperature",
+                  "value": 0,
+                  "reason": "T=394.01538989660344 viable near 225"
+                },
+                {
+                  "source": "edge-of-gate",
+                  "value": 1,
+                  "reason": "σ/σ_crit=7.04 robust"
+                },
+                {
+                  "source": "surface-energy",
+                  "value": 0,
+                  "reason": "γ medium (default)"
+                },
+                {
+                  "source": "competition",
+                  "value": -1,
+                  "reason": "1 competitor (chalcopyrite)"
+                },
+                {
+                  "source": "cascade-ripple",
+                  "value": -2,
+                  "reason": "5 cations: -2 ripple"
+                }
+              ],
+              "finalInitiative": 26.48110141294186,
+              "sigma": 7.038718086305495
+            }
+          ],
+          "dry": [
+            {
+              "id": 16,
+              "mineral": "chalcopyrite",
+              "sigma": 5.337694548781666,
+              "localTemperature": 394.01538989660344,
+              "engineThicknessUm": 23.363160363566582
+            },
+            {
+              "id": 18,
+              "mineral": "tennantite",
+              "sigma": 7.038718086305495,
+              "localTemperature": 394.01538989660344,
+              "engineThicknessUm": 32.6828124832545
+            }
+          ],
+          "applications": [
+            {
+              "id": 16,
+              "mineral": "chalcopyrite",
+              "beforeBurialUm": 23.363160363566582,
+              "buried": false,
+              "burialMultiplier": null,
+              "capacity": [
+                {
+                  "species": "Cu",
+                  "reservoir": "Cu",
+                  "coefficient": 1,
+                  "available": 120,
+                  "demandPerUm": 0.005084,
+                  "supportedUm": 23603.461841070024
+                },
+                {
+                  "species": "Fe",
+                  "reservoir": "Fe",
+                  "coefficient": 1,
+                  "available": 70,
+                  "demandPerUm": 0.004468000000000001,
+                  "supportedUm": 15666.965085049236
+                },
+                {
+                  "species": "S",
+                  "reservoir": "S",
+                  "coefficient": 2,
+                  "available": 139.99999999999994,
+                  "demandPerUm": 0.005131200000000001,
+                  "supportedUm": 27284.066105394435
+                }
+              ],
+              "debits": [
+                {
+                  "reservoir": "Cu",
+                  "before": 120,
+                  "after": 119.40610846355814,
+                  "amount": 0.5938915364418591
+                },
+                {
+                  "reservoir": "Fe",
+                  "before": 70,
+                  "after": 69.47806699747792,
+                  "amount": 0.5219330025220756
+                },
+                {
+                  "reservoir": "S",
+                  "before": 139.99999999999994,
+                  "after": 139.40059475771227,
+                  "amount": 0.5994052422876734
+                }
+              ],
+              "afterBurialUm": 23.363160363566582,
+              "fill": {
+                "scope": "cavity",
+                "fraction": 0.000016174118018476395,
+                "multiplier": 1
+              },
+              "preBudget": {
+                "fingerprint": "2234cb4def21603beaf1ad2aa67c65463bade5a1affe084f12c1f21ee85a64be",
+                "fluid": {
+                  "Ag": 7.999999999999496,
+                  "Al": 15,
+                  "As": 15,
+                  "Au": 2,
+                  "B": 0,
+                  "Ba": 0,
+                  "Be": 0,
+                  "Bi": 30,
+                  "CO3": 50,
+                  "Ca": 80,
+                  "Cd": 0,
+                  "Cl": 600,
+                  "Co": 0,
+                  "Cr": 0,
+                  "Cu": 120,
+                  "Eh": 44.280313679915594,
+                  "F": 5,
+                  "Fe": 70,
+                  "Ge": 0,
+                  "Hg": 0,
+                  "K": 40,
+                  "Li": 0,
+                  "Mg": 40,
+                  "Mn": 2,
+                  "Mo": 0,
+                  "Na": 25,
+                  "Ni": 0,
+                  "O2": 0.3,
+                  "P": 0,
+                  "Pb": 35,
+                  "S": 139.99999999999994,
+                  "S_elemental": 0,
+                  "S_sulfate": 0,
+                  "S_sulfide": 0,
+                  "Sb": 25,
+                  "Se": 0,
+                  "SiO2": 900,
+                  "Sn": 0,
+                  "Sr": 0,
+                  "Te": 2,
+                  "Ti": 25,
+                  "U": 0,
+                  "V": 0,
+                  "W": 0,
+                  "Y": 0,
+                  "Zn": 0,
+                  "concentration": 1,
+                  "nativeSulfurPathway": null,
+                  "pH": 4.5,
+                  "reactiveSilicaFraction": 1,
+                  "salinity": 10,
+                  "sulfateInherited": false,
+                  "sulfurPoolsExplicit": false
+                },
+                "requestedThicknessUm": 116.8158018178329
+              },
+              "produced": {
+                "id": 16,
+                "mineral": "chalcopyrite",
+                "zoneIndex": 0,
+                "step": 25,
+                "verdict": "zone_appended",
+                "acceptedUm": 116.8158018178329,
+                "inventoryPerUm": {
+                  "Cu": 0.005083999999999971,
+                  "Fe": 0.004467999999999985,
+                  "S": 0.005131200000000079
+                },
+                "allocation": {
+                  "schema": "graduated-competition-residual-v1",
+                  "crystal_id": 16,
+                  "scaling": 1,
+                  "limiting_species": null,
+                  "requested_per_species": {
+                    "Cu": 0.5938915364418625,
+                    "Fe": 0.5219330025220775,
+                    "S": 0.5994052422876643
+                  },
+                  "allocated_per_species": {
+                    "Cu": 0.5938915364418625,
+                    "Fe": 0.5219330025220775,
+                    "S": 0.5994052422876643
+                  },
+                  "allocation_rounds": 1
+                },
+                "budgetCap": null
+              }
+            }
+          ],
+          "returns": [],
+          "preStep": "57641becce1f2ec4ed5a9cbae8c6b6c35f17a880b4ba4e115d1a4176f1f72177",
+          "prior": [],
+          "preAllocation": {
+            "fingerprint": "e726513df2f4c50e237decd96cf673af913738aebe8d9d728c9773e6674ed409",
+            "localFluid": {
+              "Ag": 7.999999999999496,
+              "Al": 15,
+              "As": 15,
+              "Au": 2,
+              "B": 0,
+              "Ba": 0,
+              "Be": 0,
+              "Bi": 30,
+              "CO3": 50,
+              "Ca": 80,
+              "Cd": 0,
+              "Cl": 600,
+              "Co": 0,
+              "Cr": 0,
+              "Cu": 120,
+              "Eh": 44.280313679915594,
+              "F": 5,
+              "Fe": 70,
+              "Ge": 0,
+              "Hg": 0,
+              "K": 40,
+              "Li": 0,
+              "Mg": 40,
+              "Mn": 2,
+              "Mo": 0,
+              "Na": 25,
+              "Ni": 0,
+              "O2": 0.3,
+              "P": 0,
+              "Pb": 35,
+              "S": 139.99999999999994,
+              "S_elemental": 0,
+              "S_sulfate": 0,
+              "S_sulfide": 0,
+              "Sb": 25,
+              "Se": 0,
+              "SiO2": 900,
+              "Sn": 0,
+              "Sr": 0,
+              "Te": 2,
+              "Ti": 25,
+              "U": 0,
+              "V": 0,
+              "W": 0,
+              "Y": 0,
+              "Zn": 0,
+              "concentration": 1,
+              "nativeSulfurPathway": null,
+              "pH": 4.5,
+              "reactiveSilicaFraction": 1,
+              "salinity": 10,
+              "sulfateInherited": false,
+              "sulfurPoolsExplicit": false
+            },
+            "activeMinerals": [
+              "chalcopyrite",
+              "tennantite"
+            ],
+            "sameVoxelAsDiffusion": true
+          },
+          "runs": [
+            {
+              "crystal_id": 16,
+              "mineral": "chalcopyrite",
+              "sigma": 5.337694548781666,
+              "initiative": 27.28166593136118,
+              "desired_thickness_um": 116.8158018178329,
+              "debit_per_species": {
+                "Cu": 0.5938915364418625,
+                "Fe": 0.5219330025220775,
+                "S": 0.5994052422876643
+              }
+            },
+            {
+              "crystal_id": 18,
+              "mineral": "tennantite",
+              "sigma": 7.038718086305495,
+              "initiative": 26.48110141294186,
+              "desired_thickness_um": 163.41406241627251,
+              "debit_per_species": {
+                "Cu": 7.477173839918965,
+                "Fe": 1.0952010463138586,
+                "Zn": 1.2820813680931078,
+                "As": 3.917754097992684,
+                "S": 5.450316540957454
+              }
+            }
+          ],
+          "timeScale": 5,
+          "allocations": [
+            {
+              "crystal_id": 16,
+              "scaling": 1,
+              "limiting_species": null,
+              "requested_per_species": {
+                "Cu": 0.5938915364418625,
+                "Fe": 0.5219330025220775,
+                "S": 0.5994052422876643
+              },
+              "allocated_per_species": {
+                "Cu": 0.5938915364418625,
+                "Fe": 0.5219330025220775,
+                "S": 0.5994052422876643
+              },
+              "allocation_rounds": 1,
+              "why": "no rationing — full growth"
+            },
+            {
+              "crystal_id": 18,
+              "scaling": 0,
+              "limiting_species": "Zn",
+              "requested_per_species": {
+                "Cu": 7.477173839918965,
+                "Fe": 1.0952010463138586,
+                "Zn": 1.2820813680931078,
+                "As": 3.917754097992684,
+                "S": 5.450316540957454
+              },
+              "allocated_per_species": {
+                "Cu": 0,
+                "Fe": 0,
+                "Zn": 0,
+                "As": 0,
+                "S": 0
+              },
+              "allocation_rounds": 0,
+              "why": "Zn-limited after residual redistribution (scaling 0%)"
+            }
+          ],
+          "skips": [
+            {
+              "id": 18,
+              "mineral": "tennantite",
+              "step": 25,
+              "storedZone": null,
+              "priorZones": 0
+            }
+          ],
+          "beforeNextDiffusion": {
+            "Ag": 7.999999999999496,
+            "Al": 15,
+            "As": 15,
+            "Au": 2,
+            "B": 0,
+            "Ba": 0,
+            "Be": 0,
+            "Bi": 30,
+            "CO3": 50,
+            "Ca": 80,
+            "Cd": 0,
+            "Cl": 600,
+            "Co": 0,
+            "Cr": 0,
+            "Cu": 119.40610846355814,
+            "Eh": 44.280313679915594,
+            "F": 5,
+            "Fe": 69.47806699747792,
+            "Ge": 0,
+            "Hg": 0,
+            "K": 40,
+            "Li": 0,
+            "Mg": 40,
+            "Mn": 2,
+            "Mo": 0,
+            "Na": 25,
+            "Ni": 0,
+            "O2": 0.3,
+            "P": 0,
+            "Pb": 35,
+            "S": 139.40059475771227,
+            "S_elemental": 0,
+            "S_sulfate": 0,
+            "S_sulfide": 0,
+            "Sb": 25,
+            "Se": 0,
+            "SiO2": 900,
+            "Sn": 0,
+            "Sr": 0,
+            "Te": 2,
+            "Ti": 25,
+            "U": 0,
+            "V": 0,
+            "W": 0,
+            "Y": 0,
+            "Zn": 0,
+            "concentration": 1,
+            "nativeSulfurPathway": null,
+            "pH": 4.5,
+            "reactiveSilicaFraction": 1,
+            "salinity": 10,
+            "sulfateInherited": false,
+            "sulfurPoolsExplicit": false
+          },
+          "births": [
+            {
+              "id": 16,
+              "mineral": "chalcopyrite",
+              "born": 25,
+              "position": "vug wall",
+              "address": {
+                "vertexIndex": 500,
+                "ringIdx": 4,
+                "cellIdx": 20
+              },
+              "before": "b922b3403812e432f85108c8e5feed870450b4e93eeae7c060dcb2440b4487a9",
+              "rngState": 9434338905,
+              "registered": true
+            },
+            {
+              "id": 17,
+              "mineral": "tetrahedrite",
+              "born": 25,
+              "position": "on chalcopyrite #16",
+              "address": {
+                "vertexIndex": 500,
+                "ringIdx": 4,
+                "cellIdx": 20
+              },
+              "before": "3602f0a909ef3201a0d33048dd99ea0d13adcc1a17cf09c26cc5fbc8f6a3f763",
+              "rngState": 8343578591,
+              "registered": false
+            },
+            {
+              "id": 18,
+              "mineral": "tennantite",
+              "born": 25,
+              "position": "on chalcopyrite #16",
+              "address": {
+                "vertexIndex": 500,
+                "ringIdx": 4,
+                "cellIdx": 20
+              },
+              "before": "124c537352256d4d96a0d774e8fe555b0cac4571f3025bd8e166af3f52cc4b57",
+              "rngState": 8258070148,
+              "registered": true
+            }
+          ],
+          "engineEntries": [
+            {
+              "id": 16,
+              "rngState": 642879600405
+            },
+            {
+              "id": 18,
+              "rngState": 644711166218
+            }
+          ]
+        }
+      },
+      "manifest": [
+        {
+          "id": "diffusion",
+          "scope": "voxel-grid",
+          "owner": "Vugg",
+          "stage": "previous-step/diffuse",
+          "value": 0.05,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "transport/cell:500",
+          "scope": "chemistry-cell",
+          "owner": "cell:500",
+          "stage": "previous-step/voxel-observation",
+          "value": "8794f7e6370c32168b97ea789a665771174c1c83c2192f9f66fc7ca78b2a4d79",
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "chalcopyrite/base",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/chalcopyrite",
+          "stage": "computeInitiative",
+          "value": 27.28166593136118,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "chalcopyrite/temperature",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/chalcopyrite",
+          "stage": "computeInitiative",
+          "value": 2,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "chalcopyrite/edge-of-gate",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/chalcopyrite",
+          "stage": "computeInitiative",
+          "value": 1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "chalcopyrite/surface-energy",
+          "scope": "mineral",
+          "owner": "chalcopyrite",
+          "stage": "computeInitiative",
+          "value": 0,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "chalcopyrite/competition",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/chalcopyrite",
+          "stage": "computeInitiative",
+          "value": -1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "chalcopyrite/cascade-ripple",
+          "scope": "mineral",
+          "owner": "chalcopyrite",
+          "stage": "computeInitiative",
+          "value": -2,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "tennantite/base",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/tennantite",
+          "stage": "computeInitiative",
+          "value": 28.48110141294186,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "tennantite/temperature",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/tennantite",
+          "stage": "computeInitiative",
+          "value": 0,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "tennantite/edge-of-gate",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/tennantite",
+          "stage": "computeInitiative",
+          "value": 1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "tennantite/surface-energy",
+          "scope": "mineral",
+          "owner": "tennantite",
+          "stage": "computeInitiative",
+          "value": 0,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "tennantite/competition",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/tennantite",
+          "stage": "computeInitiative",
+          "value": -1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "tennantite/cascade-ripple",
+          "scope": "mineral",
+          "owner": "tennantite",
+          "stage": "computeInitiative",
+          "value": -2,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "allocation",
+          "scope": "chemistry-cell",
+          "owner": "cell:500",
+          "stage": "computeGraduatedAllocations",
+          "value": "9e1395c20ab19fde950c3540be8416644fd9cc1ad9b77056dd34f5aedd48f29c",
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "crystal:18/skip",
+          "scope": "crystal",
+          "owner": "crystal:18",
+          "stage": "pass-2",
+          "value": "73b898dafbcbde8e09745934795e4336ed3221378177186560edf577960982cc",
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "crystal:16/fill",
+          "scope": "cavity",
+          "owner": "vug",
+          "stage": "fill-check",
+          "value": 1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "crystal:16/budget",
+          "scope": "crystal-in-cell",
+          "owner": "cell:500/crystal:16",
+          "stage": "formula-budget",
+          "value": "22c531413e8248a3c1dd7ea9d989ee2106eab1a87ae1540225ce948489ce74bd",
+          "count": 1,
+          "adapterApplications": 0
+        }
+      ]
+    },
+    {
+      "control": {
+        "name": "zinc-without-18",
+        "origin": {
+          "commit": "1b8a9dfadc57ec969d69b5081738cd9c2f081cde",
+          "simVersion": 286,
+          "sourceHash": "8dc0fc120bdbe293a4a9a29741b15d843b1cbe8269e1f208b5f6860a01b589b8",
+          "bundleHash": "1477e141ef0c6fc74baf742a894cfadf1fb89137e28b74245dae6e4b201ba10b",
+          "modelDigestSha256": "6f03ef2a233521ab2d18d1c536974e18a0b0d470df45fd278c007e24e1b9036f",
+          "scenario": "porphyry",
+          "seed": 42,
+          "shapeSeed": 4,
+          "steps": 25
+        },
+        "executed": "91a561fd7879ed71a60688f57fd2a178dc4734ef866dfafd140d9df110649826",
+        "terminal": "139d57ccdc8889a73b33984a6af5bd52f3e6b8f6e8c297fc317a22d3ef1f8a5d",
+        "returns": [],
+        "production": [
+          {
+            "id": 16,
+            "mineral": "chalcopyrite",
+            "born": 25,
+            "position": "vug wall",
+            "address": {
+              "vertexIndex": 500,
+              "ringIdx": 4,
+              "cellIdx": 20
+            },
+            "zoneCount": 1,
+            "zonesDigest": "9bdefaa0a9c9a9c3f2f8e628df707e155299edd5217cae441819bdc4b68a9842",
+            "zone": {
+              "id": 16,
+              "mineral": "chalcopyrite",
+              "zoneIndex": 0,
+              "step": 25,
+              "verdict": "zone_appended",
+              "acceptedUm": 116.8158018178329,
+              "inventoryPerUm": {
+                "Cu": 0.005083999999999971,
+                "Fe": 0.004467999999999985,
+                "S": 0.005131200000000079
+              },
+              "allocation": {
+                "schema": "graduated-competition-residual-v1",
+                "crystal_id": 16,
+                "scaling": 1,
+                "limiting_species": null,
+                "requested_per_species": {
+                  "Cu": 0.5938915364418625,
+                  "Fe": 0.5219330025220775,
+                  "S": 0.5994052422876643
+                },
+                "allocated_per_species": {
+                  "Cu": 0.5938915364418625,
+                  "Fe": 0.5219330025220775,
+                  "S": 0.5994052422876643
+                },
+                "allocation_rounds": 1
+              },
+              "budgetCap": null
+            }
+          },
+          {
+            "id": 17,
+            "mineral": "tetrahedrite",
+            "born": 25,
+            "position": "on chalcopyrite #16",
+            "address": {
+              "vertexIndex": 500,
+              "ringIdx": 4,
+              "cellIdx": 20
+            },
+            "zoneCount": 0,
+            "zonesDigest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "zone": null,
+            "skipReason": "Zn-limited after residual redistribution (scaling 0%)"
+          }
+        ]
+      },
+      "observed": {
+        "name": "zinc-without-18",
+        "origin": {
+          "commit": "1b8a9dfadc57ec969d69b5081738cd9c2f081cde",
+          "simVersion": 286,
+          "sourceHash": "8dc0fc120bdbe293a4a9a29741b15d843b1cbe8269e1f208b5f6860a01b589b8",
+          "bundleHash": "1477e141ef0c6fc74baf742a894cfadf1fb89137e28b74245dae6e4b201ba10b",
+          "modelDigestSha256": "6f03ef2a233521ab2d18d1c536974e18a0b0d470df45fd278c007e24e1b9036f",
+          "scenario": "porphyry",
+          "seed": 42,
+          "shapeSeed": 4,
+          "steps": 25
+        },
+        "executed": "16d58ae07ef8ff4114cbfc0899d460e6c305290bc79ead117b29e4ffd4521006",
+        "terminal": "139d57ccdc8889a73b33984a6af5bd52f3e6b8f6e8c297fc317a22d3ef1f8a5d",
+        "returns": [],
+        "production": [
+          {
+            "id": 16,
+            "mineral": "chalcopyrite",
+            "born": 25,
+            "position": "vug wall",
+            "address": {
+              "vertexIndex": 500,
+              "ringIdx": 4,
+              "cellIdx": 20
+            },
+            "zoneCount": 1,
+            "zonesDigest": "9bdefaa0a9c9a9c3f2f8e628df707e155299edd5217cae441819bdc4b68a9842",
+            "zone": {
+              "id": 16,
+              "mineral": "chalcopyrite",
+              "zoneIndex": 0,
+              "step": 25,
+              "verdict": "zone_appended",
+              "acceptedUm": 116.8158018178329,
+              "inventoryPerUm": {
+                "Cu": 0.005083999999999971,
+                "Fe": 0.004467999999999985,
+                "S": 0.005131200000000079
+              },
+              "allocation": {
+                "schema": "graduated-competition-residual-v1",
+                "crystal_id": 16,
+                "scaling": 1,
+                "limiting_species": null,
+                "requested_per_species": {
+                  "Cu": 0.5938915364418625,
+                  "Fe": 0.5219330025220775,
+                  "S": 0.5994052422876643
+                },
+                "allocated_per_species": {
+                  "Cu": 0.5938915364418625,
+                  "Fe": 0.5219330025220775,
+                  "S": 0.5994052422876643
+                },
+                "allocation_rounds": 1
+              },
+              "budgetCap": null
+            }
+          },
+          {
+            "id": 17,
+            "mineral": "tetrahedrite",
+            "born": 25,
+            "position": "on chalcopyrite #16",
+            "address": {
+              "vertexIndex": 500,
+              "ringIdx": 4,
+              "cellIdx": 20
+            },
+            "zoneCount": 0,
+            "zonesDigest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "zone": null,
+            "skipReason": "Zn-limited after residual redistribution (scaling 0%)"
+          }
+        ],
+        "observation": {
+          "cell": "cell:500",
+          "address": {
+            "vertexIndex": 500,
+            "ringIdx": 4,
+            "cellIdx": 20
+          },
+          "transport": {
+            "beforeDiffusion": {
+              "Ag": 8,
+              "Al": 15,
+              "As": 15,
+              "Au": 2,
+              "B": 0,
+              "Ba": 0,
+              "Be": 0,
+              "Bi": 30,
+              "CO3": 50,
+              "Ca": 80,
+              "Cd": 0,
+              "Cl": 600,
+              "Co": 0,
+              "Cr": 0,
+              "Cu": 0,
+              "Eh": 0.2574989159953134,
+              "F": 5,
+              "Fe": 30,
+              "Ge": 0,
+              "Hg": 0,
+              "K": 40,
+              "Li": 0,
+              "Mg": 40,
+              "Mn": 2,
+              "Mo": 0,
+              "Na": 25,
+              "Ni": 0,
+              "O2": 0.2,
+              "P": 0,
+              "Pb": 15,
+              "S": 60,
+              "S_elemental": 0,
+              "S_sulfate": 0,
+              "S_sulfide": 0,
+              "Sb": 25,
+              "Se": 0,
+              "SiO2": 700,
+              "Sn": 0,
+              "Sr": 0,
+              "Te": 2,
+              "Ti": 25,
+              "U": 0,
+              "V": 0,
+              "W": 0,
+              "Y": 0,
+              "Zn": 0,
+              "concentration": 1,
+              "nativeSulfurPathway": null,
+              "pH": 4.5,
+              "reactiveSilicaFraction": 1,
+              "salinity": 10,
+              "sulfateInherited": false,
+              "sulfurPoolsExplicit": false
+            },
+            "rate": 0.05,
+            "step": 24,
+            "afterDiffusion": {
+              "Ag": 7.999999999999496,
+              "Al": 15,
+              "As": 15,
+              "Au": 2,
+              "B": 0,
+              "Ba": 0,
+              "Be": 0,
+              "Bi": 30,
+              "CO3": 50,
+              "Ca": 80,
+              "Cd": 0,
+              "Cl": 600,
+              "Co": 0,
+              "Cr": 0,
+              "Cu": 0,
+              "Eh": 0.2574989159953134,
+              "F": 5,
+              "Fe": 30,
+              "Ge": 0,
+              "Hg": 0,
+              "K": 40,
+              "Li": 0,
+              "Mg": 40,
+              "Mn": 2,
+              "Mo": 0,
+              "Na": 25,
+              "Ni": 0,
+              "O2": 0.2,
+              "P": 0,
+              "Pb": 15,
+              "S": 59.99999999999993,
+              "S_elemental": 0,
+              "S_sulfate": 0,
+              "S_sulfide": 0,
+              "Sb": 25,
+              "Se": 0,
+              "SiO2": 700,
+              "Sn": 0,
+              "Sr": 0,
+              "Te": 2,
+              "Ti": 25,
+              "U": 0,
+              "V": 0,
+              "W": 0,
+              "Y": 0,
+              "Zn": 0,
+              "concentration": 1,
+              "nativeSulfurPathway": null,
+              "pH": 4.5,
+              "reactiveSilicaFraction": 1,
+              "salinity": 10,
+              "sulfateInherited": false,
+              "sulfurPoolsExplicit": false
+            }
+          },
+          "scores": [
+            {
+              "mineral": "chalcopyrite",
+              "baseInitiative": 27.28166593136118,
+              "modifiers": [
+                {
+                  "source": "temperature",
+                  "value": 2,
+                  "reason": "T=394.01538989660344 in sweet spot near 400"
+                },
+                {
+                  "source": "edge-of-gate",
+                  "value": 1,
+                  "reason": "σ/σ_crit=5.34 robust"
+                },
+                {
+                  "source": "surface-energy",
+                  "value": 0,
+                  "reason": "γ medium (default)"
+                },
+                {
+                  "source": "competition",
+                  "value": -1,
+                  "reason": "1 competitor (tetrahedrite)"
+                },
+                {
+                  "source": "cascade-ripple",
+                  "value": -2,
+                  "reason": "3 cations: -2 ripple"
+                }
+              ],
+              "finalInitiative": 27.28166593136118,
+              "sigma": 5.337694548781666
+            },
+            {
+              "mineral": "tetrahedrite",
+              "baseInitiative": 30.697123679259445,
+              "modifiers": [
+                {
+                  "source": "temperature",
+                  "value": 1,
+                  "reason": "T=394.01538989660344 comfortable near 250"
+                },
+                {
+                  "source": "edge-of-gate",
+                  "value": 1,
+                  "reason": "σ/σ_crit=11.73 robust"
+                },
+                {
+                  "source": "surface-energy",
+                  "value": 0,
+                  "reason": "γ medium (default)"
+                },
+                {
+                  "source": "competition",
+                  "value": -1,
+                  "reason": "1 competitor (chalcopyrite)"
+                },
+                {
+                  "source": "cascade-ripple",
+                  "value": -2,
+                  "reason": "5 cations: -2 ripple"
+                }
+              ],
+              "finalInitiative": 29.697123679259445,
+              "sigma": 11.731196810509159
+            }
+          ],
+          "dry": [
+            {
+              "id": 16,
+              "mineral": "chalcopyrite",
+              "sigma": 5.337694548781666,
+              "localTemperature": 394.01538989660344,
+              "engineThicknessUm": 23.363160363566582
+            },
+            {
+              "id": 17,
+              "mineral": "tetrahedrite",
+              "sigma": 11.731196810509159,
+              "localTemperature": 394.01538989660344,
+              "engineThicknessUm": 58.0794943672134
+            }
+          ],
+          "applications": [
+            {
+              "id": 16,
+              "mineral": "chalcopyrite",
+              "beforeBurialUm": 23.363160363566582,
+              "buried": false,
+              "burialMultiplier": null,
+              "capacity": [
+                {
+                  "species": "Cu",
+                  "reservoir": "Cu",
+                  "coefficient": 1,
+                  "available": 120,
+                  "demandPerUm": 0.005084,
+                  "supportedUm": 23603.461841070024
+                },
+                {
+                  "species": "Fe",
+                  "reservoir": "Fe",
+                  "coefficient": 1,
+                  "available": 70,
+                  "demandPerUm": 0.004468000000000001,
+                  "supportedUm": 15666.965085049236
+                },
+                {
+                  "species": "S",
+                  "reservoir": "S",
+                  "coefficient": 2,
+                  "available": 139.99999999999994,
+                  "demandPerUm": 0.005131200000000001,
+                  "supportedUm": 27284.066105394435
+                }
+              ],
+              "debits": [
+                {
+                  "reservoir": "Cu",
+                  "before": 120,
+                  "after": 119.40610846355814,
+                  "amount": 0.5938915364418591
+                },
+                {
+                  "reservoir": "Fe",
+                  "before": 70,
+                  "after": 69.47806699747792,
+                  "amount": 0.5219330025220756
+                },
+                {
+                  "reservoir": "S",
+                  "before": 139.99999999999994,
+                  "after": 139.40059475771227,
+                  "amount": 0.5994052422876734
+                }
+              ],
+              "afterBurialUm": 23.363160363566582,
+              "fill": {
+                "scope": "cavity",
+                "fraction": 0.000016174118018476395,
+                "multiplier": 1
+              },
+              "preBudget": {
+                "fingerprint": "d868dcb36582a8a087e681d7d201922e19e455a826b1e6d5d78df0bc30774404",
+                "fluid": {
+                  "Ag": 7.999999999999496,
+                  "Al": 15,
+                  "As": 15,
+                  "Au": 2,
+                  "B": 0,
+                  "Ba": 0,
+                  "Be": 0,
+                  "Bi": 30,
+                  "CO3": 50,
+                  "Ca": 80,
+                  "Cd": 0,
+                  "Cl": 600,
+                  "Co": 0,
+                  "Cr": 0,
+                  "Cu": 120,
+                  "Eh": 44.280313679915594,
+                  "F": 5,
+                  "Fe": 70,
+                  "Ge": 0,
+                  "Hg": 0,
+                  "K": 40,
+                  "Li": 0,
+                  "Mg": 40,
+                  "Mn": 2,
+                  "Mo": 0,
+                  "Na": 25,
+                  "Ni": 0,
+                  "O2": 0.3,
+                  "P": 0,
+                  "Pb": 35,
+                  "S": 139.99999999999994,
+                  "S_elemental": 0,
+                  "S_sulfate": 0,
+                  "S_sulfide": 0,
+                  "Sb": 25,
+                  "Se": 0,
+                  "SiO2": 900,
+                  "Sn": 0,
+                  "Sr": 0,
+                  "Te": 2,
+                  "Ti": 25,
+                  "U": 0,
+                  "V": 0,
+                  "W": 0,
+                  "Y": 0,
+                  "Zn": 0,
+                  "concentration": 1,
+                  "nativeSulfurPathway": null,
+                  "pH": 4.5,
+                  "reactiveSilicaFraction": 1,
+                  "salinity": 10,
+                  "sulfateInherited": false,
+                  "sulfurPoolsExplicit": false
+                },
+                "requestedThicknessUm": 116.8158018178329
+              },
+              "produced": {
+                "id": 16,
+                "mineral": "chalcopyrite",
+                "zoneIndex": 0,
+                "step": 25,
+                "verdict": "zone_appended",
+                "acceptedUm": 116.8158018178329,
+                "inventoryPerUm": {
+                  "Cu": 0.005083999999999971,
+                  "Fe": 0.004467999999999985,
+                  "S": 0.005131200000000079
+                },
+                "allocation": {
+                  "schema": "graduated-competition-residual-v1",
+                  "crystal_id": 16,
+                  "scaling": 1,
+                  "limiting_species": null,
+                  "requested_per_species": {
+                    "Cu": 0.5938915364418625,
+                    "Fe": 0.5219330025220775,
+                    "S": 0.5994052422876643
+                  },
+                  "allocated_per_species": {
+                    "Cu": 0.5938915364418625,
+                    "Fe": 0.5219330025220775,
+                    "S": 0.5994052422876643
+                  },
+                  "allocation_rounds": 1
+                },
+                "budgetCap": null
+              }
+            }
+          ],
+          "returns": [],
+          "preStep": "57641becce1f2ec4ed5a9cbae8c6b6c35f17a880b4ba4e115d1a4176f1f72177",
+          "prior": [],
+          "preAllocation": {
+            "fingerprint": "7bdddd322de7b8ab1d0b884b9d470de8844b314ce0f4504c1ce8423b83389729",
+            "localFluid": {
+              "Ag": 7.999999999999496,
+              "Al": 15,
+              "As": 15,
+              "Au": 2,
+              "B": 0,
+              "Ba": 0,
+              "Be": 0,
+              "Bi": 30,
+              "CO3": 50,
+              "Ca": 80,
+              "Cd": 0,
+              "Cl": 600,
+              "Co": 0,
+              "Cr": 0,
+              "Cu": 120,
+              "Eh": 44.280313679915594,
+              "F": 5,
+              "Fe": 70,
+              "Ge": 0,
+              "Hg": 0,
+              "K": 40,
+              "Li": 0,
+              "Mg": 40,
+              "Mn": 2,
+              "Mo": 0,
+              "Na": 25,
+              "Ni": 0,
+              "O2": 0.3,
+              "P": 0,
+              "Pb": 35,
+              "S": 139.99999999999994,
+              "S_elemental": 0,
+              "S_sulfate": 0,
+              "S_sulfide": 0,
+              "Sb": 25,
+              "Se": 0,
+              "SiO2": 900,
+              "Sn": 0,
+              "Sr": 0,
+              "Te": 2,
+              "Ti": 25,
+              "U": 0,
+              "V": 0,
+              "W": 0,
+              "Y": 0,
+              "Zn": 0,
+              "concentration": 1,
+              "nativeSulfurPathway": null,
+              "pH": 4.5,
+              "reactiveSilicaFraction": 1,
+              "salinity": 10,
+              "sulfateInherited": false,
+              "sulfurPoolsExplicit": false
+            },
+            "activeMinerals": [
+              "chalcopyrite",
+              "tetrahedrite"
+            ],
+            "sameVoxelAsDiffusion": true
+          },
+          "runs": [
+            {
+              "crystal_id": 16,
+              "mineral": "chalcopyrite",
+              "sigma": 5.337694548781666,
+              "initiative": 27.28166593136118,
+              "desired_thickness_um": 116.8158018178329,
+              "debit_per_species": {
+                "Cu": 0.5938915364418625,
+                "Fe": 0.5219330025220775,
+                "S": 0.5994052422876643
+              }
+            },
+            {
+              "crystal_id": 17,
+              "mineral": "tetrahedrite",
+              "sigma": 11.731196810509159,
+              "initiative": 29.697123679259445,
+              "desired_thickness_um": 290.397471836067,
+              "debit_per_species": {
+                "Cu": 13.28742672133108,
+                "Fe": 1.9462438562453213,
+                "Zn": 2.2783424050370473,
+                "Sb": 11.314814774643047,
+                "S": 9.685568798653975
+              }
+            }
+          ],
+          "timeScale": 5,
+          "allocations": [
+            {
+              "crystal_id": 16,
+              "scaling": 1,
+              "limiting_species": null,
+              "requested_per_species": {
+                "Cu": 0.5938915364418625,
+                "Fe": 0.5219330025220775,
+                "S": 0.5994052422876643
+              },
+              "allocated_per_species": {
+                "Cu": 0.5938915364418625,
+                "Fe": 0.5219330025220775,
+                "S": 0.5994052422876643
+              },
+              "allocation_rounds": 1,
+              "why": "no rationing — full growth"
+            },
+            {
+              "crystal_id": 17,
+              "scaling": 0,
+              "limiting_species": "Zn",
+              "requested_per_species": {
+                "Cu": 13.28742672133108,
+                "Fe": 1.9462438562453213,
+                "Zn": 2.2783424050370473,
+                "Sb": 11.314814774643047,
+                "S": 9.685568798653975
+              },
+              "allocated_per_species": {
+                "Cu": 0,
+                "Fe": 0,
+                "Zn": 0,
+                "Sb": 0,
+                "S": 0
+              },
+              "allocation_rounds": 0,
+              "why": "Zn-limited after residual redistribution (scaling 0%)"
+            }
+          ],
+          "skips": [
+            {
+              "id": 17,
+              "mineral": "tetrahedrite",
+              "step": 25,
+              "storedZone": null,
+              "priorZones": 0
+            }
+          ],
+          "beforeNextDiffusion": {
+            "Ag": 7.999999999999496,
+            "Al": 15,
+            "As": 15,
+            "Au": 2,
+            "B": 0,
+            "Ba": 0,
+            "Be": 0,
+            "Bi": 30,
+            "CO3": 50,
+            "Ca": 80,
+            "Cd": 0,
+            "Cl": 600,
+            "Co": 0,
+            "Cr": 0,
+            "Cu": 119.40610846355814,
+            "Eh": 44.280313679915594,
+            "F": 5,
+            "Fe": 69.47806699747792,
+            "Ge": 0,
+            "Hg": 0,
+            "K": 40,
+            "Li": 0,
+            "Mg": 40,
+            "Mn": 2,
+            "Mo": 0,
+            "Na": 25,
+            "Ni": 0,
+            "O2": 0.3,
+            "P": 0,
+            "Pb": 35,
+            "S": 139.40059475771227,
+            "S_elemental": 0,
+            "S_sulfate": 0,
+            "S_sulfide": 0,
+            "Sb": 25,
+            "Se": 0,
+            "SiO2": 900,
+            "Sn": 0,
+            "Sr": 0,
+            "Te": 2,
+            "Ti": 25,
+            "U": 0,
+            "V": 0,
+            "W": 0,
+            "Y": 0,
+            "Zn": 0,
+            "concentration": 1,
+            "nativeSulfurPathway": null,
+            "pH": 4.5,
+            "reactiveSilicaFraction": 1,
+            "salinity": 10,
+            "sulfateInherited": false,
+            "sulfurPoolsExplicit": false
+          },
+          "births": [
+            {
+              "id": 16,
+              "mineral": "chalcopyrite",
+              "born": 25,
+              "position": "vug wall",
+              "address": {
+                "vertexIndex": 500,
+                "ringIdx": 4,
+                "cellIdx": 20
+              },
+              "before": "b922b3403812e432f85108c8e5feed870450b4e93eeae7c060dcb2440b4487a9",
+              "rngState": 9434338905,
+              "registered": true
+            },
+            {
+              "id": 17,
+              "mineral": "tetrahedrite",
+              "born": 25,
+              "position": "on chalcopyrite #16",
+              "address": {
+                "vertexIndex": 500,
+                "ringIdx": 4,
+                "cellIdx": 20
+              },
+              "before": "3602f0a909ef3201a0d33048dd99ea0d13adcc1a17cf09c26cc5fbc8f6a3f763",
+              "rngState": 8343578591,
+              "registered": true
+            },
+            {
+              "id": 18,
+              "mineral": "tennantite",
+              "born": 25,
+              "position": "on chalcopyrite #16",
+              "address": {
+                "vertexIndex": 500,
+                "ringIdx": 4,
+                "cellIdx": 20
+              },
+              "before": "1e5c2eefc362c8b7cd39ad17e4d9a78a4fbbe945e4bb8c8d5c1f6ac4e1c71d4b",
+              "rngState": 8258070148,
+              "registered": false
+            }
+          ],
+          "engineEntries": [
+            {
+              "id": 16,
+              "rngState": 642879600405
+            },
+            {
+              "id": 17,
+              "rngState": 644711166218
+            }
+          ]
+        }
+      },
+      "manifest": [
+        {
+          "id": "diffusion",
+          "scope": "voxel-grid",
+          "owner": "Vugg",
+          "stage": "previous-step/diffuse",
+          "value": 0.05,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "transport/cell:500",
+          "scope": "chemistry-cell",
+          "owner": "cell:500",
+          "stage": "previous-step/voxel-observation",
+          "value": "8794f7e6370c32168b97ea789a665771174c1c83c2192f9f66fc7ca78b2a4d79",
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "chalcopyrite/base",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/chalcopyrite",
+          "stage": "computeInitiative",
+          "value": 27.28166593136118,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "chalcopyrite/temperature",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/chalcopyrite",
+          "stage": "computeInitiative",
+          "value": 2,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "chalcopyrite/edge-of-gate",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/chalcopyrite",
+          "stage": "computeInitiative",
+          "value": 1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "chalcopyrite/surface-energy",
+          "scope": "mineral",
+          "owner": "chalcopyrite",
+          "stage": "computeInitiative",
+          "value": 0,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "chalcopyrite/competition",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/chalcopyrite",
+          "stage": "computeInitiative",
+          "value": -1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "chalcopyrite/cascade-ripple",
+          "scope": "mineral",
+          "owner": "chalcopyrite",
+          "stage": "computeInitiative",
+          "value": -2,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "tetrahedrite/base",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/tetrahedrite",
+          "stage": "computeInitiative",
+          "value": 30.697123679259445,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "tetrahedrite/temperature",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/tetrahedrite",
+          "stage": "computeInitiative",
+          "value": 1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "tetrahedrite/edge-of-gate",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/tetrahedrite",
+          "stage": "computeInitiative",
+          "value": 1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "tetrahedrite/surface-energy",
+          "scope": "mineral",
+          "owner": "tetrahedrite",
+          "stage": "computeInitiative",
+          "value": 0,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "tetrahedrite/competition",
+          "scope": "mineral-in-cell",
+          "owner": "cell:500/tetrahedrite",
+          "stage": "computeInitiative",
+          "value": -1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "tetrahedrite/cascade-ripple",
+          "scope": "mineral",
+          "owner": "tetrahedrite",
+          "stage": "computeInitiative",
+          "value": -2,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "allocation",
+          "scope": "chemistry-cell",
+          "owner": "cell:500",
+          "stage": "computeGraduatedAllocations",
+          "value": "1f2e2b1b8fc7e04e52cb491175a88ddc7ee5ad093eae7e7c0fa9d634e30e8857",
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "crystal:17/skip",
+          "scope": "crystal",
+          "owner": "crystal:17",
+          "stage": "pass-2",
+          "value": "171b4d06b6490553d4959cf634a236c13d878723cc30c9fb85d797c19f9da23b",
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "crystal:16/fill",
+          "scope": "cavity",
+          "owner": "vug",
+          "stage": "fill-check",
+          "value": 1,
+          "count": 1,
+          "adapterApplications": 0
+        },
+        {
+          "id": "crystal:16/budget",
+          "scope": "crystal-in-cell",
+          "owner": "cell:500/crystal:16",
+          "stage": "formula-budget",
+          "value": "22c531413e8248a3c1dd7ea9d989ee2106eab1a87ae1540225ce948489ce74bd",
+          "count": 1,
+          "adapterApplications": 0
+        }
+      ]
+    }
+  ]
+}

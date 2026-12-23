@@ -26,6 +26,12 @@ export function manifest(o){
   // The score penalty and the shared-reservoir allocation are separate
   // operations, even though the simulator calls both "competition".
   add('allocation','chemistry-cell',o.cell,'computeGraduatedAllocations',hash(o.allocations))
+  for(const r of o.returns??[]){
+    add('crystal:'+r.id+'/return','crystal-in-cell',o.cell+'/crystal:'+r.id,'dissolution',hash(r))
+  }
+  for(const s of o.skips??[]){
+    add('crystal:'+s.id+'/skip','crystal','crystal:'+s.id,'pass-2',hash(s))
+  }
   for(const a of o.applications){
     const owner='crystal:'+a.id
     if(a.buried)add(owner+'/burial','crystal',owner,'post-allocation',a.burialMultiplier)
