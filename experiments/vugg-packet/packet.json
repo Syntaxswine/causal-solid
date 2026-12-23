@@ -1,0 +1,1245 @@
+{
+  "schema": "vugg-mvt-cell/1",
+  "origin": {
+    "commit": "1b8a9dfadc57ec969d69b5081738cd9c2f081cde",
+    "simVersion": 286,
+    "sourceHash": "8dc0fc120bdbe293a4a9a29741b15d843b1cbe8269e1f208b5f6860a01b589b8",
+    "bundleHash": "1477e141ef0c6fc74baf742a894cfadf1fb89137e28b74245dae6e4b201ba10b",
+    "modelDigestSha256": "6f03ef2a233521ab2d18d1c536974e18a0b0d470df45fd278c007e24e1b9036f",
+    "scenario": "mvt",
+    "seed": 42,
+    "shapeSeed": 3,
+    "steps": 200
+  },
+  "terminal": "73a5a570d3ebaab7860f7ccb4370bdb1ac567710898a08b3d728b26fd431bfd8",
+  "observation": {
+    "cell": "cell:1041",
+    "address": {
+      "vertexIndex": 1041,
+      "ringIdx": 8,
+      "cellIdx": 81
+    },
+    "transport": {
+      "beforeDiffusion": {
+        "Ag": 0,
+        "Al": 3,
+        "As": 0,
+        "Au": 0,
+        "B": 0,
+        "Ba": 19.98351507860747,
+        "Be": 0,
+        "Bi": 0,
+        "CO3": 249.93238260207818,
+        "Ca": 399.954186651443,
+        "Cd": 0.6915562199173485,
+        "Cl": 200,
+        "Co": 0,
+        "Cr": 0,
+        "Cu": 3,
+        "Eh": -230.40917574741053,
+        "F": 44.999958703250826,
+        "Fe": 62.99999787227447,
+        "Ge": 0,
+        "Hg": 0,
+        "K": 15,
+        "Li": 0,
+        "Mg": 65,
+        "Mn": 29.999999513938256,
+        "Mo": 0,
+        "Na": 80,
+        "Ni": 0,
+        "O2": 0.007868795207043642,
+        "P": 0,
+        "Pb": 52.670441125391584,
+        "S": 117.69876308276412,
+        "S_elemental": 0,
+        "S_sulfate": 29.99566314908262,
+        "S_sulfide": 87.7030999336815,
+        "Sb": 0,
+        "Se": 0,
+        "SiO2": 119.9999999999995,
+        "Sn": 0,
+        "Sr": 15,
+        "Te": 0,
+        "Ti": 0.5,
+        "U": 0,
+        "V": 0,
+        "W": 0,
+        "Y": 0,
+        "Zn": 149.9688872504781,
+        "concentration": 1,
+        "nativeSulfurPathway": null,
+        "pH": 7,
+        "reactiveSilicaFraction": 1,
+        "salinity": 15,
+        "sulfateInherited": false,
+        "sulfurPoolsExplicit": true
+      },
+      "rate": 0.05,
+      "step": 199,
+      "afterDiffusion": {
+        "Ag": 0,
+        "Al": 3,
+        "As": 0,
+        "Au": 0,
+        "B": 0,
+        "Ba": 19.985885526708838,
+        "Be": 0,
+        "Bi": 0,
+        "CO3": 249.93171772343285,
+        "Ca": 399.95372308143897,
+        "Cd": 0.888417777509904,
+        "Cl": 200,
+        "Co": 0,
+        "Cr": 0,
+        "Cu": 3,
+        "Eh": -230.40917574741053,
+        "F": 44.99995717541021,
+        "Fe": 62.9999977843875,
+        "Ge": 0,
+        "Hg": 0,
+        "K": 15,
+        "Li": 0,
+        "Mg": 65,
+        "Mn": 29.999999509238265,
+        "Mo": 0,
+        "Na": 80,
+        "Ni": 0,
+        "O2": 0.007868795207043642,
+        "P": 0,
+        "Pb": 54.53419863730755,
+        "S": 118.04407560987397,
+        "S_elemental": 0,
+        "S_sulfate": 29.996202390611632,
+        "S_sulfide": 88.04787321926234,
+        "Sb": 0,
+        "Se": 0,
+        "SiO2": 119.99999999999945,
+        "Sn": 0,
+        "Sr": 15,
+        "Te": 0,
+        "Ti": 0.5,
+        "U": 0,
+        "V": 0,
+        "W": 0,
+        "Y": 0,
+        "Zn": 149.96917498052085,
+        "concentration": 1,
+        "nativeSulfurPathway": null,
+        "pH": 7,
+        "reactiveSilicaFraction": 1,
+        "salinity": 15,
+        "sulfateInherited": false,
+        "sulfurPoolsExplicit": true
+      }
+    },
+    "scores": [
+      {
+        "mineral": "galena",
+        "baseInitiative": 21.915942476500824,
+        "modifiers": [
+          {
+            "source": "temperature",
+            "value": 0,
+            "reason": "T=132.38158567012408 viable near 300"
+          },
+          {
+            "source": "edge-of-gate",
+            "value": 0,
+            "reason": "σ/σ_crit=1.54 comfortable"
+          },
+          {
+            "source": "surface-energy",
+            "value": 0,
+            "reason": "γ medium (default)"
+          },
+          {
+            "source": "competition",
+            "value": -2,
+            "reason": "2 competitors (dense suite)"
+          },
+          {
+            "source": "cascade-ripple",
+            "value": -1,
+            "reason": "2 cations: -1 ripple"
+          }
+        ],
+        "finalInitiative": 18.915942476500824,
+        "sigma": 1.54451260397723
+      },
+      {
+        "mineral": "greenockite",
+        "baseInitiative": 22.573692609051687,
+        "modifiers": [
+          {
+            "source": "temperature",
+            "value": 2,
+            "reason": "T=132.38158567012408 in sweet spot near 100"
+          },
+          {
+            "source": "edge-of-gate",
+            "value": 0,
+            "reason": "σ/σ_crit=1.80 comfortable"
+          },
+          {
+            "source": "surface-energy",
+            "value": 0,
+            "reason": "γ medium (default)"
+          },
+          {
+            "source": "competition",
+            "value": -2,
+            "reason": "2 competitors (dense suite)"
+          },
+          {
+            "source": "cascade-ripple",
+            "value": -1,
+            "reason": "2 cations: -1 ripple"
+          }
+        ],
+        "finalInitiative": 21.573692609051687,
+        "sigma": 1.798711337643235
+      },
+      {
+        "mineral": "barite",
+        "baseInitiative": 20.186566795486304,
+        "modifiers": [
+          {
+            "source": "temperature",
+            "value": 2,
+            "reason": "T=132.38158567012408 in sweet spot near 125"
+          },
+          {
+            "source": "edge-of-gate",
+            "value": -2,
+            "reason": "σ/σ_crit=1.03 fragile"
+          },
+          {
+            "source": "surface-energy",
+            "value": 0,
+            "reason": "γ medium (default)"
+          },
+          {
+            "source": "competition",
+            "value": -2,
+            "reason": "2 competitors (dense suite)"
+          },
+          {
+            "source": "cascade-ripple",
+            "value": -1,
+            "reason": "2 cations: -1 ripple"
+          }
+        ],
+        "finalInitiative": 17.186566795486304,
+        "sigma": 1.033894668588042
+      }
+    ],
+    "dry": [
+      {
+        "id": 5,
+        "mineral": "galena",
+        "sigma": 1.54451260397723,
+        "localTemperature": 132.38158567012408,
+        "engineThicknessUm": 19.91614431089969
+      },
+      {
+        "id": 8,
+        "mineral": "greenockite",
+        "sigma": 1.798711337643235,
+        "localTemperature": 132.38158567012408,
+        "engineThicknessUm": 3.9399880918675025
+      },
+      {
+        "id": 17,
+        "mineral": "greenockite",
+        "sigma": 1.798711337643235,
+        "localTemperature": 132.38158567012408,
+        "engineThicknessUm": 4.490893867484298
+      },
+      {
+        "id": 86,
+        "mineral": "barite",
+        "sigma": 1.033894668588042,
+        "localTemperature": 132.38158567012408,
+        "engineThicknessUm": 0.11012684856019424
+      }
+    ],
+    "applications": [
+      {
+        "id": 5,
+        "mineral": "galena",
+        "beforeBurialUm": 19.91614431089969,
+        "buried": false,
+        "burialMultiplier": null,
+        "capacity": [
+          {
+            "species": "Pb",
+            "reservoir": "Pb",
+            "coefficient": 1,
+            "available": 54.53419863730755,
+            "demandPerUm": 0.016576,
+            "supportedUm": 3289.9492421155614
+          },
+          {
+            "species": "S",
+            "reservoir": "S_sulfide",
+            "coefficient": 1,
+            "available": 88.04787321926234,
+            "demandPerUm": 0.0025656000000000003,
+            "supportedUm": 34318.628476482045
+          }
+        ],
+        "debits": [
+          {
+            "reservoir": "Pb",
+            "before": 54.53419863730755,
+            "after": 52.883548596820184,
+            "amount": 1.6506500404873634
+          },
+          {
+            "reservoir": "S_sulfide",
+            "before": 88.04787321926234,
+            "after": 87.79238892004211,
+            "amount": 0.2554842992202282
+          }
+        ],
+        "afterBurialUm": 19.91614431089969,
+        "fill": {
+          "scope": "cavity",
+          "fraction": 0.3058306399430936,
+          "multiplier": 1
+        },
+        "preBudget": {
+          "fingerprint": "0ea7a1bce8aa6cb43c0789b086a6b09ca1a2777316de713bb251a7fd90b20ca7",
+          "fluid": {
+            "Ag": 0,
+            "Al": 3,
+            "As": 0,
+            "Au": 0,
+            "B": 0,
+            "Ba": 19.985885526708838,
+            "Be": 0,
+            "Bi": 0,
+            "CO3": 249.93171772343285,
+            "Ca": 399.95372308143897,
+            "Cd": 0.888417777509904,
+            "Cl": 200,
+            "Co": 0,
+            "Cr": 0,
+            "Cu": 3,
+            "Eh": -230.40917574741053,
+            "F": 44.99995717541021,
+            "Fe": 62.9999977843875,
+            "Ge": 0,
+            "Hg": 0,
+            "K": 15,
+            "Li": 0,
+            "Mg": 65,
+            "Mn": 29.999999509238265,
+            "Mo": 0,
+            "Na": 80,
+            "Ni": 0,
+            "O2": 0.007868795207043642,
+            "P": 0,
+            "Pb": 54.53419863730755,
+            "S": 118.04407560987397,
+            "S_elemental": 0,
+            "S_sulfate": 29.996202390611632,
+            "S_sulfide": 88.04787321926234,
+            "Sb": 0,
+            "Se": 0,
+            "SiO2": 119.99999999999945,
+            "Sn": 0,
+            "Sr": 15,
+            "Te": 0,
+            "Ti": 0.5,
+            "U": 0,
+            "V": 0,
+            "W": 0,
+            "Y": 0,
+            "Zn": 149.96917498052085,
+            "concentration": 1,
+            "nativeSulfurPathway": null,
+            "pH": 7,
+            "reactiveSilicaFraction": 1,
+            "salinity": 15,
+            "sulfateInherited": false,
+            "sulfurPoolsExplicit": true
+          },
+          "requestedThicknessUm": 99.58072155449844
+        },
+        "produced": {
+          "id": 5,
+          "mineral": "galena",
+          "zoneIndex": 180,
+          "step": 200,
+          "verdict": "zone_appended",
+          "acceptedUm": 99.58072155449844,
+          "inventoryPerUm": {
+            "Pb": 0.016575999999999973,
+            "S_sulfide": 0.00256560000000007
+          },
+          "allocation": {
+            "schema": "graduated-competition-residual-v1",
+            "crystal_id": 5,
+            "scaling": 1,
+            "limiting_species": null,
+            "requested_per_species": {
+              "Pb": 1.650650040487366,
+              "S_sulfide": 0.25548429922022126
+            },
+            "allocated_per_species": {
+              "Pb": 1.650650040487366,
+              "S_sulfide": 0.25548429922022126
+            },
+            "allocation_rounds": 1
+          },
+          "budgetCap": null
+        }
+      },
+      {
+        "id": 8,
+        "mineral": "greenockite",
+        "beforeBurialUm": 3.9399880918675025,
+        "buried": false,
+        "burialMultiplier": null,
+        "capacity": [
+          {
+            "species": "Cd",
+            "reservoir": "Cd",
+            "coefficient": 1,
+            "available": 0.888417777509904,
+            "demandPerUm": 0.0089928,
+            "supportedUm": 98.79212008605818
+          },
+          {
+            "species": "S",
+            "reservoir": "S_sulfide",
+            "coefficient": 1,
+            "available": 87.79238892004211,
+            "demandPerUm": 0.0025656000000000003,
+            "supportedUm": 34219.047754927546
+          }
+        ],
+        "debits": [
+          {
+            "reservoir": "Cd",
+            "before": 0.888417777509904,
+            "after": 0.7112601529471736,
+            "amount": 0.17715762456273043
+          },
+          {
+            "reservoir": "S_sulfide",
+            "before": 87.79238892004211,
+            "after": 87.74184675279963,
+            "amount": 0.05054216724248306
+          }
+        ],
+        "afterBurialUm": 3.9399880918675025,
+        "fill": {
+          "scope": "cavity",
+          "fraction": 0.30607829357693866,
+          "multiplier": 1
+        },
+        "preBudget": {
+          "fingerprint": "35df9fa747df20f902d7b1de23d19cfc42ce5621499470f643da43d12073b2de",
+          "fluid": {
+            "Ag": 0,
+            "Al": 3,
+            "As": 0,
+            "Au": 0,
+            "B": 0,
+            "Ba": 19.985885526708838,
+            "Be": 0,
+            "Bi": 0,
+            "CO3": 249.93171772343285,
+            "Ca": 399.95372308143897,
+            "Cd": 0.888417777509904,
+            "Cl": 200,
+            "Co": 0,
+            "Cr": 0,
+            "Cu": 3,
+            "Eh": -230.40917574741053,
+            "F": 44.99995717541021,
+            "Fe": 62.9999977843875,
+            "Ge": 0,
+            "Hg": 0,
+            "K": 15,
+            "Li": 0,
+            "Mg": 65,
+            "Mn": 29.999999509238265,
+            "Mo": 0,
+            "Na": 80,
+            "Ni": 0,
+            "O2": 0.007868795207043642,
+            "P": 0,
+            "Pb": 52.883548596820184,
+            "S": 117.78859131065374,
+            "S_elemental": 0,
+            "S_sulfate": 29.996202390611632,
+            "S_sulfide": 87.79238892004211,
+            "Sb": 0,
+            "Se": 0,
+            "SiO2": 119.99999999999945,
+            "Sn": 0,
+            "Sr": 15,
+            "Te": 0,
+            "Ti": 0.5,
+            "U": 0,
+            "V": 0,
+            "W": 0,
+            "Y": 0,
+            "Zn": 149.96917498052085,
+            "concentration": 1,
+            "nativeSulfurPathway": null,
+            "pH": 7,
+            "reactiveSilicaFraction": 1,
+            "salinity": 15,
+            "sulfateInherited": false,
+            "sulfurPoolsExplicit": true
+          },
+          "requestedThicknessUm": 19.699940459337512
+        },
+        "produced": {
+          "id": 8,
+          "mineral": "greenockite",
+          "zoneIndex": 178,
+          "step": 200,
+          "verdict": "zone_appended",
+          "acceptedUm": 19.699940459337512,
+          "inventoryPerUm": {
+            "Cd": 0.008992800000000002,
+            "S_sulfide": 0.002565600000000342
+          },
+          "allocation": {
+            "schema": "graduated-competition-residual-v1",
+            "crystal_id": 8,
+            "scaling": 1,
+            "limiting_species": null,
+            "requested_per_species": {
+              "Cd": 0.17715762456273038,
+              "S_sulfide": 0.05054216724247633
+            },
+            "allocated_per_species": {
+              "Cd": 0.17715762456273038,
+              "S_sulfide": 0.05054216724247633
+            },
+            "allocation_rounds": 1
+          },
+          "budgetCap": null
+        }
+      },
+      {
+        "id": 17,
+        "mineral": "greenockite",
+        "beforeBurialUm": 4.490893867484298,
+        "buried": true,
+        "burialMultiplier": 0.12,
+        "capacity": [
+          {
+            "species": "Cd",
+            "reservoir": "Cd",
+            "coefficient": 1,
+            "available": 0.7112601529471736,
+            "demandPerUm": 0.0089928,
+            "supportedUm": 79.09217962672066
+          },
+          {
+            "species": "S",
+            "reservoir": "S_sulfide",
+            "coefficient": 1,
+            "available": 87.74184675279963,
+            "demandPerUm": 0.0025656000000000003,
+            "supportedUm": 34199.3478144682
+          }
+        ],
+        "debits": [
+          {
+            "reservoir": "Cd",
+            "before": 0.7112601529471736,
+            "after": 0.687028726724266,
+            "amount": 0.024231426222907637
+          },
+          {
+            "reservoir": "S_sulfide",
+            "before": 87.74184675279963,
+            "after": 87.73493365041578,
+            "amount": 0.006913102383848013
+          }
+        ],
+        "afterBurialUm": 0.5389072640981158,
+        "fill": {
+          "scope": "cavity",
+          "fraction": 0.30608190722160117,
+          "multiplier": 1
+        },
+        "preBudget": {
+          "fingerprint": "a5753b7e76db94a0855773197505e2cea1dd80a7e14520479347826974569396",
+          "fluid": {
+            "Ag": 0,
+            "Al": 3,
+            "As": 0,
+            "Au": 0,
+            "B": 0,
+            "Ba": 19.985885526708838,
+            "Be": 0,
+            "Bi": 0,
+            "CO3": 249.93171772343285,
+            "Ca": 399.95372308143897,
+            "Cd": 0.7112601529471736,
+            "Cl": 200,
+            "Co": 0,
+            "Cr": 0,
+            "Cu": 3,
+            "Eh": -230.40917574741053,
+            "F": 44.99995717541021,
+            "Fe": 62.9999977843875,
+            "Ge": 0,
+            "Hg": 0,
+            "K": 15,
+            "Li": 0,
+            "Mg": 65,
+            "Mn": 29.999999509238265,
+            "Mo": 0,
+            "Na": 80,
+            "Ni": 0,
+            "O2": 0.007868795207043642,
+            "P": 0,
+            "Pb": 52.883548596820184,
+            "S": 117.73804914341126,
+            "S_elemental": 0,
+            "S_sulfate": 29.996202390611632,
+            "S_sulfide": 87.74184675279963,
+            "Sb": 0,
+            "Se": 0,
+            "SiO2": 119.99999999999945,
+            "Sn": 0,
+            "Sr": 15,
+            "Te": 0,
+            "Ti": 0.5,
+            "U": 0,
+            "V": 0,
+            "W": 0,
+            "Y": 0,
+            "Zn": 149.96917498052085,
+            "concentration": 1,
+            "nativeSulfurPathway": null,
+            "pH": 7,
+            "reactiveSilicaFraction": 1,
+            "salinity": 15,
+            "sulfateInherited": false,
+            "sulfurPoolsExplicit": true
+          },
+          "requestedThicknessUm": 2.6945363204905792
+        },
+        "produced": {
+          "id": 17,
+          "mineral": "greenockite",
+          "zoneIndex": 170,
+          "step": 200,
+          "verdict": "zone_appended",
+          "acceptedUm": 2.6945363204905792,
+          "inventoryPerUm": {
+            "Cd": 0.008992799999999983,
+            "S_sulfide": 0.002565599999999029
+          },
+          "allocation": {
+            "schema": "graduated-competition-residual-v1",
+            "crystal_id": 17,
+            "scaling": 1,
+            "limiting_species": null,
+            "requested_per_species": {
+              "Cd": 0.201928551857564,
+              "S_sulfide": 0.05760918653208859
+            },
+            "allocated_per_species": {
+              "Cd": 0.201928551857564,
+              "S_sulfide": 0.05760918653208859
+            },
+            "allocation_rounds": 1
+          },
+          "budgetCap": null
+        }
+      },
+      {
+        "id": 86,
+        "mineral": "barite",
+        "beforeBurialUm": 0.11012684856019424,
+        "buried": false,
+        "burialMultiplier": null,
+        "capacity": [
+          {
+            "species": "Ba",
+            "reservoir": "Ba",
+            "coefficient": 1,
+            "available": 19.985885526708838,
+            "demandPerUm": 0.010986400000000002,
+            "supportedUm": 1819.1478124507423
+          },
+          {
+            "species": "S",
+            "reservoir": "S_sulfate",
+            "coefficient": 1,
+            "available": 29.996202390611632,
+            "demandPerUm": 0.0025656000000000003,
+            "supportedUm": 11691.69098480341
+          }
+        ],
+        "debits": [
+          {
+            "reservoir": "Ba",
+            "before": 19.985885526708838,
+            "after": 19.97983603866373,
+            "amount": 0.0060494880451074096
+          },
+          {
+            "reservoir": "S_sulfate",
+            "before": 29.996202390611632,
+            "after": 29.994789683398302,
+            "amount": 0.0014127072133298668
+          }
+        ],
+        "afterBurialUm": 0.11012684856019424,
+        "fill": {
+          "scope": "cavity",
+          "fraction": 0.3060907452194713,
+          "multiplier": 1
+        },
+        "preBudget": {
+          "fingerprint": "16c931a12d0b8c78a53602abaaca2ee1a9cf78602f5403ea9d12aa5527ae3cba",
+          "fluid": {
+            "Ag": 0,
+            "Al": 3,
+            "As": 0,
+            "Au": 0,
+            "B": 0,
+            "Ba": 19.985885526708838,
+            "Be": 0,
+            "Bi": 0,
+            "CO3": 249.93171772343285,
+            "Ca": 399.95372308143897,
+            "Cd": 0.687028726724266,
+            "Cl": 200,
+            "Co": 0,
+            "Cr": 0,
+            "Cu": 3,
+            "Eh": -230.40917574741053,
+            "F": 44.99995717541021,
+            "Fe": 62.9999977843875,
+            "Ge": 0,
+            "Hg": 0,
+            "K": 15,
+            "Li": 0,
+            "Mg": 65,
+            "Mn": 29.999999509238265,
+            "Mo": 0,
+            "Na": 80,
+            "Ni": 0,
+            "O2": 0.007868795207043642,
+            "P": 0,
+            "Pb": 52.883548596820184,
+            "S": 117.73113604102741,
+            "S_elemental": 0,
+            "S_sulfate": 29.996202390611632,
+            "S_sulfide": 87.73493365041578,
+            "Sb": 0,
+            "Se": 0,
+            "SiO2": 119.99999999999945,
+            "Sn": 0,
+            "Sr": 15,
+            "Te": 0,
+            "Ti": 0.5,
+            "U": 0,
+            "V": 0,
+            "W": 0,
+            "Y": 0,
+            "Zn": 149.96917498052085,
+            "concentration": 1,
+            "nativeSulfurPathway": null,
+            "pH": 7,
+            "reactiveSilicaFraction": 1,
+            "salinity": 15,
+            "sulfateInherited": false,
+            "sulfurPoolsExplicit": true
+          },
+          "requestedThicknessUm": 0.5506342428009712
+        },
+        "produced": {
+          "id": 86,
+          "mineral": "barite",
+          "zoneIndex": 0,
+          "step": 200,
+          "verdict": "zone_appended",
+          "acceptedUm": 0.5506342428009712,
+          "inventoryPerUm": {
+            "Ba": 0.010986399999997856,
+            "S_sulfate": 0.0025655999999994465
+          },
+          "allocation": {
+            "schema": "graduated-competition-residual-v1",
+            "crystal_id": 86,
+            "scaling": 1,
+            "limiting_species": null,
+            "requested_per_species": {
+              "Ba": 0.006049488045108591,
+              "S_sulfate": 0.001412707213330172
+            },
+            "allocated_per_species": {
+              "Ba": 0.006049488045108591,
+              "S_sulfate": 0.001412707213330172
+            },
+            "allocation_rounds": 1
+          },
+          "budgetCap": null
+        }
+      }
+    ],
+    "preStep": "926ba13626f86b9ad46ac80f94f744964280e15af570dab010bb5d1ac20d7955",
+    "preAllocation": {
+      "fingerprint": "e4debae526146a96d56898376b9c78ef233a398cb986908579f8752bee0309d9",
+      "localFluid": {
+        "Ag": 0,
+        "Al": 3,
+        "As": 0,
+        "Au": 0,
+        "B": 0,
+        "Ba": 19.985885526708838,
+        "Be": 0,
+        "Bi": 0,
+        "CO3": 249.93171772343285,
+        "Ca": 399.95372308143897,
+        "Cd": 0.888417777509904,
+        "Cl": 200,
+        "Co": 0,
+        "Cr": 0,
+        "Cu": 3,
+        "Eh": -230.40917574741053,
+        "F": 44.99995717541021,
+        "Fe": 62.9999977843875,
+        "Ge": 0,
+        "Hg": 0,
+        "K": 15,
+        "Li": 0,
+        "Mg": 65,
+        "Mn": 29.999999509238265,
+        "Mo": 0,
+        "Na": 80,
+        "Ni": 0,
+        "O2": 0.007868795207043642,
+        "P": 0,
+        "Pb": 54.53419863730755,
+        "S": 118.04407560987397,
+        "S_elemental": 0,
+        "S_sulfate": 29.996202390611632,
+        "S_sulfide": 88.04787321926234,
+        "Sb": 0,
+        "Se": 0,
+        "SiO2": 119.99999999999945,
+        "Sn": 0,
+        "Sr": 15,
+        "Te": 0,
+        "Ti": 0.5,
+        "U": 0,
+        "V": 0,
+        "W": 0,
+        "Y": 0,
+        "Zn": 149.96917498052085,
+        "concentration": 1,
+        "nativeSulfurPathway": null,
+        "pH": 7,
+        "reactiveSilicaFraction": 1,
+        "salinity": 15,
+        "sulfateInherited": false,
+        "sulfurPoolsExplicit": true
+      },
+      "activeMinerals": [
+        "galena",
+        "greenockite",
+        "greenockite",
+        "barite"
+      ],
+      "sameVoxelAsDiffusion": true
+    },
+    "runs": [
+      {
+        "crystal_id": 5,
+        "mineral": "galena",
+        "sigma": 1.54451260397723,
+        "initiative": 18.915942476500824,
+        "desired_thickness_um": 99.58072155449844,
+        "debit_per_species": {
+          "Pb": 1.650650040487366,
+          "S_sulfide": 0.25548429922022126
+        }
+      },
+      {
+        "crystal_id": 8,
+        "mineral": "greenockite",
+        "sigma": 1.798711337643235,
+        "initiative": 21.573692609051687,
+        "desired_thickness_um": 19.699940459337512,
+        "debit_per_species": {
+          "Cd": 0.17715762456273038,
+          "S_sulfide": 0.05054216724247633
+        }
+      },
+      {
+        "crystal_id": 17,
+        "mineral": "greenockite",
+        "sigma": 1.798711337643235,
+        "initiative": 21.573692609051687,
+        "desired_thickness_um": 22.454469337421493,
+        "debit_per_species": {
+          "Cd": 0.201928551857564,
+          "S_sulfide": 0.05760918653208859
+        }
+      },
+      {
+        "crystal_id": 86,
+        "mineral": "barite",
+        "sigma": 1.033894668588042,
+        "initiative": 17.186566795486304,
+        "desired_thickness_um": 0.5506342428009712,
+        "debit_per_species": {
+          "Ba": 0.006049488045108591,
+          "S_sulfate": 0.001412707213330172
+        }
+      }
+    ],
+    "timeScale": 5,
+    "allocations": [
+      {
+        "crystal_id": 5,
+        "scaling": 1,
+        "limiting_species": null,
+        "requested_per_species": {
+          "Pb": 1.650650040487366,
+          "S_sulfide": 0.25548429922022126
+        },
+        "allocated_per_species": {
+          "Pb": 1.650650040487366,
+          "S_sulfide": 0.25548429922022126
+        },
+        "allocation_rounds": 1,
+        "why": "no rationing — full growth"
+      },
+      {
+        "crystal_id": 8,
+        "scaling": 1,
+        "limiting_species": null,
+        "requested_per_species": {
+          "Cd": 0.17715762456273038,
+          "S_sulfide": 0.05054216724247633
+        },
+        "allocated_per_species": {
+          "Cd": 0.17715762456273038,
+          "S_sulfide": 0.05054216724247633
+        },
+        "allocation_rounds": 1,
+        "why": "no rationing — full growth"
+      },
+      {
+        "crystal_id": 17,
+        "scaling": 1,
+        "limiting_species": null,
+        "requested_per_species": {
+          "Cd": 0.201928551857564,
+          "S_sulfide": 0.05760918653208859
+        },
+        "allocated_per_species": {
+          "Cd": 0.201928551857564,
+          "S_sulfide": 0.05760918653208859
+        },
+        "allocation_rounds": 1,
+        "why": "no rationing — full growth"
+      },
+      {
+        "crystal_id": 86,
+        "scaling": 1,
+        "limiting_species": null,
+        "requested_per_species": {
+          "Ba": 0.006049488045108591,
+          "S_sulfate": 0.001412707213330172
+        },
+        "allocated_per_species": {
+          "Ba": 0.006049488045108591,
+          "S_sulfate": 0.001412707213330172
+        },
+        "allocation_rounds": 1,
+        "why": "no rationing — full growth"
+      }
+    ]
+  },
+  "manifest": [
+    {
+      "id": "diffusion",
+      "scope": "voxel-grid",
+      "owner": "Vugg",
+      "stage": "previous-step/diffuse",
+      "value": 0.05,
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "transport/cell:1041",
+      "scope": "chemistry-cell",
+      "owner": "cell:1041",
+      "stage": "previous-step/voxel-observation",
+      "value": "e99e070b9dc6c9796ee41c4a3685ea7b0221c98bb005cd2c09c2f3f2959c1092",
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "galena/base",
+      "scope": "mineral-in-cell",
+      "owner": "cell:1041/galena",
+      "stage": "computeInitiative",
+      "value": 21.915942476500824,
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "galena/temperature",
+      "scope": "mineral-in-cell",
+      "owner": "cell:1041/galena",
+      "stage": "computeInitiative",
+      "value": 0,
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "galena/edge-of-gate",
+      "scope": "mineral-in-cell",
+      "owner": "cell:1041/galena",
+      "stage": "computeInitiative",
+      "value": 0,
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "galena/surface-energy",
+      "scope": "mineral",
+      "owner": "galena",
+      "stage": "computeInitiative",
+      "value": 0,
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "galena/competition",
+      "scope": "mineral-in-cell",
+      "owner": "cell:1041/galena",
+      "stage": "computeInitiative",
+      "value": -2,
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "galena/cascade-ripple",
+      "scope": "mineral",
+      "owner": "galena",
+      "stage": "computeInitiative",
+      "value": -1,
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "greenockite/base",
+      "scope": "mineral-in-cell",
+      "owner": "cell:1041/greenockite",
+      "stage": "computeInitiative",
+      "value": 22.573692609051687,
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "greenockite/temperature",
+      "scope": "mineral-in-cell",
+      "owner": "cell:1041/greenockite",
+      "stage": "computeInitiative",
+      "value": 2,
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "greenockite/edge-of-gate",
+      "scope": "mineral-in-cell",
+      "owner": "cell:1041/greenockite",
+      "stage": "computeInitiative",
+      "value": 0,
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "greenockite/surface-energy",
+      "scope": "mineral",
+      "owner": "greenockite",
+      "stage": "computeInitiative",
+      "value": 0,
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "greenockite/competition",
+      "scope": "mineral-in-cell",
+      "owner": "cell:1041/greenockite",
+      "stage": "computeInitiative",
+      "value": -2,
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "greenockite/cascade-ripple",
+      "scope": "mineral",
+      "owner": "greenockite",
+      "stage": "computeInitiative",
+      "value": -1,
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "barite/base",
+      "scope": "mineral-in-cell",
+      "owner": "cell:1041/barite",
+      "stage": "computeInitiative",
+      "value": 20.186566795486304,
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "barite/temperature",
+      "scope": "mineral-in-cell",
+      "owner": "cell:1041/barite",
+      "stage": "computeInitiative",
+      "value": 2,
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "barite/edge-of-gate",
+      "scope": "mineral-in-cell",
+      "owner": "cell:1041/barite",
+      "stage": "computeInitiative",
+      "value": -2,
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "barite/surface-energy",
+      "scope": "mineral",
+      "owner": "barite",
+      "stage": "computeInitiative",
+      "value": 0,
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "barite/competition",
+      "scope": "mineral-in-cell",
+      "owner": "cell:1041/barite",
+      "stage": "computeInitiative",
+      "value": -2,
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "barite/cascade-ripple",
+      "scope": "mineral",
+      "owner": "barite",
+      "stage": "computeInitiative",
+      "value": -1,
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "allocation",
+      "scope": "chemistry-cell",
+      "owner": "cell:1041",
+      "stage": "computeGraduatedAllocations",
+      "value": "ce6ee49c0221f6e1a4d85613750832024eeaa1c3c74504746167e5c334fcac61",
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "crystal:5/fill",
+      "scope": "cavity",
+      "owner": "vug",
+      "stage": "fill-check",
+      "value": 1,
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "crystal:5/budget",
+      "scope": "crystal-in-cell",
+      "owner": "cell:1041/crystal:5",
+      "stage": "formula-budget",
+      "value": "401ac051b945a5da74d484eda69c972aa8bb159f1ce0fde7d19f1d3b49ac5e5e",
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "crystal:8/fill",
+      "scope": "cavity",
+      "owner": "vug",
+      "stage": "fill-check",
+      "value": 1,
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "crystal:8/budget",
+      "scope": "crystal-in-cell",
+      "owner": "cell:1041/crystal:8",
+      "stage": "formula-budget",
+      "value": "d091ebacc424c7776eaad2b1fdb488070a2f9929fb3010e6c953ff9ece02ad06",
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "crystal:17/burial",
+      "scope": "crystal",
+      "owner": "crystal:17",
+      "stage": "post-allocation",
+      "value": 0.12,
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "crystal:17/fill",
+      "scope": "cavity",
+      "owner": "vug",
+      "stage": "fill-check",
+      "value": 1,
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "crystal:17/budget",
+      "scope": "crystal-in-cell",
+      "owner": "cell:1041/crystal:17",
+      "stage": "formula-budget",
+      "value": "4f89d131c6f70c4527df65b581522de85a34412f0d135740e117be8107f5d305",
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "crystal:86/fill",
+      "scope": "cavity",
+      "owner": "vug",
+      "stage": "fill-check",
+      "value": 1,
+      "count": 1,
+      "adapterApplications": 0
+    },
+    {
+      "id": "crystal:86/budget",
+      "scope": "crystal-in-cell",
+      "owner": "cell:1041/crystal:86",
+      "stage": "formula-budget",
+      "value": "69f0c8ae9d23b09b3f1b9e29a540c5e23cb6b7c455efdba9b7b75120ca78a472",
+      "count": 1,
+      "adapterApplications": 0
+    }
+  ]
+}

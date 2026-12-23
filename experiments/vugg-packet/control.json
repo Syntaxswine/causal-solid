@@ -1,0 +1,128 @@
+{
+  "origin": {
+    "commit": "1b8a9dfadc57ec969d69b5081738cd9c2f081cde",
+    "simVersion": 286,
+    "sourceHash": "8dc0fc120bdbe293a4a9a29741b15d843b1cbe8269e1f208b5f6860a01b589b8",
+    "bundleHash": "1477e141ef0c6fc74baf742a894cfadf1fb89137e28b74245dae6e4b201ba10b",
+    "modelDigestSha256": "6f03ef2a233521ab2d18d1c536974e18a0b0d470df45fd278c007e24e1b9036f",
+    "scenario": "mvt",
+    "seed": 42,
+    "shapeSeed": 3,
+    "steps": 200
+  },
+  "terminal": "73a5a570d3ebaab7860f7ccb4370bdb1ac567710898a08b3d728b26fd431bfd8",
+  "production": [
+    {
+      "id": 5,
+      "mineral": "galena",
+      "zoneIndex": 180,
+      "step": 200,
+      "verdict": "zone_appended",
+      "acceptedUm": 99.58072155449844,
+      "inventoryPerUm": {
+        "Pb": 0.016575999999999973,
+        "S_sulfide": 0.00256560000000007
+      },
+      "allocation": {
+        "schema": "graduated-competition-residual-v1",
+        "crystal_id": 5,
+        "scaling": 1,
+        "limiting_species": null,
+        "requested_per_species": {
+          "Pb": 1.650650040487366,
+          "S_sulfide": 0.25548429922022126
+        },
+        "allocated_per_species": {
+          "Pb": 1.650650040487366,
+          "S_sulfide": 0.25548429922022126
+        },
+        "allocation_rounds": 1
+      },
+      "budgetCap": null
+    },
+    {
+      "id": 8,
+      "mineral": "greenockite",
+      "zoneIndex": 178,
+      "step": 200,
+      "verdict": "zone_appended",
+      "acceptedUm": 19.699940459337512,
+      "inventoryPerUm": {
+        "Cd": 0.008992800000000002,
+        "S_sulfide": 0.002565600000000342
+      },
+      "allocation": {
+        "schema": "graduated-competition-residual-v1",
+        "crystal_id": 8,
+        "scaling": 1,
+        "limiting_species": null,
+        "requested_per_species": {
+          "Cd": 0.17715762456273038,
+          "S_sulfide": 0.05054216724247633
+        },
+        "allocated_per_species": {
+          "Cd": 0.17715762456273038,
+          "S_sulfide": 0.05054216724247633
+        },
+        "allocation_rounds": 1
+      },
+      "budgetCap": null
+    },
+    {
+      "id": 17,
+      "mineral": "greenockite",
+      "zoneIndex": 170,
+      "step": 200,
+      "verdict": "zone_appended",
+      "acceptedUm": 2.6945363204905792,
+      "inventoryPerUm": {
+        "Cd": 0.008992799999999983,
+        "S_sulfide": 0.002565599999999029
+      },
+      "allocation": {
+        "schema": "graduated-competition-residual-v1",
+        "crystal_id": 17,
+        "scaling": 1,
+        "limiting_species": null,
+        "requested_per_species": {
+          "Cd": 0.201928551857564,
+          "S_sulfide": 0.05760918653208859
+        },
+        "allocated_per_species": {
+          "Cd": 0.201928551857564,
+          "S_sulfide": 0.05760918653208859
+        },
+        "allocation_rounds": 1
+      },
+      "budgetCap": null
+    },
+    {
+      "id": 86,
+      "mineral": "barite",
+      "zoneIndex": 0,
+      "step": 200,
+      "verdict": "zone_appended",
+      "acceptedUm": 0.5506342428009712,
+      "inventoryPerUm": {
+        "Ba": 0.010986399999997856,
+        "S_sulfate": 0.0025655999999994465
+      },
+      "allocation": {
+        "schema": "graduated-competition-residual-v1",
+        "crystal_id": 86,
+        "scaling": 1,
+        "limiting_species": null,
+        "requested_per_species": {
+          "Ba": 0.006049488045108591,
+          "S_sulfate": 0.001412707213330172
+        },
+        "allocated_per_species": {
+          "Ba": 0.006049488045108591,
+          "S_sulfate": 0.001412707213330172
+        },
+        "allocation_rounds": 1
+      },
+      "budgetCap": null
+    }
+  ]
+}
