@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which test goes first? · Causal Solid</title>
+<style>
+:root{--paper:#fffefa;--bg:#f5f4ec;--ink:#153439;--green:#086654;--muted:#4d6667;--rule:#d3d9cf;--gold:#ffdb91;--rust:#943e28;--type:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.48 system-ui,Segoe UI,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1110px,94%);margin:20px auto 48px}
+h1,h2,h3,p{margin:0}h1,h2,h3{font:normal 30px/1.11 Georgia,serif;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(37px,5.5vw,65px);margin:23px 0 6px}h2{font-size:clamp(26px,3vw,35px)}h3{font-size:24px}
+button,select,summary{font:inherit;cursor:pointer;color:inherit}
+button,select{background:var(--paper);border:1px solid #afbeb8;border-radius:8px;padding:9px 14px;font-size:14px}
+button:hover:not(:disabled):not([aria-pressed=true]),select:hover{background:#edefe7}button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid #c78b29;outline-offset:3px}
+button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+a{color:var(--green);text-underline-offset:3px}
+.flex,header,.tools,.specimens,.controls{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{padding-bottom:16px;border-bottom:1px solid #a6b4a8}
+.k,.name{font:600 12px/1.4 var(--type);text-transform:uppercase;letter-spacing:.07em}
+.name{display:flex;gap:12px;align-items:center;font-size:15px}
+.sub{color:var(--muted);font-size:18px;max-width:70ch}
+#presets{display:flex;gap:6px;flex-wrap:wrap;margin-top:22px}
+#presets button{font-size:14px;flex:1 1 auto;padding:10px}
+.tools{margin:14px 0;gap:12px}
+.controls{gap:7px}
+#brief{font-weight:550;font-size:15px}
+details{padding:4px 0}
+summary{font-size:14px;color:var(--green);font-weight:600}
+#options{display:grid;grid-template-columns:1.05fr 1fr .76fr 1fr .9fr;gap:12px;margin:10px 0 16px}
+label{font-size:13px;font-weight:600}select{display:block;width:100%;margin-top:5px;font-weight:400}
+#trail{display:flex;gap:7px;flex-wrap:wrap}
+#trail button{margin-bottom:12px;background:#e0ece5;border-color:#bdd2c3;font-size:13px}
+#lab{display:grid;grid-template-columns:39% 61%;background:var(--paper);border:1px solid var(--rule);border-radius:16px;overflow:hidden}
+#left,#right{min-width:0;padding:25px}
+#left{background:linear-gradient(130deg,#1c484a,#103339);color:#fffefa}
+#left .k{color:var(--gold)}#left .note{color:#c5ddd8}
+.note,.why,footer{font-size:14px;color:var(--muted)}
+#moment{font:bold 17px var(--type)}
+.specimens{margin:18px 0;gap:8px;border-block:1px solid #638382;padding:15px 0}
+.sample{display:flex;align-items:center;gap:8px;flex:1;font-size:14px}
+.sample svg{width:50px;height:56px}
+.sample b{font-weight:600;display:block}.sample small{font:13px var(--type);color:#bddbd4}.sample .gone{color:#ffc58f}
+#buttons{display:grid;gap:8px;margin:12px 0}
+#buttons button{display:grid;align-items:center;grid-template-columns:32px 1fr auto;text-align:left;gap:10px;padding:11px 12px;background:#ffffff08;color:white;border-color:#789593}
+#buttons button[aria-pressed=true]{background:#f3f2df;border-color:#f3f2df;color:var(--ink)}
+#buttons button:hover{border-color:var(--gold)}#buttons button:hover:not([aria-pressed=true]){background:#275759}
+.key{background:#082b2e;color:white;display:flex;align-items:center;justify-content:center;border-radius:50%;width:31px;height:31px;font:600 15px var(--type)}
+#buttons button[aria-pressed=true] .key{background:var(--green)}
+#buttons b{font-size:15px;font-weight:600}
+#buttons small{display:block;font-size:12px;margin-top:1px}
+#buttons .cost{font:14px var(--type)}
+#right .k{color:var(--green);margin:0 0 7px}
+#right h2{margin:0 0 10px}
+.flag{border-left:3px solid #3d8a79;background:#e8f1e9;color:#22463d;font-size:15px;padding:12px 15px;margin:13px 0}
+.flag.risk{background:#faead9;color:#81351e;border-color:#c37042}
+.answers{margin-top:14px}
+.outcome,.heads{display:grid;grid-template-columns:1fr 1.48fr 1fr 14px;align-items:center;gap:8px;width:100%;text-align:left;padding:10px;margin:5px 0;line-height:1.35}
+.heads{padding-block:2px;color:var(--muted);font-size:12px}
+.outcome{border-color:#c9d3ca;font-size:14px}
+.outcome b{font:600 16px var(--type);color:var(--green)}
+.outcome.danger{background:#fff4e5;border-color:#bf7954}
+.outcome.danger :is(b,em){color:var(--rust)}
+.outcome em{font-size:13px;color:var(--muted);font-style:normal}
+.outcome i{font-style:normal;color:var(--green)}
+.model-id{white-space:nowrap}
+#advance{background:var(--green);color:white;margin-top:10px;border-color:var(--green);padding:13px 21px}
+#advance:hover{background:#14473f}
+.prediction{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:9px 0;border-top:1px solid var(--rule)}
+.prediction b{font:600 17px var(--type);color:var(--green)}
+.prediction b.neg{color:var(--rust)}
+#outlook{padding:20px 24px;background:var(--paper);border:1px solid var(--rule);border-radius:13px;margin-top:16px}
+#fates{display:grid;grid-template-columns:1fr 1fr 1fr;margin:16px 0 10px}
+.fate{border-left:1px solid var(--rule);padding:0 18px}
+.fate:first-child{padding-left:0;border:0}.fate:last-child{padding-right:0}
+.fate .k{color:var(--muted);font-size:11px}.fate p{margin-top:4px;font-size:15px}
+#alternative{border-top:1px solid var(--rule);margin:15px 0 0;padding:13px 0 0}
+#catalog{font-size:14px;margin:12px 0 2px}
+.row{display:grid;grid-template-columns:38px 54px 1.4fr 1fr;gap:6px;border-top:1px solid var(--rule);padding:8px 0}
+#insight{display:grid;grid-template-columns:1.45fr 1fr;gap:28px;align-items:center;padding:21px 24px;border-radius:13px;background:#e6e9da;margin-top:16px}
+#insight p{margin-top:7px;font-size:15px}
+#plot{font:13px var(--type)}.bar{display:grid;grid-template-columns:35px 1fr 75px;gap:10px;align-items:center;margin:8px 0}
+.rail{position:relative;background:#c7d0c4;height:10px}.rail::after{content:"";position:absolute;left:80%;top:-6px;height:22px;border-left:2px solid #74432c}
+.rail i{display:block;height:100%;background:var(--green)}.bar:first-child .rail i{background:#916038}
+footer{border-top:1px solid #a6b4a8;margin-top:22px;padding-top:12px}footer p{margin-top:8px;max-width:100ch;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+@media(max-width:935px){
+ #lab{grid-template-columns:1fr}.specimens{margin:10px 0;padding:10px 0;justify-content:start;gap:25px}.sample{flex:0 0 auto}
+ #buttons{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}#buttons button{padding:10px 8px;gap:8px}
+ #options{grid-template-columns:repeat(3,minmax(0,1fr))}#insight{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+ main{margin-top:13px}.name{font-size:13px}.k{font-size:11px}
+ #presets{display:grid;grid-template-columns:1fr 1fr;margin-top:14px}#presets button{font-size:13px;padding:8px 3px}
+ .sub{font-size:16px}h1{margin-top:15px}.tools{margin:10px 0}#brief{font-size:14px}
+ #options{grid-template-columns:1fr 1fr}select{padding:8px 3px;font-size:13px}
+ #left,#right,#outlook,#insight{padding:16px}
+ #left .k{font-size:11px}.sample{font-size:13px;gap:5px}.sample svg{width:36px;height:39px}.sample small{font-size:12px}
+ .specimens{gap:12px}#moment{font-size:16px}
+ .outcome,.heads{grid-template-columns:1fr 1.4fr 1fr 10px;gap:5px;padding-inline:6px;font-size:13px}
+ .outcome b,.outcome em{font-size:13px}.heads{font-size:11px}
+ #fates{grid-template-columns:1fr;gap:10px}.fate{border-left:none;padding:0}
+ .row{grid-template-columns:25px 33px 1.25fr 1fr;font-size:12px}
+ .flag{font-size:14px}.note,footer{font-size:13px}.prediction{font-size:14px}
+}
+</style></head>
+<body><main>
+<header><div class="name"><svg width="34" height="30" viewBox="0 0 35 31" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 10 14 3 26 10 26 23 14 30 2 23ZM2 10 14 17 26 10M14 17V30"/><path fill="#dfad68" d="M17 5 24 1 32 5 32 14 25 18 17 14Z"/><path d="M17 5 25 9 32 5M25 9V17"/></svg>Causal Solid</div><div class="k">Crystal #46 &nbsp; / &nbsp; Seed 42</div></header>
+<h1>Which test goes first?</h1>
+<p class="sub">Two specimens, six possible histories. Look at what a test reveals and what it puts beyond reach.</p>
+<div id="presets" aria-label="Experiments"></div>
+<div class="tools"><span id="brief"></span><div class="controls"><button id="undo">← Undo</button><button id="reset">Restart</button></div></div>
+<details id="settings"><summary>Change the goal, budget or deadline</summary>
+<div id="options">
+<label>Question<select id="goal"><option value="model">Which model?</option><option value="limit">Which slot limit?</option><option value="direction">Effect on #38?</option></select></label>
+<label>Last step<select id="deadline"><option>139</option><option>140</option><option>157</option></select></label>
+<label>Budget<select id="budget"><option>16</option><option>14</option><option>10</option><option>5</option><option>4</option><option>2</option><option>0</option><option value="">Unlimited</option></select></label>
+<label>Sectioning<select id="sections"><option value="true">Allowed</option><option value="false">Forbidden</option></select></label>
+<label>Procedure<select id="control"><option value="section">Paired cut</option><option value="separate">Separate cuts</option><option value="preserve">Read-only</option></select></label>
+</div><p class="note">Changing these settings starts a new experiment. Prices and specimen effects are invented.</p></details>
+<div id="trail"></div>
+<div id="lab">
+<section id="left"><div class="flex"><span id="moment"></span><span class="k" id="spent"></span></div>
+<div class="specimens" id="samples"></div><div class="k" id="advice"></div><div id="buttons"></div><p class="note" id="tip"></p></section>
+<section id="right" aria-live="polite"><div class="k" id="meta"></div><h2 id="title"></h2>
+<div class="note" id="description"></div><div id="warning"></div>
+<div class="answers" id="responses"></div></section></div>
+<section id="outlook">
+<div class="flex"><h3 id="receiptTitle">After this action</h3><button id="save">Save receipt ↓</button></div>
+<div id="fates"></div><p id="alternative" class="note"></p>
+<details><summary>Inspect all observation windows</summary><div id="catalog"></div></details>
+</section>
+<section id="insight"><div><h3>What one step buys</h3>
+<p>When six slots are allowed and burial frees a place, crystal #50 in the original vugg passes the 1 mm detection limit. At step 140 the two six-slot models finally give different counts.</p></div>
+<div><div id="plot"></div><div class="note">#50 length · vertical line at 1 mm</div></div></section>
+<footer><div class="flex"><span class="k">Porphyry · SIM 286 · One seed</span><a href="https://github.com/Syntaxswine/causal-solid/tree/experiment/next-measurement-46/experiments/order-46">Experiment and methods ↗</a></div>
+<p>All readings are projections of recorded Vugg histories. The schedule, prices and methods are invented. Choose any predicted outcome to explore its consequences. Undo revisits a hypothetical branch.</p>
+<p>Counts include unburied, undissolved ferrimolybdites at least 1 mm long. “Count” and “skip” in a model name describe whether buried crystals occupy nucleation slots. Every observer excludes them.</p>
+<p>A local scan costs 1, a length 2 and a whole-vugg count 6 per specimen. The first reading without #46 adds 2. A section consumes that specimen after recording its snapshot. Read-only mode changes just that effect.</p>
+<p>Predictions compare #38 at step 200 without #46 minus with #46 in the undisturbed histories. The six rules do not establish how a natural specimen would grow.</p></footer>
+</main><script>
+'use strict'
+const futurePlanner=/*ENGINE*/
+const inputs=/*INPUTS*/
+/*VIEW*/
+</script></body></html>

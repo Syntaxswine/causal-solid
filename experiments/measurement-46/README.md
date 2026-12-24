@@ -1,5 +1,7 @@
 # What should we measure next?
 
+The follow-up [measurement order experiment](../order-46/README.md) tests whether taking the same measurements in reverse order destroys a distinction, when waiting helps, and what to do when cutting is necessary.
+
 **Starting with all six models, count unburied ferrimolybdite crystals throughout the vugg at step 139 with #46 present.** The four possible readings separate 13 of the 15 model pairs. At most two models remain. A single follow-up in a second run separates either remaining pair.
 
 **If we already have the original recorded history**, it fits two models. Go directly to the run where #46's registration was withheld. Count unburied ferrimolybdites in chemistry cell 843 at step 135. Two favor five slots with burial freeing a place. Three favor six slots with burial still occupying a place.

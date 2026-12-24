@@ -102,5 +102,5 @@ export function protocolFor(panel,name){
     }
     return remaining
   }
-  return {rules,bench,start,quote,receipt,reserve}
+  return {rules,bench,start,quote,instrument,receipt,reserve}
 }

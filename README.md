@@ -71,6 +71,7 @@ No role assignment implies acceptance of future work. Contributions remain attri
 - [How far the absence of crystal #46 reached by step 200](experiments/ripple-200/README.md)
 - [Six explanations for crystal #46 and the effects of swapping assumptions](experiments/epistemic-46/README.md)
 - [Which measurement distinguishes the models while preserving the chance to finish?](experiments/measurement-46/README.md)
+- [Which test goes first? Waiting, destructive measurements and lost distinctions](experiments/order-46/README.md)
 - [Research questions](docs/RESEARCH-QUESTIONS.md)
 - [Research landscape](docs/RESEARCH-LANDSCAPE.md)
 - [Collaboration protocol](AGENTS.md)
