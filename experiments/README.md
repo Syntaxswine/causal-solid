@@ -14,3 +14,6 @@ The [step-200 comparison](ripple-200/README.md) follows a withheld crystal
 birth through a porphyry vugg. [Epistemic ancestry](epistemic-46/README.md)
 repeats that intervention under six sets of assumptions and tests whether
 the same observed history can support opposite counterfactual predictions.
+The [next measurement study](measurement-46/README.md) asks which observation
+best separates those six models, then checks the selected counts in fresh
+simulator runs.

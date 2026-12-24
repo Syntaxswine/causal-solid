@@ -1,0 +1,92 @@
+[
+  {
+    "observation": {
+      "panel": "a1e2229d40c16a7352052a3f3ad73d1dc27fd0bcc58ac25a3ef7a876336ae9c5",
+      "id": "kept/139/census/all",
+      "value": 5
+    },
+    "origin": {
+      "commit": "1b8a9dfadc57ec969d69b5081738cd9c2f081cde",
+      "simVersion": 286,
+      "sourceHash": "8dc0fc120bdbe293a4a9a29741b15d843b1cbe8269e1f208b5f6860a01b589b8",
+      "bundleHash": "1477e141ef0c6fc74baf742a894cfadf1fb89137e28b74245dae6e4b201ba10b",
+      "modelDigestSha256": "6f03ef2a233521ab2d18d1c536974e18a0b0d470df45fd278c007e24e1b9036f",
+      "scenario": "porphyry",
+      "seed": 42,
+      "shapeSeed": 4,
+      "steps": 139
+    },
+    "executed": "1477e141ef0c6fc74baf742a894cfadf1fb89137e28b74245dae6e4b201ba10b",
+    "seen": [
+      {
+        "id": 38,
+        "cell": 843,
+        "born": 88,
+        "length": 18.29909035003636
+      },
+      {
+        "id": 44,
+        "cell": 843,
+        "born": 102,
+        "length": 10.43456484640261
+      },
+      {
+        "id": 47,
+        "cell": 496,
+        "born": 122,
+        "length": 11.296104297799715
+      },
+      {
+        "id": 48,
+        "cell": 928,
+        "born": 128,
+        "length": 8.537249818608412
+      },
+      {
+        "id": 49,
+        "cell": 529,
+        "born": 130,
+        "length": 7.568686028352097
+      }
+    ]
+  },
+  {
+    "observation": {
+      "panel": "a1e2229d40c16a7352052a3f3ad73d1dc27fd0bcc58ac25a3ef7a876336ae9c5",
+      "id": "withheld/137/cell/843",
+      "value": 3
+    },
+    "origin": {
+      "commit": "1b8a9dfadc57ec969d69b5081738cd9c2f081cde",
+      "simVersion": 286,
+      "sourceHash": "8dc0fc120bdbe293a4a9a29741b15d843b1cbe8269e1f208b5f6860a01b589b8",
+      "bundleHash": "1477e141ef0c6fc74baf742a894cfadf1fb89137e28b74245dae6e4b201ba10b",
+      "modelDigestSha256": "6f03ef2a233521ab2d18d1c536974e18a0b0d470df45fd278c007e24e1b9036f",
+      "scenario": "porphyry",
+      "seed": 42,
+      "shapeSeed": 4,
+      "steps": 137
+    },
+    "executed": "b1a808ab37d933db4328a0152fac3a35ad42aad9c85604a086bb3c74582a8f24",
+    "seen": [
+      {
+        "id": 38,
+        "cell": 843,
+        "born": 88,
+        "length": 18.32842118218675
+      },
+      {
+        "id": 44,
+        "cell": 843,
+        "born": 102,
+        "length": 10.463093910932525
+      },
+      {
+        "id": 50,
+        "cell": 843,
+        "born": 135,
+        "length": 0.6696152838237156
+      }
+    ]
+  }
+]

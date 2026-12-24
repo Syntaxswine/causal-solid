@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What should we measure next? · Causal Solid</title>
+<style>
+:root{--ink:#182f34;--muted:#4a6264;--bg:#f6f5ee;--paper:#fffefa;--line:#d6dbd3;--teal:#096858;--gold:#e4a443;--mono:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,Segoe UI,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1120px,93%);margin:24px auto 54px}
+header,.flex,.tabs,.actions,.smallheads,.metrics{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #98a8a0;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:11px}
+.eyebrow,.brand,.smallheads,.kicker{font:600 12px/1.45 var(--mono);letter-spacing:.075em;text-transform:uppercase}
+.brand{font-size:14px}
+.eyebrow,.smallheads,.note,.hint,footer{color:var(--muted)}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,.num{font-family:Georgia,serif;letter-spacing:-.035em;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(36px,5.25vw,63px);margin:24px 0 9px;line-height:1.07}
+.sub{font-size:clamp(16px,1.6vw,19px);max-width:84ch;color:var(--muted)}
+button,select,summary{font:inherit;color:inherit;cursor:pointer}
+button,select{background:var(--paper);border:1px solid #b9c6be;border-radius:8px;padding:9px 13px;font-size:15px}
+button:hover:not(:disabled),select:hover{border-color:var(--teal);background:#edf4ed}
+button:disabled{opacity:.42;cursor:default}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #c8881f;outline-offset:3px}
+[hidden]{display:none!important}
+.tabs{background:#ecece3;padding:4px;border-radius:11px;border:1px solid #d9dacf;gap:5px;justify-content:start}
+.tabs button{flex:1;white-space:nowrap;border:1px solid transparent;background:transparent;padding:8px 16px}
+.tabs button[aria-pressed=true]{color:#fff;background:var(--ink)}
+.goals{margin:22px 0 14px}
+.actions{gap:8px;justify-content:start}
+.actions button{font-size:14px;padding:7px 14px}
+#trail{display:flex;flex-wrap:wrap;gap:9px}
+#trail:empty{display:none}
+.reading{font-size:14px;padding:8px 15px;background:#e5ede6;border-radius:7px;margin:0 0 14px;border:1px solid #c6d6c8}
+.reading b{color:var(--teal)}
+#desk{border-radius:16px;overflow:hidden;display:grid;grid-template-columns:minmax(318px,.87fr) minmax(0,1.42fr);border:1px solid var(--line)}
+#prompt{background:linear-gradient(143deg,#1d4548,#133438);color:var(--paper);display:flex;flex-direction:column;justify-content:space-between;gap:16px;padding:28px}
+.kicker{color:#f9d98f}
+#prompt h2{font-size:clamp(28px,3.25vw,40px);line-height:1.12;margin:13px 0}
+#prompt p{color:#d5e4e2;font-size:15px}
+#prompt .metrics{justify-content:start;gap:24px;border-top:1px solid #527071;padding-top:14px}
+.num{font-size:34px;line-height:1.2;display:block}
+.metrics small{display:block;color:#d5e4e2;font-size:13px}
+#measured{display:block;background:#f6d58b;color:#1c3637;border-color:#f6d58b;text-align:center;font-weight:650;padding:11px 14px;width:100%;font-size:15px}
+#measured:hover{background:#ffecbc}
+#explain{font-size:13px;color:#c2d8d6;margin-top:7px}
+#display{padding:23px 26px 19px;min-width:0;background:var(--paper)}
+#display h2,.section h2{font-size:clamp(24px,2.5vw,31px);line-height:1.12}
+#display .note{margin:6px 0 10px}
+.smallheads{padding-top:8px;border-top:1px solid var(--line);font-size:11px}
+#flow{display:grid;grid-template-columns:minmax(134px,.95fr) minmax(60px,1.32fr) minmax(130px,1fr);grid-template-rows:minmax(0,1fr);height:265px;align-items:stretch;margin:4px 0 12px}
+#hypotheses,#choices{display:grid;grid-auto-rows:1fr;align-items:center}
+#threads{width:100%;height:100%;min-height:0;min-width:0;overflow:visible}
+.badge{font:600 13px var(--mono);background:var(--ink);color:var(--paper);border-radius:50%;width:25px;height:25px;display:inline-grid;place-items:center;flex:none}
+.model{display:flex;align-items:center;gap:9px;font-size:15px}
+.model.dim{opacity:.36;text-decoration:line-through}
+.model.alive .badge{background:var(--t)}
+#choices button{display:flex;align-items:center;justify-content:space-between;padding:6px 12px;color:var(--t);font-size:15px;border-color:var(--t);background:var(--paper);width:100%;gap:5px}
+#choices button:hover,#choices button:focus-visible{color:white;background:var(--t)}
+#choices b{font:600 20px/1.3 var(--mono)}
+#choices span{font-size:13px}
+#flow[data-closed=true] #threads,#flow[data-closed=true] #choices{display:none}
+#flow[data-closed=true]{grid-template-columns:1fr 1.1fr}
+#closure{align-self:center;font:25px/1.3 Georgia,serif;color:var(--teal);padding:14px}
+.note,.hint,footer p{font-size:14px;line-height:1.48}
+.hint{border-top:1px solid var(--line);padding-top:10px}
+#controls{padding:16px 2px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+label{font-size:14px;font-weight:600}
+select{display:block;font-weight:400;margin-top:5px;width:100%;min-height:43px;padding:8px}
+.section{margin-top:18px;padding:24px;background:var(--paper);border:1px solid var(--line);border-radius:13px}
+.section .note{margin-top:8px}
+#ranking{margin-top:18px}
+.rank{display:grid;grid-template-columns:1.25fr 1.2fr .47fr .94fr .43fr;align-items:center;gap:12px;padding:11px 8px 11px 0;border-bottom:1px solid var(--line);font-size:15px}
+.rank span:last-child{text-align:right}
+.rank:first-child{font-size:13px;color:var(--muted)}
+.rank:last-child{border-bottom:0}
+.rail{display:block;background:#e5ebe6;height:7px;border-radius:4px;overflow:hidden}
+.rail i{display:block;background:var(--teal);height:100%}
+.rowlabel{font-weight:600}
+.callouts{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:20px 0 16px}
+.callouts>div{background:#eae9db;border-radius:12px;padding:20px}
+.callouts>div:last-child{background:#e0ede8}
+.callouts h3{font-size:26px;line-height:1.18;margin-bottom:8px}
+.callouts p{font-size:15px}
+footer{padding-top:12px}
+footer p{margin-top:9px;max-width:95ch;overflow-wrap:anywhere}
+footer .flex{border-top:1px solid #b6c2b8;margin-top:22px;padding-top:14px}
+a{color:var(--teal);text-underline-offset:3px}summary{color:var(--ink);font-weight:600}
+@media(max-width:905px){
+ #desk{grid-template-columns:1fr}
+ #prompt{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:14px 22px}
+ #prompt>div:first-child{grid-column:1/-1}
+ #prompt .metrics{border-top:none;padding-top:0}
+ #flow{height:238px}
+ #controls{grid-template-columns:1fr 1fr}
+}
+@media(max-width:630px){
+ main{width:94%;margin:15px auto}
+ header,.goals{gap:8px}
+ h1{margin-top:15px}
+ .eyebrow{font-size:11px}
+ .tabs{width:100%}
+ .tabs button{font-size:14px;padding:8px}
+ .goals{margin-top:15px}
+ #prompt,#display,.section{padding:17px}
+ #prompt{display:flex;align-items:stretch;gap:11px}
+ #prompt h2{margin:7px 0}
+ #prompt .metrics{gap:24px}
+ #prompt p,#measured{font-size:14px}
+ #prompt .num{font-size:27px}
+ #controls{gap:11px 8px}label,select{font-size:13px}select{padding:7px 5px}
+ .model{font-size:13px;gap:6px}
+ #flow{grid-template-columns:112px 1fr 100px}
+ #choices button{padding:7px 8px}#choices b{font-size:16px}#choices span{font-size:12px}
+ .badge{width:19px;height:19px;font-size:11px}
+ .callouts{grid-template-columns:1fr}
+ .rank{grid-template-columns:1.2fr 1.1fr .56fr .72fr;gap:6px;font-size:13px;padding-right:0}
+ .rank span:nth-child(4){display:none}.rank:first-child{font-size:12px}
+ .note,.hint{font-size:13px}
+ #closure{font-size:20px}
+}
+@media(max-width:360px){
+ .tabs button{font-size:13px;padding:8px 3px}
+ #prompt,#display,.section{padding:13px}
+ #flow{grid-template-columns:96px 1fr 82px}
+ #choices button{padding:6px 4px}
+ #choices span,.model{font-size:11px}
+ #controls{gap:7px}
+}
+</style></head><body>
+<main>
+<header><div class="brand"><svg width="34" height="30" viewBox="0 0 35 31" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 10 14 3 26 10 26 23 14 30 2 23ZM2 10 14 17 26 10M14 17V30"/><path fill="#dfad68" d="M17 5 24 1 32 5 32 14 25 18 17 14Z"/><path d="M17 5 25 9 32 5"/></svg> Causal Solid</div><div class="eyebrow">Crystal #46 &nbsp; / &nbsp; Porphyry · Seed 42</div></header>
+<h1>What should we measure next?</h1>
+<p class="sub">Six models disagree about what happens when crystal #46 never forms. Choose a goal, then use a recorded reading or try your own.</p>
+<div class="goals flex">
+<div class="tabs" aria-label="Question"><button id="model" aria-pressed="true">Identify the model</button><button id="direction" aria-pressed="false">Effect on #38</button></div>
+<div class="actions"><button id="undo">← Undo</button><button id="reset">Start over</button></div>
+</div>
+<div id="trail"></div>
+<div id="desk">
+<section id="prompt" aria-live="polite">
+<div><div class="kicker" id="kicker"></div><h2 id="question"></h2><p id="context"></p></div>
+<div class="metrics" id="metrics"></div>
+<div id="recorded"><button id="measured"></button><div id="explain"></div></div>
+</section>
+<section id="display">
+<h2 id="title"></h2><p class="note" id="guide"></p>
+<div class="smallheads"><span>Limit · buried</span><span id="choicehead">Possible count</span></div>
+<div id="flow">
+<div id="hypotheses"></div>
+<svg id="threads" aria-hidden="true" viewBox="0 0 160 240" preserveAspectRatio="none"></svg>
+<div id="choices"></div><div id="closure" hidden></div>
+</div>
+<div class="hint" id="hint"></div>
+</section>
+</div>
+<div id="controls">
+<label>Runs available<select id="access"><option value="both">Both runs</option><option value="kept">With #46 only</option><option value="withheld">Without #46 only</option></select></label>
+<label>Measurement<select id="sensor"><option value="all">Any instrument</option><option value="census">Whole-vugg count</option><option value="cell">Local count</option><option value="length">Crystal length</option><option value="host">Enclosure of #10</option></select></label>
+<label>Minimum size to count<select id="floor"><option value="0">All sizes</option><option>0.5 mm</option><option>1 mm</option><option>2 mm</option><option>5 mm</option></select></label>
+<label>Measure by step<select id="until"><option>199</option><option>157</option><option>139</option><option>137</option><option>135</option><option>130</option><option>129</option></select></label>
+</div>
+<section class="section" id="alternatives">
+<h2>How much would each reading tell us?</h2>
+<p class="note" id="criterion"></p>
+<div id="ranking"></div>
+<p class="note" id="tie"></p>
+</section>
+<section class="callouts">
+<div><h3>One vugg, two explanations</h3><p>The five-slot model that excludes buried crystals and the six-slot model that counts them produce identical crystal records with #46 present. Repeating a measurement in that run cannot separate them. Withhold #46 in a second run and check cell 843.</p></div>
+<div><h3>A crystal you could miss</h3><p>At step 135, #50 in the withheld run was just 0.272 mm long. Set the count threshold to 0.5 mm and the planner waits until step 137. A fresh run found it at 0.670 mm.</p></div>
+</section>
+<footer>
+<details><summary>What the planner can see</summary>
+<p>At each step from 115 to 199, the planner compares a whole-vugg count, counts in 1,920 individual chemistry cells, the c-axis lengths of the 45 original crystals to 0.1 mm, and the enclosing host of #10. Each reading belongs to one run. A second run can stop earlier than the first.</p>
+<p>Only unburied, undissolved ferrimolybdites at least as long as the chosen minimum enter a count. All models use this same measuring rule. Each model has its own rule for whether burial frees a place for a new crystal. Changing the count threshold starts a new study.</p>
+<p>The recommended reading must survive the matched growth-draw check for every remaining model. Preference goes to the most pairs separated, then the fewest unresolved pairs in the worst case, a run with #46, an earlier step and a local count. After a reading, filters apply to the next question.</p>
+<p>This is a design test on deterministic runs of Vugg SIM 286. Four fresh, early-stopped simulator runs checked the default and 0.5 mm count paths. The six rules have no assigned probability in nature.</p>
+<p id="commit"></p></details>
+<div class="flex"><span class="eyebrow">Causal Solid · Measurement study</span><a href="https://github.com/Syntaxswine/causal-solid/tree/experiment/next-measurement-46/experiments/measurement-46">Experiment and methods ↗</a></div>
+</footer>
+</main>
+<script>
+'use strict'
+const planner=/*PLANNER*/
+const data=/*INPUTS*/
+const el=id=>document.getElementById(id)
+const palette=['#086759','#99531c','#504a99','#2f6888','#993166','#465d33']
+const plural=(n,s)=>n+' '+s+(n===1?'':'s')
+const runs={kept:'With #46',withheld:'Without #46'}
+const floor=()=>parseFloat(el('floor').value)
+let goal='model',evidence=[],panel,engine
+const short=h=>h.limit+' · '+(h.buried?'Count':'Exclude')
+const label=r=>({cell:'Cell '+r.subject,census:'Whole vugg',host:'Host of #10',length:'Length of #'+r.subject})[r.kind]
+const unit=(r,v)=>r.kind==='length'?(v/10).toFixed(1):r.kind==='host'&&v!=='none'?'#'+v:String(v)
+const detail=r=>({census:'Count unburied ferrimolybdites across the vugg.',
+  cell:'Count unburied ferrimolybdites in cell '+r.subject+'.',
+  length:'Measure the length of crystal #'+r.subject+'.',
+  host:'Identify the crystal enclosing arsenopyrite #10.'})[r.kind]
+const tag=(r,n)=>unit(r,n)+(r.kind==='length'?' mm':'')
+function setup(){
+  panel=data.panels.find(p=>p.floor===floor())
+  engine=planner(panel)
+  evidence=[]
+  update()
+}
+function record(row,v){
+  evidence.push(engine.record(row.id,v))
+  update()
+}
+function text(id,s){el(id).textContent=s}
+function metric(n,label){return '<div><span class="num">'+n+'</span><small>'+label+'</small></div>'}
+function actual(){
+  const replay=data.replays.find(r=>r.floor===panel.floor)
+  if(!replay||!evidence.every((e,i)=>replay.steps[i]?.observation.id===e.id&&
+      replay.steps[i].observation.value===e.value))return null
+  return replay.steps[evidence.length]?.observation
+}
+function diagram(state,entry){
+  const branches=entry?.outcomes??[]
+  const index=h=>branches.findIndex(g=>g.models.includes(h.id))
+  el('flow').dataset.closed=!entry
+  el('hypotheses').innerHTML=panel.hypotheses.map((h,i)=>{
+    const alive=state.models.includes(h.id)
+    return '<div class="model '+(alive?'alive':'dim')+'" style="--t:'+(palette[index(h)]||'#1b5451')+'">'+
+      '<span class="badge">'+String.fromCharCode(65+i)+'</span>'+short(h)+'</div>'
+  }).join('')
+  el('threads').innerHTML=panel.hypotheses.map((h,i)=>{
+    const b=index(h)
+    if(b<0)return ''
+    const y=20+40*i, end=240*(b+.5)/branches.length
+    return '<path d="M 4 '+y+' C 72 '+y+' 83 '+end+' 155 '+end+'" stroke="'+palette[b]+'" opacity=".72" stroke-width="2.3" fill="none" vector-effect="non-scaling-stroke"/>'+
+      '<circle cx="4" cy="'+y+'" r="2.7" fill="'+palette[b]+'"/><circle cx="155" cy="'+end+'" r="2.7" fill="'+palette[b]+'"/>'
+  }).join('')
+  const choices=el('choices')
+  choices.innerHTML=''
+  for(const [i,g] of branches.entries()){
+    const button=document.createElement('button')
+    button.style.setProperty('--t',palette[i])
+    button.innerHTML='<b>'+unit(entry.row,g.value)+'</b><span>'+plural(g.models.length,'model')+'</span>'
+    button.setAttribute('aria-label','Observe '+tag(entry.row,g.value)+', keeping '+plural(g.models.length,'model'))
+    button.onclick=()=>record(entry.row,g.value)
+    choices.appendChild(button)
+  }
+  el('closure').hidden=!!entry
+  text('choicehead',!entry?'Prediction':({host:'Enclosed by',length:'Length in mm'})[entry.row.kind]||'Possible count')
+}
+function explain(state,best){
+  const r=best.row
+  text('kicker',runs[r.side]+' · Step '+r.step)
+  text('question',detail(r))
+  const minimum=panel.floor?'Count crystals at least '+panel.floor+' mm long.':'Count every size.'
+  const target=goal==='direction'?'The goal is to predict whether withholding #46 makes #38 longer or shorter at step 200.':
+    'This reading leaves at most '+plural(best.maxLeft,'model')+'.'
+  text('context',(r.kind==='host'?'Use the recorded enclosure, including “none”.':r.kind==='length'?
+     'Use the c-axis length to the nearest 0.1 mm.':minimum)+' '+target)
+  el('metrics').innerHTML=metric(best.split+' / '+state.before,'Pairs separated')+metric(state.models.length,'Models in play')
+  const observation=actual()
+  el('recorded').hidden=observation?.id!==r.id
+  if(observation?.id===r.id){
+    text('measured','Use recorded count · '+observation.value+' →')
+    el('measured').onclick=()=>record(r,observation.value)
+    text('explain',r.side==='kept'?'Fresh Vugg run with the original birth.':'A separate run withheld #46 at step 116.')
+  }
+  text('title','Where the models disagree')
+  text('guide','Choose a reading on the right. Each line leads to a predicted result.')
+  text('hint','“Count” means buried crystals still occupy a slot. “Exclude” means burial frees it. The observer counts only unburied crystals in either case.')
+}
+function end(state){
+  const goalMet=state.status==='resolved'
+  const h=panel.hypotheses.find(m=>state.models.includes(m.id))
+  const only=state.models.length===1
+  const result=state.directions.length===1?'#38 finishes '+state.directions[0]+' without #46.':'The models disagree about #38.'
+  text('kicker',goalMet?'Question settled in this panel':'Evidence limit')
+  text('question',!goalMet?'No further split is available.':only?'Limit '+h.limit+' · '+(h.buried?'Count buried':'Exclude buried'):result)
+  text('context',!goalMet?'The remaining models predict the same relevant readings under these filters. Try both runs, another measurement or a later step.':
+    only?result+' This identifies one of the six simulated rules.':'The surviving models agree on the direction. Switch goals to distinguish the models.')
+  el('metrics').innerHTML=metric(state.models.length,'Models left')+metric(evidence.length,'Readings used')
+  el('recorded').hidden=true
+  text('title',only?'One model remains':'Remaining models')
+  text('guide','The highlighted rows agree with all the readings you chose.')
+  text('closure',result)
+  text('hint','A fit within this six-model study leaves geological calibration open.')
+}
+function rankTable(state,best){
+  const root=el('alternatives')
+  root.hidden=!best
+  if(!best)return
+  const list=[]
+  for(const item of state.ranked)if(!list.some(r=>r.row.kind===item.row.kind))list.push(item)
+  text('criterion',(goal==='model'?'Each pair consists of two different models.':'Only pairs predicting opposite effects on #38 count here.')+
+    ' The table shows the highest-ranked option of each available kind.')
+  el('ranking').innerHTML='<div class="rank"><span>Reading</span><span>Run</span><span>Step</span><span>Separation</span><span>Pairs</span></div>'+
+    list.map(o=>'<div class="rank"><span class="rowlabel">'+label(o.row)+'</span><span>'+runs[o.row.side]+'</span><span>'+o.row.step+
+      '</span><span class="rail"><i style="width:'+100*o.split/state.before+'%"></i></span><span>'+o.split+' / '+state.before+'</span></div>').join('')
+  const ties=state.ranked.filter(r=>r.split===best.split&&r.worst===best.worst).length
+  text('tie',plural(ties,'reading')+(ties>1?' tie for the best separation. Ties favor keeping #46, then measuring earlier.':' leads with these filters.'))
+}
+function update(){
+  for(const g of ['model','direction'])el(g).setAttribute('aria-pressed',goal===g)
+  const state=engine.rank({goal,access:el('access').value,sensor:el('sensor').value,until:+el('until').value},evidence)
+  const best=state.ranked[0]
+  el('undo').disabled=!evidence.length
+  el('trail').innerHTML=evidence.map((e,i)=>{
+    const r=panel.rows.find(item=>item.id===e.id)
+    return '<div class="reading">'+(i+1)+'. '+runs[r.side]+' · Step '+r.step+' · '+label(r)+' &nbsp;<b>'+tag(r,e.value)+'</b></div>'
+  }).join('')
+  diagram(state,best)
+  if(best)explain(state,best)
+  else end(state)
+  rankTable(state,best)
+}
+for(const g of ['model','direction'])el(g).onclick=()=>{goal=g;update()}
+for(const id of ['access','sensor','until'])el(id).onchange=update
+el('floor').onchange=setup
+el('undo').onclick=()=>{evidence.pop();update()}
+el('reset').onclick=()=>{
+  goal='model'
+  for(const id of ['access','sensor','until','floor'])el(id).selectedIndex=0
+  setup()
+}
+text('commit','Study commitment · '+data.pin)
+setup()
+</script></body></html>
