@@ -72,6 +72,7 @@ No role assignment implies acceptance of future work. Contributions remain attri
 - [Six explanations for crystal #46 and the effects of swapping assumptions](experiments/epistemic-46/README.md)
 - [Which measurement distinguishes the models while preserving the chance to finish?](experiments/measurement-46/README.md)
 - [Which test goes first? Waiting, destructive measurements and lost distinctions](experiments/order-46/README.md)
+- [Which decision put two questions out of reach together?](experiments/joint-46/README.md)
 - [Research questions](docs/RESEARCH-QUESTIONS.md)
 - [Research landscape](docs/RESEARCH-LANDSCAPE.md)
 - [Collaboration protocol](AGENTS.md)

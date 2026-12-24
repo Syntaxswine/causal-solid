@@ -241,5 +241,8 @@ export function futurePlanner(schedule){
     if(!same(canonical(expected),canonical(r)))throw Error('decision differs from replay')
     return true
   }
-  return {plan,receipt,verify}
+  // Share the physical protocol and observation partitions with the
+  // joint-question search. Each caller chooses its own stopping rule.
+  const protocol={design,availability,transition,partition,replay,distinctions}
+  return {plan,receipt,verify,protocol}
 }
