@@ -15,7 +15,60 @@ node --test experiments/measurement-46/measurement.test.mjs
 node experiments/measurement-46/run.mjs
 ```
 
-Open `runs/measurement-46/measure.html`. **Use recorded count** follows the simulator, one observation per click. The numbered buttons let you choose another outcome. Try **With #46 only** after the first recorded count, then enable both runs. Changing the detection floor starts a fresh study. The companion `results.json` contains rankings, both decision trees, the model challenges, the replay transcripts and a commitment.
+Open `runs/measurement-46/measure.html`. **Use recorded count** follows the simulator, one observation per click. The numbered buttons let you choose another outcome. Try **With #46 only** after the first recorded count, then enable both runs. Changing the detection floor or switching acquisition modes starts a fresh study.
+
+**Measurement receipt** shows every outcome and its consequence for #38. Download the prospective plan with **Save JSON**. The dropdown keeps earlier plans available. The two local plans also appear in `receipt-843.json` and `receipt-843-half-mm.json`. The companion `results.json` contains rankings, trees, challenges, observed transcripts, cost scenarios and a commitment.
+
+**Plan with costs** asks whether we can afford to finish. Leave sectioning enabled and the budget at six. Switch **Plan for** between **Next reading only** and **Every possible outcome**. Try a count of 5 in the first case or a length of 22.7 mm in the second. Both keep the same two models.
+
+Run both sets of checks with `node --test experiments/measurement-46/*.test.mjs`.
+
+## What a measurement receipt means
+
+The [contract](protocol.mjs) joins a question to its exact observation rule, evidence, remaining models, instrument resolution, run, time, restrictions, cost and effect on future access. The receipt includes the full six-candidate scope, simulator and evidence pins, goal, prior readings and score. Each possible outcome lists the models it would eliminate **from the current pool**, the survivors, and a separate prediction for each survivor. The prediction is the signed difference in #38’s c-axis length at step 200, withheld minus original, under the ordinary undisturbed histories. These lengths are labels for evaluating outcomes. The ranking never uses an end length as an instrument.
+
+For example, after a whole-vugg count of 5 in the original run, the next count excludes both buried and dissolved ferrimolybdites in cell 843 without #46. The all-size test is at step 135. A 0.5 mm minimum delays it to 137.
+
+| Count | Eliminates | Survives | Predicted change in #38 |
+| ---: | --- | --- | ---: |
+| 2 | Six, count buried | Five, exclude buried | +1.538 mm |
+| 3 | Five, exclude buried | Six, count buried | −3.242 mm |
+
+The [producer](producer/README.md) saves a plan before starting each simulator run. Its separate observation carries the actual value. A stored plan alone says nothing about which outcome occurred. The reader can reconstruct the complete plan from the trusted panel and the declared inputs. Replay checks internal consistency. It cannot prove who made the plan or whether a field measurement took place.
+
+## Can we still answer after we measure?
+
+**Invented experiment.** Prices are abstract units. Two specimens stand for the original and withheld histories of the same seed. Each has its own clock. The first reading without #46 pays a two-unit setup charge once. Each clock may stay at the same step or move forward. A step deadline limits waiting. We assign no price to elapsed steps. The archive mode continues to allow free, read-only access in any order.
+
+| Method in the cost exercise | Price | What remains possible |
+| --- | ---: | --- |
+| Count one cell | 1 | Keep this specimen |
+| Measure one length to 0.1 mm | 2 | Keep this specimen |
+| Count the whole vugg by sectioning | 6 | Read a fixed snapshot, then consume this specimen |
+| Prepare #10 chemically to inspect its host | 1 | Always refused because the state would change **before** observation |
+
+A section is assumed to recover the count of the **pre-cut** snapshot exactly under the chosen detection limit. The timing of the disturbance matters. Permission to section never authorizes borrowing a prediction for changed chemistry. After sectioning, the step-200 forecast describes what the original uncut history would have done. No new physics or post-cut growth has been simulated. These method assignments test the planner and make no claims about laboratory feasibility.
+
+**Observed results of applying those rules to the six histories**
+
+| Goal and restrictions, all sizes | First choice with #46 | Cost now | Minimum to reserve for later |
+| --- | --- | ---: | ---: |
+| Identify the rule, 6 units, pay for the next reading only | Count the vugg at 139 | 6 | 3 needed on some branches, none left |
+| Identify the rule, 6 units, guarantee completion | Measure #38 at 157 | 2 | 3 |
+| Identify the rule, 9 units, guarantee completion, sections allowed | Count the vugg at 139 | 6 | 3 |
+| Predict only the sign, 4 units, guarantee completion | Count cell 843 at 135 | 1 | 3 |
+
+The first two choices separate the same 13 pairs out of 15. When planning just one reading, a whole-vugg count of 4 or 7 settles the question. A count of 5 or 6 strands the study. A length of 22.7 mm instead leaves the two models above and enough money to measure cell 843. For 21.1 mm the second question concerns cell 840. The **minimum worst-case** cost across all initial choices was five units for identification and four for direction at **each of the five detection thresholds**. The [independent budget check](protocol.test.mjs) exhausts affordable raw readings below those minima and verifies a feasible path at each minimum. All 60 funded model, threshold and goal combinations reach the right answer.
+
+**Even unlimited funds cannot undo some cuts.** Suppose we section the original at step 135 and count 6. Three models survive. With the second specimen we can still distinguish six/exclude from the two seven-slot rules. The two seven-slot rules have identical retained observations without #46. The original could have separated them at 139. The section has removed that opportunity. The planner rejects this opening when every branch must remain answerable.
+
+### How the budget check works
+
+For each informative action, the [planner](planner.mjs) charges the reading and any first-use setup, advances only that run and applies its specimen effect. It then asks how much the cheapest complete continuation would cost for each outcome. The largest of those costs is the reserve. A resolved goal needs zero. A branch with no complete continuation needs an infinite reserve. Every exact informative reading shrinks the model pool, so the search terminates. It caches the surviving models and both clocks, including whether each specimen has been consumed. Future cost excludes money already spent.
+
+Within that continuation search, an earlier accessible reading with the same partition, method and run dominates a later one. It costs the same and permits every continuation that the later one permits. The initial menu still includes all admissible readings. Once the guarantee is met, the original discrimination ranking decides among them. A cheaper plan can exist than the selected one. No probability distribution is used.
+
+The guarantee assumes exact outcomes and unchanged future restrictions. Missing, bounded or out-of-panel evidence can break that guarantee. When all informative actions are forbidden, the result is `inadmissible`. Identical usable predictions under the query filters produce `indistinguishable`. Neither is evidence against any model.
 
 ## The experiment selected by the six histories
 
@@ -88,6 +141,15 @@ q.rank({access:'kept'}, prior).status         // indistinguishable
 q.tree({goal:'direction'})                    // all branches for the sign
 q.rank({sensor:'length', until:175})          // restrict the next instrument
 planner(panel(0.5)).tree()                     // different detection floor
+
+const receipt = q.rank({}, prior).ranked[0].receipt
+q.verify(JSON.parse(JSON.stringify(receipt))) // recompute the whole plan
+const bench = planner(panel(), 'bench')
+const terms = {allowSection:true, budget:6}
+bench.rank(terms).ranked[0].receipt           // measure #38 and reserve three
+bench.rank({...terms,reserve:false}).ranked[0].receipt  // section at 139
+bench.rank({budget:4}).status                 // inadmissible
+bench.rank({budget:4,goal:'direction'}).status // measure
 ```
 
-Evidence names the panel commitment, instrument and observed value. A record from one detection floor cannot be applied to another. The menu stores informative rows only. The test suite independently expands all 334,390 readings at zero cutoff and checks the effect of pruning and the pair scores.
+Evidence names the panel commitment, acquisition mode, instrument and observed value. The original untagged records are archive observations. A record cannot cross detection floors or modes. Historical charges and consumed specimens persist when future permissions change. The menu stores informative rows only. The test suite independently expands all 334,390 readings at zero cutoff and checks the effect of pruning and the pair scores.

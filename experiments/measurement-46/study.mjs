@@ -23,7 +23,7 @@ export function replay(p,samples){
     evidence.push(observation)
     const after=instrument.rank({},evidence)
     assert(after.models.length>0,'observation outside panel')
-    steps.push({observation,prior:query.models,split:best.split,remaining:after.models})
+    steps.push({receipt:best.receipt,observation,prior:query.models,split:best.split,remaining:after.models})
   }
   const result=instrument.rank({},evidence)
   assert.equal(result.status,'resolved')
@@ -87,7 +87,20 @@ export function study(){
     }))
     return {floor,id:p.id,total:p.total,constants:p.constants,stable,alternatives,goals}
   })
-  const result={schema:'measurement-46/report-1',source:panel().source,
+  const bench=planner(panel(),'bench')
+  const choices={budget:6,allowSection:true}
+  const cut=bench.record('kept/135/census/all',6)
+  const tradeoffs={
+    nextOnly:bench.tree({...choices,reserve:false}),
+    reserve:bench.tree(choices),
+    direction:bench.tree({goal:'direction',budget:4}),
+    earlySection:{first:bench.rank({allowSection:true,until:135,reserve:false}).ranked[0].receipt,
+      observation:cut,after:bench.tree({allowSection:true,reserve:false},[cut])},
+    minimum:floors.flatMap(floor=>['model','direction'].map(goal=>({
+      floor,goal,units:planner(panel(floor),'bench').rank({goal,allowSection:true}).minimumUnits
+    })))
+  }
+  const result={schema:'measurement-46/report-2',source:panel().source,tradeoffs,
     equivalent:{kept:histories('kept'),withheld:histories('withheld')},
     trials,replays:samples()}
   return immutable({...result,commitment:hash(result)})

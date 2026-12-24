@@ -21,6 +21,6 @@ foreach ($case in 'samples','half-mm') {
 }
 ```
 
-The first invocation reads no observation. The second invocation reuses the earlier count. The sampler checks that its in-memory execution reproduces the [previously pinned registration policy](../../vugg-competition/README.md). It uses the original shipped bundle with #46 present and only suppresses registration and announcement of #46 in the alternate. No count logic or draw handling changes. No file in Vugg is edited.
+The first invocation reads no observation. The second invocation reuses the earlier count. Each invocation writes its prospective receipt (`plan-1.json` or `plan-2.json`) before loading Vugg. The count transcript remains separate. The sampler checks that its in-memory execution reproduces the [previously pinned registration policy](../../vugg-competition/README.md). It uses the original shipped bundle with #46 present and only suppresses registration and announcement of #46 in the alternate. No count logic or draw handling changes. No file in Vugg is edited.
 
 The planner reads only the measurement ID, panel identifier and count. The two transcripts retain the identities and lengths needed for a separate check. [Replay](../study.mjs) verifies the recommendation at each step, then uses the selected model to check the policy digest, origin, step, identities and values against the committed six-model experiment. The reader pins the canonical contents of [the full count](samples.json) and [the limited count](half-mm.json). Rerunning the sampler never changes those pins.

@@ -33,6 +33,28 @@ button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px soli
 .actions button{font-size:14px;padding:7px 14px}
 #trail{display:flex;flex-wrap:wrap;gap:9px}
 #trail:empty{display:none}
+.policy{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.policy button{padding:7px 13px;font-size:14px}
+.policy button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:white}
+#limits{padding:15px 19px 12px;background:#efe8d7;border-radius:12px;margin-bottom:15px}
+.limits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+#limits .note{margin:9px 0 0;color:#584b33}
+#expense{border-left:4px solid #bb8430;padding:4px 12px;margin:0 0 15px}
+#expense b{font-weight:650}
+#receiptTop{align-items:start}
+#receiptTop select{display:inline-block;width:auto;margin:0;min-height:36px;font-size:14px}
+#receiptTop button{min-height:36px}
+#predictions{margin:15px 0 10px}
+.forecast{display:grid;grid-template-columns:minmax(72px,.6fr) minmax(146px,1.7fr) 2fr;gap:14px;align-items:center;border-bottom:1px solid var(--line);padding:10px 4px;font-size:14px}
+.forecast.head{color:var(--muted);font-size:13px}
+.forecast strong{font:600 17px var(--mono)}
+.forecast .positive{color:#066554}
+.forecast .negative{color:#983820}
+.forecast b{font-weight:650}
+.outlook{display:flex;gap:5px 14px;flex-wrap:wrap;justify-content:space-between;max-width:240px}
+.forecast>span:last-child{color:var(--muted)}
+.caption{display:none}
+#receiptNote{border-top:0;padding:2px 0 0}
 .reading{font-size:14px;padding:8px 15px;background:#e5ede6;border-radius:7px;margin:0 0 14px;border:1px solid #c6d6c8}
 .reading b{color:var(--teal)}
 #desk{border-radius:16px;overflow:hidden;display:grid;grid-template-columns:minmax(318px,.87fr) minmax(0,1.42fr);border:1px solid var(--line)}
@@ -89,6 +111,8 @@ footer p{margin-top:9px;max-width:95ch;overflow-wrap:anywhere}
 footer .flex{border-top:1px solid #b6c2b8;margin-top:22px;padding-top:14px}
 a{color:var(--teal);text-underline-offset:3px}summary{color:var(--ink);font-weight:600}
 @media(max-width:905px){
+ .policy{order:3;width:100%}
+ .policy button{flex:1}
  #desk{grid-template-columns:1fr}
  #prompt{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:14px 22px}
  #prompt>div:first-child{grid-column:1/-1}
@@ -97,6 +121,15 @@ a{color:var(--teal);text-underline-offset:3px}summary{color:var(--ink);font-weig
  #controls{grid-template-columns:1fr 1fr}
 }
 @media(max-width:630px){
+ .limits{grid-template-columns:1fr 1.2fr;gap:8px}
+ .limits label:last-child{grid-column:1/-1}
+ #limits{padding:12px}
+ #expense{font-size:14px}
+ .forecast.head{display:none}
+ .forecast{grid-template-columns:1fr;gap:5px;font-size:13px}
+ .forecast .caption{display:inline;font:13px system-ui,sans-serif}
+ .policy button{font-size:13px;padding:8px 4px}
+ #receiptTop .actions>*{font-size:13px;padding:7px}
  main{width:94%;margin:15px auto}
  header,.goals{gap:8px}
  h1{margin-top:15px}
@@ -133,12 +166,22 @@ a{color:var(--teal);text-underline-offset:3px}summary{color:var(--ink);font-weig
 <main>
 <header><div class="brand"><svg width="34" height="30" viewBox="0 0 35 31" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 10 14 3 26 10 26 23 14 30 2 23ZM2 10 14 17 26 10M14 17V30"/><path fill="#dfad68" d="M17 5 24 1 32 5 32 14 25 18 17 14Z"/><path d="M17 5 25 9 32 5"/></svg> Causal Solid</div><div class="eyebrow">Crystal #46 &nbsp; / &nbsp; Porphyry · Seed 42</div></header>
 <h1>What should we measure next?</h1>
-<p class="sub">Six models disagree about what happens when crystal #46 never forms. Choose a goal, then use a recorded reading or try your own.</p>
+<p class="sub">Six models disagree about what happens without #46. Explore the evidence or see which questions a limited budget can answer.</p>
 <div class="goals flex">
 <div class="tabs" aria-label="Question"><button id="model" aria-pressed="true">Identify the model</button><button id="direction" aria-pressed="false">Effect on #38</button></div>
+<div class="policy" aria-label="Acquisition"><button id="archive" aria-pressed="true">Read the archive</button><button id="bench" aria-pressed="false">Plan with costs</button></div>
 <div class="actions"><button id="undo">← Undo</button><button id="reset">Start over</button></div>
 </div>
+<section id="limits" hidden>
+<div class="limits">
+<label>Total budget<select id="budget"><option value="6">6 units</option><option value="9">9 units</option><option value="5">5 units</option><option value="4">4 units</option><option value="3">3 units</option><option value="0">0 units</option><option value="">Unlimited</option></select></label>
+<label>Specimen use<select id="section"><option value="yes">Section allowed</option><option value="no">Keep both intact</option></select></label>
+<label>Plan for<select id="reserve"><option value="yes">Every possible outcome</option><option value="no">Next reading only</option></select></label>
+</div>
+<p class="note"><b>Invented prices and methods.</b> A cell costs 1 unit, a length 2. A whole-vugg count costs 6 and consumes that specimen. Starting the run without #46 costs 2 extra. Checking the host requires a chemistry change outside the model.</p>
+</section>
 <div id="trail"></div>
+<div id="expense" hidden></div>
 <div id="desk">
 <section id="prompt" aria-live="polite">
 <div><div class="kicker" id="kicker"></div><h2 id="question"></h2><p id="context"></p></div>
@@ -162,6 +205,13 @@ a{color:var(--teal);text-underline-offset:3px}summary{color:var(--ink);font-weig
 <label>Minimum size to count<select id="floor"><option value="0">All sizes</option><option>0.5 mm</option><option>1 mm</option><option>2 mm</option><option>5 mm</option></select></label>
 <label>Measure by step<select id="until"><option>199</option><option>157</option><option>139</option><option>137</option><option>135</option><option>130</option><option>129</option></select></label>
 </div>
+<section class="section" id="receipt" hidden>
+<div class="flex" id="receiptTop"><h2>Measurement receipt</h2>
+<div class="actions"><select id="which" aria-label="Select a planned measurement"></select><button id="download">Save JSON ↓</button></div></div>
+<p id="spec" class="note"></p>
+<div id="predictions"></div>
+<p class="hint" id="receiptNote"></p>
+</section>
 <section class="section" id="alternatives">
 <h2>How much would each reading tell us?</h2>
 <p class="note" id="criterion"></p>
@@ -169,7 +219,7 @@ a{color:var(--teal);text-underline-offset:3px}summary{color:var(--ink);font-weig
 <p class="note" id="tie"></p>
 </section>
 <section class="callouts">
-<div><h3>One vugg, two explanations</h3><p>The five-slot model that excludes buried crystals and the six-slot model that counts them produce identical crystal records with #46 present. Repeating a measurement in that run cannot separate them. Withhold #46 in a second run and check cell 843.</p></div>
+<div><h3>The cost of looking too soon</h3><p>Try “Plan with costs” and compare both settings under “Plan for”. The first count can spend the entire budget. Waiting to measure #38 leaves enough for a second question, even if the first answer is ambiguous.</p></div>
 <div><h3>A crystal you could miss</h3><p>At step 135, #50 in the withheld run was just 0.272 mm long. Set the count threshold to 0.5 mm and the planner waits until step 137. A fresh run found it at 0.670 mm.</p></div>
 </section>
 <footer>
@@ -177,6 +227,8 @@ a{color:var(--teal);text-underline-offset:3px}summary{color:var(--ink);font-weig
 <p>At each step from 115 to 199, the planner compares a whole-vugg count, counts in 1,920 individual chemistry cells, the c-axis lengths of the 45 original crystals to 0.1 mm, and the enclosing host of #10. Each reading belongs to one run. A second run can stop earlier than the first.</p>
 <p>Only unburied, undissolved ferrimolybdites at least as long as the chosen minimum enter a count. All models use this same measuring rule. Each model has its own rule for whether burial frees a place for a new crystal. Changing the count threshold starts a new study.</p>
 <p>The recommended reading must survive the matched growth-draw check for every remaining model. Preference goes to the most pairs separated, then the fewest unresolved pairs in the worst case, a run with #46, an earlier step and a local count. After a reading, filters apply to the next question.</p>
+<p>The cost exercise gives you one specimen per run. Each clock moves forward independently. A section reads a frozen snapshot and uses up that specimen. The planner never borrows the specimen’s later measurements. Chemical preparation changes the state before observation, so its results are unavailable here.</p>
+<p>“Every possible outcome” requires enough funds and access to finish the chosen question after every exact result, with the current restrictions. Changing modes or minimum size starts a new exercise. Switching other settings keeps the costs already incurred.</p>
 <p>This is a design test on deterministic runs of Vugg SIM 286. Four fresh, early-stopped simulator runs checked the default and 0.5 mm count paths. The six rules have no assigned probability in nature.</p>
 <p id="commit"></p></details>
 <div class="flex"><span class="eyebrow">Causal Solid · Measurement study</span><a href="https://github.com/Syntaxswine/causal-solid/tree/experiment/next-measurement-46/experiments/measurement-46">Experiment and methods ↗</a></div>
@@ -184,6 +236,7 @@ a{color:var(--teal);text-underline-offset:3px}summary{color:var(--ink);font-weig
 </main>
 <script>
 'use strict'
+const protocolFor=/*PROTOCOL*/
 const planner=/*PLANNER*/
 const data=/*INPUTS*/
 const el=id=>document.getElementById(id)
@@ -191,7 +244,7 @@ const palette=['#086759','#99531c','#504a99','#2f6888','#993166','#465d33']
 const plural=(n,s)=>n+' '+s+(n===1?'':'s')
 const runs={kept:'With #46',withheld:'Without #46'}
 const floor=()=>parseFloat(el('floor').value)
-let goal='model',evidence=[],panel,engine
+let goal='model',evidence=[],panel,engine,mode='archive',plans=[],current
 const short=h=>h.limit+' · '+(h.buried?'Count':'Exclude')
 const label=r=>({cell:'Cell '+r.subject,census:'Whole vugg',host:'Host of #10',length:'Length of #'+r.subject})[r.kind]
 const unit=(r,v)=>r.kind==='length'?(v/10).toFixed(1):r.kind==='host'&&v!=='none'?'#'+v:String(v)
@@ -202,17 +255,20 @@ const detail=r=>({census:'Count unburied ferrimolybdites across the vugg.',
 const tag=(r,n)=>unit(r,n)+(r.kind==='length'?' mm':'')
 function setup(){
   panel=data.panels.find(p=>p.floor===floor())
-  engine=planner(panel)
+  engine=planner(panel,mode)
   evidence=[]
+  plans=[]
   update()
 }
 function record(row,v){
+  plans.push(current)
   evidence.push(engine.record(row.id,v))
   update()
 }
 function text(id,s){el(id).textContent=s}
 function metric(n,label){return '<div><span class="num">'+n+'</span><small>'+label+'</small></div>'}
 function actual(){
+  if(mode!=='archive')return null
   const replay=data.replays.find(r=>r.floor===panel.floor)
   if(!replay||!evidence.every((e,i)=>replay.steps[i]?.observation.id===e.id&&
       replay.steps[i].observation.value===e.value))return null
@@ -270,12 +326,15 @@ function explain(state,best){
 }
 function end(state){
   const goalMet=state.status==='resolved'
+  const blocked=state.status==='inadmissible'
   const h=panel.hypotheses.find(m=>state.models.includes(m.id))
   const only=state.models.length===1
-  const result=state.directions.length===1?'#38 finishes '+state.directions[0]+' without #46.':'The models disagree about #38.'
-  text('kicker',goalMet?'Question settled in this panel':'Evidence limit')
-  text('question',!goalMet?'No further split is available.':only?'Limit '+h.limit+' · '+(h.buried?'Count buried':'Exclude buried'):result)
-  text('context',!goalMet?'The remaining models predict the same relevant readings under these filters. Try both runs, another measurement or a later step.':
+  const result=only?'Without #46, #38 is predicted to finish '+h.direction+' ('+delta(panel.effects[h.id].deltaMm)+').':
+    state.directions.length===1?'#38 finishes '+state.directions[0]+' without #46.':'The models disagree about #38.'
+  text('kicker',goalMet?'Question settled in this panel':blocked?'Acquisition limit':'Evidence limit')
+  text('question',blocked?'No admissible plan.':!goalMet?'No further split is available.':only?'Limit '+h.limit+' · '+(h.buried?'Count buried':'Exclude buried'):result)
+  text('context',blocked?'There are informative readings, but none meet the current conditions. All remaining models stay in play.':
+    !goalMet?'The remaining models predict the same relevant readings under these filters. Try both runs, another measurement or a later step.':
     only?result+' This identifies one of the six simulated rules.':'The surviving models agree on the direction. Switch goals to distinguish the models.')
   el('metrics').innerHTML=metric(state.models.length,'Models left')+metric(evidence.length,'Readings used')
   el('recorded').hidden=true
@@ -283,6 +342,69 @@ function end(state){
   text('guide','The highlighted rows agree with all the readings you chose.')
   text('closure',result)
   text('hint','A fit within this six-model study leaves geological calibration open.')
+}
+const delta=x=>(x>0?'+':x<0?'−':'')+Math.abs(x).toFixed(3)+' mm'
+const modelName=id=>short(panel.hypotheses.find(h=>h.id===id))
+const reasons={
+  section_forbidden:'sectioning is forbidden',specimen_consumed:'that specimen was used up',
+  past_step:'the specimen has passed that step',unmodeled_chemistry:'preparation would change the chemistry',
+  no_completion:'a possible outcome leaves no way to finish',reading_budget:'the reading costs too much',
+  followup_budget:'the budget cannot cover every follow-up'
+}
+function costs(state,best){
+  el('expense').hidden=mode!=='bench'
+  if(mode!=='bench')return
+  const {resources:s,minimumUnits,rejected:r}=state
+  const parts=[s.spent+' spent']
+  if(best)parts.push(best.quote.total+' now')
+  if(best?.reserveUnits!=null)parts.push(best.reserveUnits+' reserved')
+  const used=Object.keys(runs).filter(k=>s[k].consumed).map(k=>runs[k])
+  let note=used.length?'Specimen consumed · '+used.join(', ')+'. ':''
+  if(minimumUnits!==null)note+='Cheapest guaranteed plan from here · '+plural(minimumUnits,'unit')+'. '
+  if(r&&(!best||r.split>best.split||r.split===best.split&&r.row.step<=best.row.step)){
+    const why=r.quote.reasons.includes('followup_budget')?r.quote.total+' units now plus '+r.reserveUnits+' for follow-up exceed the budget':
+      r.quote.reasons.map(k=>reasons[k]).join(' and ')
+    note+='Skipped '+(r.row.kind==='census'?'the whole-vugg count':label(r.row).toLowerCase())+' at '+r.row.step+' ('+runs[r.row.side].toLowerCase()+') because '+why+'.'
+  }
+  if(best?.quote.after[best.row.side].consumed)note+=' This section will use up the specimen.'
+  el('expense').innerHTML='<b>'+parts.join(' &nbsp;·&nbsp; ')+'</b>'+(note?'<div class="note">'+note+'</div>':'')
+}
+function showReceipt(){
+  const i=Number(el('which').value)
+  const plan=plans[i]??current
+  if(!plan)return
+  const {reading:r,resources:s,outcomes}=plan
+  const row=panel.rows.find(item=>item.id===r.id)
+  const rule=r.rule.quantity==='count'?'Exclude buried and dissolved crystals. Include lengths ≥ '+r.rule.minimumMm+' mm.':
+    row.kind==='length'?'Round the c-axis length to 0.1 mm.':'Record the enclosing crystal or “none”.'
+  const charge=plan.protocol.name==='bench'?' '+plural(s.total,'unit')+' including setup. '+
+    (s.effect==='preserve'?'Preserves specimen.':'Consumes specimen after snapshot.'):''
+  text('spec',runs[r.side]+' · Step '+r.step+' · '+detail(row)+' '+rule+charge)
+  el('predictions').innerHTML='<div class="forecast head"><span>Outcome</span><span>Remaining model · Δ #38 at 200</span><span>Eliminates</span></div>'+
+    outcomes.map(o=>{
+      const predictions=o.predictions.map(p=>'<div class="outlook"><span>'+modelName(p.model)+'</span><b class="'+
+        (p.deltaMm>0?'positive':'negative')+'">'+delta(p.deltaMm)+'</b></div>').join('')
+      return '<div class="forecast"><strong><span class="caption">Outcome &nbsp;</span>'+tag(row,o.value)+(evidence[i]?.value===o.value?' ✓':'')+
+        '</strong><span>'+predictions+'</span><span><span class="caption">Eliminates &nbsp;</span>'+o.eliminated.map(modelName).join(', ')+'</span></div>'
+    }).join('')
+  text('receiptNote','Each change in #38’s length is the prediction at step 200 without #46 minus with #46, assuming undisturbed growth. Six candidate rules, one seed. No geological calibration.')
+  el('download').onclick=()=>{
+    const url=URL.createObjectURL(new Blob([JSON.stringify(plan,null,2)+'\n'],{type:'application/json'}))
+    const a=document.createElement('a')
+    a.href=url
+    a.download='plan-'+r.id.replaceAll('/','-')+'-'+plan.protocol.name+'-'+plan.scope.countFloorMm+'mm.json'
+    a.click()
+    setTimeout(()=>URL.revokeObjectURL(url),1000)
+  }
+}
+function receipts(best){
+  current=best?.receipt
+  const all=current?[...plans,current]:plans
+  el('receipt').hidden=!all.length
+  el('which').replaceChildren(...all.map((plan,i)=>new Option(
+    (i===plans.length?'Next':'Reading '+(i+1))+' · Step '+plan.reading.step,i)))
+  el('which').selectedIndex=all.length-1
+  showReceipt()
 }
 function rankTable(state,best){
   const root=el('alternatives')
@@ -300,7 +422,11 @@ function rankTable(state,best){
 }
 function update(){
   for(const g of ['model','direction'])el(g).setAttribute('aria-pressed',goal===g)
-  const state=engine.rank({goal,access:el('access').value,sensor:el('sensor').value,until:+el('until').value},evidence)
+  for(const m of ['archive','bench'])el(m).setAttribute('aria-pressed',mode===m)
+  el('limits').hidden=mode!=='bench'
+  const restrictions=mode==='bench'?{allowSection:el('section').value==='yes',reserve:el('reserve').value==='yes',
+    budget:el('budget').value===''?null:Number(el('budget').value)}:{}
+  const state=engine.rank({goal,access:el('access').value,sensor:el('sensor').value,until:+el('until').value,...restrictions},evidence)
   const best=state.ranked[0]
   el('undo').disabled=!evidence.length
   el('trail').innerHTML=evidence.map((e,i)=>{
@@ -308,17 +434,22 @@ function update(){
     return '<div class="reading">'+(i+1)+'. '+runs[r.side]+' · Step '+r.step+' · '+label(r)+' &nbsp;<b>'+tag(r,e.value)+'</b></div>'
   }).join('')
   diagram(state,best)
+  costs(state,best)
+  receipts(best)
   if(best)explain(state,best)
   else end(state)
   rankTable(state,best)
 }
 for(const g of ['model','direction'])el(g).onclick=()=>{goal=g;update()}
-for(const id of ['access','sensor','until'])el(id).onchange=update
+for(const m of ['archive','bench'])el(m).onclick=()=>{if(mode!==m){mode=m;setup()}}
+for(const id of ['access','sensor','until','budget','section','reserve'])el(id).onchange=update
+el('which').onchange=showReceipt
 el('floor').onchange=setup
-el('undo').onclick=()=>{evidence.pop();update()}
+el('undo').onclick=()=>{evidence.pop();plans.pop();update()}
 el('reset').onclick=()=>{
   goal='model'
-  for(const id of ['access','sensor','until','floor'])el(id).selectedIndex=0
+  mode='archive'
+  for(const id of ['access','sensor','until','floor','budget','reserve','section'])el(id).selectedIndex=0
   setup()
 }
 text('commit','Study commitment · '+data.pin)

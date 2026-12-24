@@ -17,8 +17,10 @@ const instrument=planner(panel(floor))
 const prior=existsSync(path)?JSON.parse(readFileSync(path,'utf8')):[]
 const decision=instrument.rank({},prior.map(s=>s.observation))
 assert.equal(decision.status,'measure')
-const {id,side,step,kind,subject}=decision.ranked[0].row
+const {row:{id,side,step,kind,subject},receipt}=decision.ranked[0]
 assert(['census','cell'].includes(kind))
+// Keep the proposed measurement separate from the observed result.
+writeFileSync(join(folder,'plan-'+(prior.length+1)+'.json'),JSON.stringify(receipt,null,2)+'\n')
 console.log('Selected before starting Vugg',id)
 const expected=competition()[side==='kept'?'molybdenum':'molybdenum-without-46'].executed
 function edit(source,anchor,code){

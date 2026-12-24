@@ -77,7 +77,17 @@ export function panel(floor=0){
   assert.equal(constants+rows.length,total)
   const spec={schema:'measurement-46/1',source:pin,floor,first,last,cells,targets:[...targets],sensorOrder,
     hypotheses,total,constants}
-  const result=immutable({...spec,rows,id:hash({spec,predictions:digestRows(rows)})})
+  // Keep the observation namespace stable for the original transcripts.
+  // These projections of the pinned source are for explaining outcomes,
+  // never for scoring a measurement or reading the hidden source label.
+  const {scenario,seed,shapeSeed,simVersion,commit}=pairs[0].kept.observed.origin
+  const scope={scenario,seed,shapeSeed,simVersion,commit,source:pin,
+    boundary:'Only these six candidates at one seed. No geological calibration.'}
+  const effects=Object.fromEntries(models.map(m=>{
+    const {kept,without,deltaMm,direction}=effect(archive,trial(m.limit,m.countBuried),38,200)
+    return [key(m),{keptMm:kept,withoutMm:without,deltaMm,direction}]
+  }))
+  const result=immutable({...spec,rows,scope,effects,id:hash({spec,predictions:digestRows(rows)})})
   cache.set(floor,result)
   return result
 }
