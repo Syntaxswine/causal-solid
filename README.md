@@ -73,6 +73,8 @@ No role assignment implies acceptance of future work. Contributions remain attri
 - [Which measurement distinguishes the models while preserving the chance to finish?](experiments/measurement-46/README.md)
 - [Which test goes first? Waiting, destructive measurements and lost distinctions](experiments/order-46/README.md)
 - [Which decision put two questions out of reach together?](experiments/joint-46/README.md)
+- [Can we know whether two answers agree before we know either one?](experiments/relation-46/README.md)
+- [Independent seventh-model challenge and standalone checker](experiments/relation-46/challenge/README.md)
 - [Research questions](docs/RESEARCH-QUESTIONS.md)
 - [Research landscape](docs/RESEARCH-LANDSCAPE.md)
 - [Collaboration protocol](AGENTS.md)

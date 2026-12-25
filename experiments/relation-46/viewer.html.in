@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two unknowns · Causal Solid</title>
+<style>
+:root{--ink:#14383b;--paper:#fffef8;--mute:#486561;--green:#076753;--line:#ccd7cd;--cream:#f4f3eb;--rust:#943f26;--gold:#ffdb94;--mono:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--cream);font:16px/1.5 system-ui,Segoe UI,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1100px,94%);margin:20px auto 48px}
+h1,h2,h3,p{margin:0}h1,h2,h3{font:normal 30px/1.1 Georgia,serif;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(41px,5vw,65px);margin:21px 0 7px}h2{font-size:clamp(27px,3vw,36px)}
+button,select,summary,input{font:inherit;cursor:pointer;color:inherit}
+button,select{border:1px solid #acbdb6;border-radius:8px;background:var(--paper);font-size:14px;padding:9px 13px;max-width:100%}
+button:hover,select:hover{background:#e3ede2}button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+:focus-visible{outline:3px solid #c68722;outline-offset:3px}
+header,nav,.row,.controls,.answers,.identity{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+header,.row,.controls{justify-content:space-between}
+header{padding-bottom:15px;border-bottom:1px solid #aab8af}
+.mono,.identity{font:600 12px/1.4 var(--mono);letter-spacing:.075em;text-transform:uppercase}
+.identity{font-size:15px}
+.sub,footer,.hint,small{color:var(--mute)}.sub{font-size:18px;text-wrap:pretty}.hint,footer,small{font-size:14px}
+nav{margin:21px 0 10px;gap:6px}nav button{flex:1 1 auto}
+.controls{margin:12px 0 15px;gap:12px}
+.controls label{display:flex;gap:8px;align-items:center;font-size:14px}
+#path{margin:0 0 14px;font:14px/1.55 var(--mono);color:var(--green)}
+#lab,.paper{background:var(--paper);border:1px solid var(--line);border-radius:15px;overflow:hidden}
+#lab{display:grid;grid-template-columns:46% 54%}
+#left,#right,.paper{padding:clamp(18px,2.15vw,27px);min-width:0}
+#left{color:white;background:linear-gradient(125deg,#17484b,#0d3034)}#left .mono{color:var(--gold)}
+#left h2{margin:12px 0}#why{color:#dcece8;min-height:4.5em}
+.answers{margin-top:20px;border-top:1px solid #527775;padding-top:14px;gap:16px}
+.answers>div{flex:1 1 160px}
+.answers b{font:22px/1.2 Georgia,serif;color:var(--gold);display:block;margin-bottom:6px}
+.answers p{font-size:15px}
+#right .mono,.paper .mono{color:var(--mute)}
+#grid{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:12px 0}
+.box{padding:12px 14px;min-height:104px;border:1px solid #c3d5c9;background:#e5f2e9;border-radius:8px}
+.box b{font:600 14px var(--mono)}.box.out{background:#f3f2eb;border:1px dashed #cdd1c9;color:#63716e}
+.box.no{background:#ffe9d9;border-color:#eac6a8;color:#78361e}
+.names{font-size:14px;line-height:1.3;margin-top:4px;overflow-wrap:anywhere}
+.box small{display:block;font-size:12px;margin-bottom:6px;color:inherit}
+.paper{margin-top:15px}.paper h2{font-size:29px;margin:5px 0 12px}
+.paper p+p{margin-top:9px}.paper p{max-width:90ch}
+#price{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:14px 0}
+#price div{background:#efefe6;border-radius:8px;padding:12px 15px}
+#price div:first-child{background:#dceee3;color:#105747}
+#price span{display:block;font-size:14px}#price b{font:28px Georgia,serif}
+#support{border-top:1px solid var(--line);margin-top:16px;padding-top:13px}
+details{margin-top:12px}summary{font-weight:600;color:var(--green);font-size:14px}
+#excluded p{padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+#excluded b{font:600 14px var(--mono)}
+#curve{display:block;width:100%;height:175px;margin:16px 0 4px;background:#f4f4ed;border-radius:8px}
+#step{width:100%;accent-color:var(--green);margin:0}
+#readouts{display:flex;gap:14px 30px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+#readouts span{font:600 15px/1.5 var(--mono)}
+#kept{color:var(--green)}#veto{color:var(--rust)}
+footer{margin-top:19px;padding-top:14px;border-top:1px solid var(--line)}footer p+p{margin-top:7px}
+@media(max-width:760px){
+ main{width:92%;margin-top:12px}.identity{font-size:13px}
+ #lab{grid-template-columns:1fr}.sub{font-size:16px}nav button{flex-basis:45%}
+ .controls{gap:7px}.controls label{width:100%;justify-content:space-between}.controls select{width:70%;padding-inline:5px}
+ .answers>div{flex-basis:120px}.answers p{font-size:14px}.answers{gap:12px}
+ #why{min-height:auto}#price{grid-template-columns:1fr 1fr}#price div{padding:10px 12px}
+ #readouts{gap:3px 12px}#readouts span{font-size:13px}
+ .box{padding:10px 9px}#grid{gap:5px}.paper h2{font-size:26px}
+ #path{font-size:13px}.box b{font-size:13px}#curve{height:125px}
+}
+</style></head>
+<body>
+<main>
+<header><div class="identity">Causal Solid · #46</div><button id="save">Save receipt ↓</button></header>
+<h1>Two unknowns, one answer</h1>
+<p class="sub">Did #50 form without #46? Did removing #46 shorten #38? We can test whether the answers agree before we know either one.</p>
+<nav id="examples" aria-label="Readings"></nav>
+<div class="controls">
+<label>Question<select id="target">
+<option value="equal">A ↔ B · Agreement</option><option value="opposite">A ↔ ¬B · Opposition</option>
+<option value="implies">A → B · If A, then B</option><option value="reverse">B → A · If B, then A</option>
+<option value="bothTrue">A ∧ B · Both true</option><option value="bothFalse">¬A ∧ ¬B · Both false</option>
+<option value="compatibility">Possible assignments</option><option value="effect">Intervention on #50</option><option value="association">Statistical independence</option>
+</select></label>
+<label>Models<select id="revision">
+<option value="holdout">5 · Hold out 6-skip</option><option value="archive" selected>6 · Archived runs</option>
+<option value="challenge">7 · Add synthetic control</option></select></label></div>
+<p id="path"></p>
+<section id="lab" aria-live="polite">
+<div id="left"><div id="kind" class="mono"></div><h2 id="title"></h2><p id="why"></p>
+<div class="answers"><div><b id="A"></b><p>Did #50 form in the run without #46 at step 135?</p></div>
+<div><b id="B"></b><p>Was #38 shorter at step 200 without #46?</p></div></div></div>
+<div id="right"><div class="row"><span class="mono">Possible answers</span><small id="count"></small></div>
+<div id="grid"></div><p id="note" class="hint"></p></div>
+</section>
+<section class="paper" id="plans"><div class="mono">Minimum guaranteed cost</div>
+<h2 id="priceTitle"></h2><div id="price"></div><p id="policy"></p>
+<p class="hint">Prices are additional units from the selected point. The initial budget is five. Sections are forbidden. Each plan must work for every remaining model.</p>
+<p id="support"></p><details><summary>Which readings excluded each model?</summary><div id="excluded"></div></details></section>
+<section class="paper"><div class="row"><span class="mono">Separate intervention · 6-count only</span><button id="show">Inspect effect</button></div>
+<h2>What changed when #50 was denied registration?</h2>
+<p>Both runs withhold #46. They make the same #50 proposal at step 135. In one run we veto registration. The gap in #38’s length first appears at step 136.</p>
+<svg id="curve" aria-label="C-axis length of crystal 38 from step 135 to 200" role="img" preserveAspectRatio="none" viewBox="0 0 830 175"></svg>
+<input type="range" min="135" max="200" id="step" value="200" aria-label="Intervention step">
+<div id="readouts"><span id="instant"></span><span id="kept"></span><span id="veto"></span></div>
+<p id="contrast"></p><p class="hint">The veto allows #51 to form in cell 840 at 139. This comparison includes all downstream changes, including later random draws. It cannot isolate a direct mineral interaction or establish the effect in other models.</p>
+</section>
+<footer>
+<p>Vugg SIM 286 · porphyry seed 42 · shape seed 4. A model name gives its nucleation limit and whether buried crystals occupy a slot. Counts exclude buried and dissolved ferrimolybdite and require at least 1 mm. The length instrument rounds to 0.1 mm. The final contrast uses full precision.</p>
+<p>These are simulated histories with invented measurement costs. The synthetic control is a deliberate logical stress test. It provides no independent physical explanation.</p>
+<p id="pin"></p>
+</footer></main>
+<script type="module">
+/*PLANNERS*/
+const data=/*INPUTS*/
+/*VIEW*/
+</script></body></html>

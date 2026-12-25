@@ -1,9 +1,9 @@
-// An exact set of attainable partitions for the six-world fixture.
+// The #46 panels have five to seven worlds (at most 21 pair bits).
 // Bit k means that two worlds necessarily reach different leaves of
 // ONE policy. OR across incompatible root actions would be unsound.
 export function reachability(s,protocol){
   const ids=s.models.map(m=>m.id)
-  if(ids.length!==6||new Set(ids).size!==6)throw Error('expected six distinct worlds')
+  if(ids.length<5||ids.length>7||new Set(ids).size!==ids.length)throw Error('expected 5 to 7 distinct worlds')
   const pairs=ids.flatMap((a,i)=>ids.slice(i+1).map((b,n)=>({i,j:n+i+1,name:a+' / '+b})))
   const mask=predicate=>pairs.reduce((bits,{i,j},k)=>predicate(i,j)?bits|1<<k:bits,0)
   const names=bits=>pairs.flatMap(({name},k)=>bits&(1<<k)?[name]:[])
