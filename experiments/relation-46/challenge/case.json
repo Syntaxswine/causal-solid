@@ -1,0 +1,39 @@
+{
+  "schema": "seventh-model/1",
+  "study": "Vugg Simulator",
+  "commit": "1b8a9dfadc57ec969d69b5081738cd9c2f081cde",
+  "simVersion": 286,
+  "scenario": "porphyry",
+  "seed": 42,
+  "shapeSeed": 4,
+  "endStep": 200,
+  "units": "mm",
+  "mineral": "ferrimolybdite",
+  "intervention": "In the withheld run skip registration of the step-116 #46 proposal after consuming its ID and proposal draws. Do not undo any draw or renumber later arrivals.",
+  "subjects": [
+    {"id":38,"born":88,"cell":843},
+    {"id":46,"born":116,"cell":843},
+    {"id":50,"born":135,"cell":843}
+  ],
+  "position": "on molybdenite #22",
+  "anchor": "5ef011b3f19e749eeed8db9213452efdfd530978f559a87f1a8aca686e8c3bb1",
+  "simPrefixFingerprints": {
+    "both115": "b61bdad2808f39f6bc30f516315b1d77ce7b5f1febb945369ba4633332d12dfe",
+    "kept116": "2e6977c0a1c3b0d2589cce0aa61eb2f910d7c97516c0b657be42815267127c43",
+    "withheld116": "fe2742eaf47e7c1f43d546fc15c9fd3c6d36c43ea1c469312de5b764c84e60c5"
+  },
+  "history": [
+    {"id":"wait","from":139,"to":140},
+    {"id":"wait","from":140,"to":157},
+    {"id":"F","step":157,"side":"withheld","cell":840,"count":0,"cost":3},
+    {"id":"D","step":157,"side":"kept","crystal":38,"tenthsMm":227,"cost":2}
+  ],
+  "countRule": {"minimumMm":1,"inclusive":true,"buried":false,"dissolved":false},
+  "lengthRule": "Math.round(10 * lengthMm)",
+  "propositions": {
+    "A": "The withheld run registered the specified #50 at step 135.",
+    "B": "At the end of 200, #38 has a strictly smaller unrounded c-axis length in the withheld run than in the kept run."
+  },
+  "relationToChallenge": "A === B",
+  "prospectiveCheck": {"id":"E","step":157,"side":"withheld","cell":843,"sameCountRule":true}
+}
