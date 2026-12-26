@@ -1,0 +1,21 @@
+{
+  "schema": "seventh-model/1",
+  "mechanism": "",
+  "difference": "",
+  "firstDivergence": "",
+  "falsifier": "",
+  "replay": "",
+  "kept": {
+    "complete": false,
+    "births": [],
+    "frame157": [],
+    "end38Mm": null
+  },
+  "withheld": {
+    "complete": false,
+    "births": [],
+    "frame157": [],
+    "end38Mm": null
+  },
+  "predictedE": null
+}
